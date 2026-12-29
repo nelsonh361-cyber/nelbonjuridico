@@ -1,0 +1,2618 @@
+{
+ "sigla": "CRE-1878",
+ "nombre": "Constitución Política de la República del Ecuador de 1878",
+ "estado": "borrador",
+ "ultima_reforma": "1878-04-06",
+ "revisado_por": null,
+ "revisado_el": null,
+ "fuentes": [
+  {
+   "ro": "cre-1878",
+   "fecha": "1878-04-06",
+   "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+   "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf"
+  }
+ ],
+ "articulos": [
+  {
+   "num": "",
+   "etiqueta": "Preámbulo",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "La Asamblea Nacional en nombre y por autoridad del pueblo ecuatoriano decreta la siguiente Constitución Política de la República del Ecuador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "1",
+   "etiqueta": "Art. 1",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 1.- La República del Ecuador se compone de los ecuatorianos reunidos bajo un mismo pacto de asociación política.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "2",
+   "etiqueta": "Art. 2",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 2.- El territorio de la República comprende el de las Provincias que formaban la antigua Presidencia de Quito y el Archipiélago de Galápagos. Los límites con las naciones vecinas se fijarán definitivamente por tratados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "3",
+   "etiqueta": "Art. 3",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 3.- La República es libre e independiente de todo poder extranjero.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "4",
+   "etiqueta": "Art. 4",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 4.- La Soberanía reside esencialmente en la Nación; y su ejercicio se encomienda a las autoridades que esta Constitución establece.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "5",
+   "etiqueta": "Art. 5",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 5.- El Gobierno del Ecuador es popular, representativo, electivo, alternativo y responsable.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "6",
+   "etiqueta": "Art. 6",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la Nación y su forma de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 6.- El poder supremo se divide en Legislativo, Ejecutivo y Judicial. Cada uno ejerce las atribuciones que le señale esta Constitución, sin excederse de los límites que ella prescribe.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "etiqueta": "Art. 7",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección I. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 7.- Los ecuatorianos son: por nacimiento, o por naturalización.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "8",
+   "etiqueta": "Art. 8",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección I. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 8.- Son ecuatorianos por nacimiento:\n1. Los nacidos en el territorio del Ecuador, sea cual fuere la nacionalidad de sus padres;\n2. Los nacidos fuera del territorio de la República, de padre o madre ecuatorianos, si vinieren a residir en ella y expresaren su voluntad de serlo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "9",
+   "etiqueta": "Art. 9",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección I. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 9.- Son ecuatorianos por naturalización:\n1. Los naturales de otros estados, que se hallen actualmente en el goce de este derecho;\n2. Los extranjeros que profesen alguna ciencia, arte o industria útil, o sean dueños de alguna propiedad raíz o capital en giro, y que, después de un año de residencia declaren, ante la autoridad que designe la ley, su intención de avecindarse en el Ecuador;\n3. Los nacidos en cualquiera de las repúblicas hispanoamericanas, si fijaren su residencia en el territorio de la Nación, y declararen, ante la autoridad competente, que quieren ser ecuatorianos; y\n4. Los que obtengan del Congreso carta de naturalización por servicios que hayan prestado o puedan prestar a la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "10",
+   "etiqueta": "Art. 10",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección I. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 10.- Son deberes y derechos de los ecuatorianos los determinados por la Constitución y las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "11",
+   "etiqueta": "Art. 11",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección I. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 11.- Ningún ecuatoriano, aun cuando adquiera nacionalidad extranjera puede eximirse de los deberes que le imponen la Constitución y las leyes, en tanto que tenga su domicilio en la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "12",
+   "etiqueta": "Art. 12",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 12.- Para ser ciudadano se requiere ser casado o mayor de veintiún años, y saber leer y escribir.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "13",
+   "etiqueta": "Art. 13",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 13.- Los derechos de ciudadanía se pierden:\n1. Por entrar al servicio de una nación enemiga;\n2. Por naturalizarse en otro estado;\n3. Por vender su voto o comprar el de otro; y\n4. En los casos determinados por las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "14",
+   "etiqueta": "Art. 14",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 14.- Los ecuatorianos que, por alguna de las causas mencionadas en el artículo anterior, hubiesen perdido los derechos de ciudadanía, podrán obtener rehabilitación del Senado, excepto los condenados a pena corporal, quienes, para obtenerla, necesitan haber cumplido previamente la condena.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "15",
+   "etiqueta": "Art. 15",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 15.- Los derechos de ciudadanía se suspenden:\n1. Por interdicción de administrar bienes, declarada judicialmente;\n2. Por hallarse procesado un ciudadano como reo de infracción que merezca pena corporal, desde el auto motivado hasta la conclusión del juicio;\n3. Por el auto motivado contra un empleado público.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "16",
+   "etiqueta": "Art. 16",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección III. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 16.- La Nación ecuatoriana reconoce los derechos del hombre como la basa y el objeto de las instituciones sociales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "17",
+   "etiqueta": "Art. 17",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección III. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 17.- La Nación garantiza a los ecuatorianos:\n1. La inviolabilidad de la vida; y, en consecuencia, queda abolida la pena de muerte para los delitos políticos y crímenes comunes. El asesinato cometido en la persona del padre o madre legítimos o naturales no está comprendido en esta garantía;\n2. La propiedad con todos sus derechos; y, en consecuencia:\na) Queda abolida la confiscación de bienes; b) Nadie puede ser privado de su propiedad, o del derecho que a ella tuviere, sino en virtud de sentencia judicial, o de expropiación por causa de utilidad pública, hecha conforme a la ley y previa indemnización c) No puede exigirse ningún impuesto, derecho o contribución, sino por autoridad competente, y en virtud de una ley que autorice la exacción, debiendo guardarse en todo impuesto la proporción posible con los haberes e industria de cada persona; y d) Los ecuatorianos gozan de libertad de industria y de la propiedad exclusiva de sus descubrimientos. La ley fijará el tiempo por el cual pueda concederse privilegios exclusivos, o darse indemnizaciones a los inventores caso que prefieran la publicación de sus inventos;\n3. La inviolabilidad y secreto de la correspondencia y demás papeles, los que no pueden abrirse, interceptarse, ni registrarse sino en los casos señalados por la ley;\n4. El hogar, que no puede ser allanado sino por un motivo especial determinado por la ley, y por orden de autoridad competente;\n5. La libertad personal; y, en consecuencia:\na) No hay ni habrá esclavos en la República, y se declaran libres los que pisen su territorio;\nb) Queda abolido el reclutamiento forzoso para el servicio de las armas; c) A nadie se puede exigir servicios forzosos que no estén impuestos por la ley;\nd) Hay libertad de reunión y de asociación sin armas para objetos no prohibidos por las leyes; y\ne) Todos tienen derecho de petición ante cualquier corporación o autoridad, y el de obtener la resolución respectiva;\n6. La seguridad individual; y, en consecuencia:\na) Nadie puede ser preso sino por infracción que merezca pena corporal, excepto los casos de apremio legal, debiendo ser puesto en libertad el detenido, en cualquier estado de la causa en que resulte que la infracción no merece esta clase de pena;\nb) Nadie puede ser preso ni arrestado sino por orden de autoridad competente, a menos de ser sorprendidos cometiendo un delito, caso en que cualquiera pude conducirle a presencia de dicha autoridad. Cuando hay arresto, dentro de veinticuatro horas, a lo más, de éste, el que lo dispone debe expedir una orden firmada en que exprese los motivos de la prisión. La autoridad que no la diere, y el guardián que no la reclamare, serán castigados como reos de detención arbitraria; c) Nadie puede ser puesto fuera de la protección de las leyes, ni distraído de sus jueces naturales, ni juzgado por comisiones especiales o por leyes que no sean anteriores al delito, ni privado del derecho de defensa, en cualquier estado de la causa;\nd) Nadie puede ser obligado a prestar testimonio en causa criminal contra su consorte, ascendientes, descendientes o parientes dentro del cuarto grado civil de consanguinidad o segundo de afinidad; ni constreñido, con juramento u otro apremio, a darlo contra sí mismo, en asunto que traiga responsabilidad penal; ni mantenido sin comunicación por más de veinticuatro horas; ni atormentado con barra, grillos u otra clase de tortura;\ne) Queda prohibida la pena de azotes;\nf) Ninguna pena puede recaer sobre otro que el culpado; y g) Toda persona se presume inocente, y tiene derecho a conservar su buena reputación, mientras no se le declare delincuente, conforme a las leyes;\n7. La igualdad, en virtud de la cual todos deben ser juzgados por las mismas leyes, y sometidos por éstas a los mismos deberes, servicios y contribuciones;\n8. El derecho de expresar libremente sus pensamientos, de palabra o por la prensa, sujetándose a la responsabilidad que imponen las leyes. Jamás podrá establecerse la censura o calificación previa de los escritos;\n9. La libertad de transitar, mudar de domicilio, ausentarse de la República y volver a ella, llevando o trayendo sus bienes; todo con sujeción a las formalidades legales. Se exceptúa el caso de guerra, en el que se necesita de pasaporte;\n10. El crédito público; y en consecuencia, no pueden distraerse de su objeto, sino en el caso del Inciso 9 del Artículo 80, los fondos de amortización de la deuda pública señalados por las leyes;\n11. La libertad de sufragio;\n12. La libertad de fundar establecimientos de enseñanza privada, con sujeción a las leyes generales de instrucción pública. La enseñanza primaria, obligatoria y gratuita, y la de artes y oficios, deben ser costeadas por los fondos públicos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "etiqueta": "Art. 18",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección III. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 18.- Los extranjeros serán admitidos en el Ecuador, y gozarán de las garantías constitucionales en tanto que respeten la Constitución y las leyes de la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "19",
+   "etiqueta": "Art. 19",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ecuatorianos, de sus deberes y derechos políticos · Sección III. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 19.- Los empleados públicos que violaren cualquiera de las garantías declaradas en esta Constitución, serán responsables con sus bienes, por los daños y perjuicios que causaren; y respectos de los crímenes o delitos que cometieren contra tales garantías, se observarán las disposiciones siguientes:\na) Podrán ser acusados por cualquier ciudadano en ejercicio, sin necesidad de fianza ni firma de abogado en los tribunales de justicia;\nb) Las penas que se impongan no serán susceptibles de indulto, rebaja ni conmutación, durante el periodo constitucional en que se hubiese cometido la infracción; y\nc) Los crímenes o delitos, acciones criminales y penas impuestas, no prescribirán, ni empezarán a prescribirse, sino después de dicho periodo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "20",
+   "etiqueta": "Art. 20",
+   "epigrafe": "",
+   "ubicacion": "Título III. De la religión de la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 20.- La religión de la República es la Católica, Apostólica, Romana, con exclusión de cualquiera otra. Los poderes políticos están obligados a protegerla y hacerla respetar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "21",
+   "etiqueta": "Art. 21",
+   "epigrafe": "",
+   "ubicacion": "Título IV. De las elecciones",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 21.- Habrá elecciones populares por votación directa y secreta, en los términos que señale la ley. Serán elegidos de esta manera el Presidente de la República, los Senadores y Diputados, y las demás autoridades que esta Constitución o las leyes determinen.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "22",
+   "etiqueta": "Art. 22",
+   "epigrafe": "",
+   "ubicacion": "Título IV. De las elecciones",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 22.- Para ser elector se requiere ser ciudadano en ejercicio y vecino de la Parroquia en que se vote.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "23",
+   "etiqueta": "Art. 23",
+   "epigrafe": "",
+   "ubicacion": "Título IV. De las elecciones",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 23.- Las elecciones deben celebrarse en el día designado por la ley; y llegado éste, las autoridades políticas de cada población están obligadas a mandarlas hacer bajo su más estricta responsabilidad, sin esperar orden del respectivo superior.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "24",
+   "etiqueta": "Art. 24",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 24.- El Poder Legislativo reside en el Congreso Nacional, compuesto de dos Cámaras, una de Senadores y otra de Diputados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "25",
+   "etiqueta": "Art. 25",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 25.- El Congreso debe reunirse cada dos años, en la Capital de la República, el diez de agosto, aun cuando no sea convocado; y sus sesiones ordinarias durarán sesenta días, prorrogables hasta por treinta más, a voluntad del mismo. Debe reunirse también, extraordinariamente, cuando lo convoque el Ejecutivo, y por el tiempo que le prefije, sin que pueda ocuparse en otros objetos que los señalados en el decreto de convocatoria.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "26",
+   "etiqueta": "Art. 26",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 26.- La Cámara del Senado se compone de dos Senadores por cada Provincia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "27",
+   "etiqueta": "Art. 27",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 27.- Para ser Senador se requiere:\n1. Ser ecuatoriano en ejercicio de la ciudadanía;\n2. Tener treinta años de edad; y\n3. Gozar de una renta anual de quinientos pesos: que proceda de una propiedad o industria, o ejercer alguna profesión científica.\nPárrafo único. Los ecuatorianos por naturalización necesitan, además, cuatro años de residencia en la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "28",
+   "etiqueta": "Art. 28",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 28.- Son atribuciones exclusivas del Senado:\n1. Conocer de las acusaciones que le dirija la Cámara de Diputados;\n2. Rehabilitar a los privados del ejercicio de la ciudadanía, excepto el caso de traición en favor de una nación enemiga o de una facción extranjera; y\n3. Rehabilitar la memoria de los que hubiesen muerto después de ser condenados a pena capital, si se prueba la inocencia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "29",
+   "etiqueta": "Art. 29",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 29.- Cuando el Senado conozca de alguna acusación, y ésta se limite a las funciones oficiales, no podrá imponer otra pena que la de suspender o privar de su empleo al acusado, y, a lo más, declararle temporal o perpetuamente incapaz de servir destinos públicos; pero dicho acusado quedará sujeto a acusación, juicio y sentencia en el tribunal competente, si el hecho le constituyere responsable de un delito que merezca otra pena o indemnización.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 8
+     }
+    }
+   ]
+  },
+  {
+   "num": "30",
+   "etiqueta": "Art. 30",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 30.- Cuando no se trate de la conducta oficial, el Senado se limitará a declarar si ha o no lugar a la acusación; y, en caso afirmativo, a entregar al acusado al tribunal competente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 8
+     }
+    }
+   ]
+  },
+  {
+   "num": "31",
+   "etiqueta": "Art. 31",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 31.- La Cámara de Diputados se compone de los que nombran las Provincias de la República. Cada Provincia elige un Diputado por cada treinta mil habitantes, pero si queda un exceso de quince mil, tiene un Diputado más y toda provincia, sea cual fuere su población, elige, por lo menos un Diputado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 8
+     }
+    }
+   ]
+  },
+  {
+   "num": "32",
+   "etiqueta": "Art. 32",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 32.- Para ser Diputado se requiere:\n1. Ser ciudadano en ejercicio;\n2. Tener veinticinco años de edad;\n3. Gozar de una renta anual de trescientos pesos, procedente de alguna propiedad o industria, o ejercer una profesión científica.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 8
+     }
+    }
+   ]
+  },
+  {
+   "num": "33",
+   "etiqueta": "Art. 33",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 33.- Son atribuciones especiales de la Cámara de Diputados:\n1. Acusar ante el Senado al Presidente de la República, encargado del Poder Ejecutivo, Ministros Secretarios del Despacho, Magistrados de la Corte Suprema de Justicia y Consejeros de Estado;\n2. Recibir las acusaciones dirigidas por cualquier ciudadano o corporación contra las autoridades, y proponerlas ante el Senado, si las encuentra fundadas;\n3. Requerir a las autoridades para que exijan la responsabilidad de los empleados públicos que hubiesen abusado de sus atribuciones o faltado al cumplimiento de sus deberes, sin perjuicio de la jurisdicción que los tribunales y juzgados tengan, según las leyes, sobre dichas autoridades; y\n4. Tener la iniciativa en las leyes de impuestos y contribuciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 8
+     }
+    }
+   ]
+  },
+  {
+   "num": "34",
+   "etiqueta": "Art. 34",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 34.- Ninguna de las Cámaras puede comenzar sus sesiones sin las dos terceras partes de la totalidad de sus miembros, ni continuarlas sin la mayoría absoluta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "35",
+   "etiqueta": "Art. 35",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 35.- Ningún Senador o Diputado puede separarse de la Cámara a que pertenece, sin permiso de ella; y, si lo hiciere, perderá por dos años los derechos de ciudadanía.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "36",
+   "etiqueta": "Art. 36",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 36.- Las Cámaras se reunirán para declarar, conforme a la ley, la elección de Presidente de la República: admitir o negar su renuncia: elegir Designados para el ejercicio del Poder Ejecutivo, Consejeros de Estado, Ministros de la Corte Suprema de Justicia, de las Cortes Superiores y del Tribunal de Cuentas, y admitir o negar sus renuncias: aprobar o no las propuestas que hiciere el Ejecutivo para Generales y Coroneles; censurar la conducta de alguno o algunos de los Ministros de Estado; y para el caso en que lo pida alguna de las Cámaras: mas, nunca para ejercer las atribuciones que les compete separadamente, conforme al Artículo 47.\nPárrafo único. El Ministro cuya conducta oficial ha sido censurada por el Congreso, no puede encargarse nuevamente de una cartera, hasta la reunión de la próxima Legislatura.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "37",
+   "etiqueta": "Art. 37",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 37.- Las Cámaras deben instalarse por sí, abrir y cerrar sus sesiones en el mismo día, residir en la misma población, y ninguna puede trasladarse a otro lugar, ni suspender sus sesiones por más de tres días, sin consentimiento de la otra.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "38",
+   "etiqueta": "Art. 38",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 38.- Los Senadores y Diputados no son responsables de las opiniones que manifiesten en el Congreso; y gozan de inmunidad mientras duren las sesiones, un mes antes y otro después de ellas: no pueden ser acusados, perseguidos, o arrestados, salvo el caso de delito infraganti, si la Cámara a que pertenece no autoriza previamente la acusación, con el voto de la mayoría de los miembros presentes. Si algún miembro del Congreso fuere arrestado por delito infraganti, deberá ser puesto inmediatamente, con la información sumaria, a disposición de la Cámara respectiva, para que ésta declare si ha o no lugar a la acusación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "39",
+   "etiqueta": "Art. 39",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 39.- Los Senadores y Diputados pueden ser elegidos indistintamente por cualquiera provincia de la República, siempre que tengan las calidades que exige esta Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "40",
+   "etiqueta": "Art. 40",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 40.- Los Senadores y Diputados tienen el carácter de tales por la Nación, y no por la Provincia que los nombra.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "41",
+   "etiqueta": "Art. 41",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 41.- Los miembros del Poder Legislativo no pueden recibir del Ejecutivo, ni interinamente ni en comisión, empleo alguno de libre nombramiento y remoción de éste, durante el período para que son elegidos y un año después. Los empleados de libre nombramiento y remoción del Ejecutivo no pueden ser miembros del Poder Legislativo.\nPárrafo único. Se exceptúan de la disposición de la primera parte de este Artículo los Secretarios de Estado, Agentes Diplomáticos y Jefes Militares; pero la admisión de estos empleos deja vacante el puesto en la respectiva Cámara.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "42",
+   "etiqueta": "Art. 42",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 42.- Los Senadores y Diputados duran cuatro años en sus funciones y pueden ser indefinidamente reelegidos. Cada dos años se renovarán por mitad las Cámaras Legislativas, debiendo éstas sortear, por primera vez, según su Reglamento interior, los Senadores y Diputados que han de cesar en sus funciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "43",
+   "etiqueta": "Art. 43",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 43.- Están excluidos de ser Senadores y Diputados, el Presidente de la República, los Secretarios y Consejeros de Estado y los Magistrados de las Cortes de Justicia. Tampoco puede ser elegida ninguna persona por la provincia en que tiene mando, jurisdicción o autoridad civil, eclesiástica, política o militar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "44",
+   "etiqueta": "Art. 44",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 44.- Si en el día señalado para abrir las sesiones, no hubiere el número de Diputados prescrito por esta Constitución, o si, abiertas, no pudiere continuarlas alguna de las Cámaras, por falta de mayoría, los miembros presentes de cada una de ellas, sea cual fuere su número, deberán apremiar a los ausentes con las penas establecidas por la ley, para que concurran, manteniéndose reunidos hasta que se complete dicha mayoría.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "45",
+   "etiqueta": "Art. 45",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 45.- Las sesiones serán públicas, excepto el caso en que una de las Cámaras tuviese motivo de tratar algún asunto en sesión secreta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "46",
+   "etiqueta": "Art. 46",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 46.- Cada Cámara tiene facultad privativa de crear los empleados y darse los reglamentos que juzgue necesarios para la dirección y el desempeño de sus trabajos, y para la policía interior del edificio de sus sesiones. En estos reglamentos puede establecer las penas correccionales con que debe castigar a sus propios miembros, por las faltas en que incurran, y a cualesquier individuos por los atentados que cometan contra la Cámara o contra la inmunidad de sus miembros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "47",
+   "etiqueta": "Art. 47",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección V. De las atribuciones del Congreso dividido en Cámaras Legislativas",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 47.- Son atribuciones del Congreso:\n1. Reformar la Constitución, en el modo y forma que ella establece; y resolver e interpretar las dudas que ocurran en la inteligencia de alguno o algunos de sus artículos; haciendo constar en una ley expresa lo que se resuelva o interprete;\n2. Decretar los gastos públicos, con vista de los presupuestos que presente el Poder Ejecutivo;\n3. Cuidar de la recta y legal inversión de las rentas nacionales;\n4. Organizar todo lo relativo a las aduanas, tesorerías, administraciones de correos y demás oficinas de recaudación o inversión de las rentas nacionales;\n5. Establecer impuestos, contraer deudas, y autorizar al Ejecutivo para contratar empréstitos sobre el crédito de la Nación, prefijándole cuotas, designándole garantías para asegurarlos y dándole las bases necesarias para la celebración, del contrato, el cual quedará sujeto a la aprobación del Congreso antes de ponerse en ejecución. En casos muy urgentes, puede éste autorizarle definitivamente para su celebración bajo las condiciones expresadas, acordándolo así por el voto de las dos terceras partes de los individuos presentes en cada Cámara;\n6. Reconocer la deuda nacional, decretar el modo los medios de amortizarla y pagar sus intereses; sin que jamás puedan comprenderse en ella los créditos contraídos sin la debida autorización, ni aquellos que procedan de hechos contrarios a las leyes;\n7. Decretar la enajenación y aplicación a usos públicos de los bienes del Estado o fiscales y arreglar su administración;\n8. Crear o suprimir empleos que, por la Constitución o la ley, no estén atribuidos a otra autoridad o corporación, determinar o modificar sus atribuciones, aumentar o disminuir su dotación, y fijar el tiempo que deben durar;\n9. Declarar, conforme a la ley, la responsabilidad legal o pecuniaria del Ministro de Hacienda, con vista del fallo pronunciado por el Tribunal de Cuentas, en las presentadas por dicho Ministro;\n10. Conceder premios, únicamente honoríficos y personales, a los que hubiesen hecho grandes servicios a la Patria, y decretar honores públicos a su memoria;\n11. Determinar y uniformar la ley, peso, valor, forma, tipo y denominación de la moneda nacional, y resolver lo conveniente sobre la admisión y circulación de la extranjera;\n12. Designar el escudo de armas de la República y la bandera nacional;\n13. Fijar, en cada reunión ordinaria, el máximo de la fuerza armada de mar y tierra que, en tiempo de paz, debe mantenerse en servicio activo, y dictar reglas para su reemplazo;\n14. Decretar la guerra, con vista de los informes del Poder Ejecutivo, requerirle para que negocie la paz, y dar o negar su aprobación a los tratados públicos y demás convenios que celebre, sin cuyo requisito no pueden ser ratificados ni canjeados;\n15. Dictar leyes de enseñanza para los establecimientos de educación o instrucción pública;\n16. Promover y fomentar el progreso de las ciencias y artes, y las empresas, descubrimientos y mejoras útiles que convenga plantear en la República, concediendo, por tiempo limitado, privilegios exclusivos, o las ventajas e indemnizaciones convenientes;\n17. Conceder amnistías o indultos generales y particulares por delitos políticos e indultos generales por crímenes o delitos comunes, si lo exigiere un grave motivo de conveniencia pública; ya sea que esté o no pendiente el juicio. En receso del Congreso, el Poder Ejecutivo ejercerá esta facultad, con acuerdo del Consejo de Estado;\n18. Designar el lugar en que deben residir los Supremos Poderes;\n19. Permitir o negar el tránsito de tropas extranjeras por el territorio de la República, o la estación de naves de guerra extranjeras, en los puertos, cuando exceda de dos meses;\n20. Crear o suprimir Provincias o Cantones, fijar sus límites, y habilitar o cerrar puertos;\n21. Decretar la apertura de caminos y canales, o su mejora, sin impedir a las Provincias la apertura o mejora de los suyos;\n22. Declarar si deba o no procederse a nueva elección, en caso de imposibilidad física o mental del Presidente de la República;\n23. Dar los códigos nacionales, dictar leyes y decretos para el arreglo de los diferentes ramos de la administración pública, e interpretar, reformar y derogar cualesquiera leyes o actos legislativos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "48",
+   "etiqueta": "Art. 48",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección V. De las atribuciones del Congreso dividido en Cámaras Legislativas",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 48.- El Congreso no puede suspender, a pretexto de indulto, el curso de los procedimientos judiciales, ni revocar las sentencias y decretos que dicte el Poder Judicial (salvo el caso del Inciso 17 del Artículo anterior), ni ejercer ninguna de las facultades privativas del Poder Ejecutivo, ni menoscabar las atribuciones que, por esta Constitución, pertenecen a las autoridades del régimen seccional. Tampoco puede decretar pago o indemnización sin que judicialmente se haya justificado; conforme a la ley, la acreencia o el daño recibido. No puede, en fin, delegar a uno o más de sus miembros, ni a otra persona, corporación o autoridad, ninguna de las atribuciones expresadas en el Artículo anterior, o función alguna de las que por esta Constitución le compete.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "49",
+   "etiqueta": "Art. 49",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 49.- Las leyes pueden tener origen en una de las Cámaras, a propuesta de cualquiera de sus miembros, o del Poder Ejecutivo, o de la Corte Suprema de Justicia en lo relativo a la administración de su ramo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "50",
+   "etiqueta": "Art. 50",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 50.- Si un proyecto de ley, o cualquier otro acto legislativo, no fuere admitido, se diferirá hasta la Legislatura siguiente, a no ser que se propusiere de nuevo con modificaciones; y, si fuere admitido, se discutirá, en cada una de las Cámaras, en tres sesiones distintas y en diferentes días.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "51",
+   "etiqueta": "Art. 51",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 51.- Aprobado un proyecto de ley, decreto o resolución en la Cámara de su origen, pasará inmediatamente a la otra Cámara, con expresión de los días en que se hubiesen discutido; y esta última podrá dar o no su aprobación, o poner los reparos, adiciones o modificaciones que juzgare convenientes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "52",
+   "etiqueta": "Art. 52",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 52.- Si la Cámara en que ha tenido origen el proyecto no admitiere las adiciones o modificaciones propuestas, podrá insistir, hasta segunda vez, con nuevas razones. Si, a pesar de esta insistencia, la Cámara revisora no aprobare el proyecto, y las adiciones o modificaciones versaren sobre la totalidad de éste, ya no podrá ser tomado en consideración hasta la próxima Legislatura; pero si sólo se contrajeren a alguno o algunos de sus artículos, quedarán éstos suprimidos y el proyecto seguirá su curso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "53",
+   "etiqueta": "Art. 53",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 53.- El proyecto de ley, decreto o resolución que fuese aprobado por ambas Cámaras no tendrá fuerza de Ley sin la sanción del Poder Ejecutivo. Si éste la diere, lo mandará ejecutar y publicar; mas si hallare inconvenientes para la sanción, lo devolverá con sus observaciones, dentro de nueve días, a la Cámara en que tuvo origen. Los proyectos que ambas Cámaras hubiesen pasado como urgentes, serán sancionados u objetados por el Poder Ejecutivo dentro de tres días, sin mezclarse en la urgencia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 13
+     }
+    }
+   ]
+  },
+  {
+   "num": "54",
+   "etiqueta": "Art. 54",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 54.- Si la Cámara hallare fundadas las observaciones del Poder Ejecutivo, y ellas versaren sobre el proyecto en su totalidad, se archivará éste, y no podrá renovarse hasta la siguiente Legislatura; pero si sólo se limitaren a ciertas correcciones o modificaciones, podrá tomarlas en consideración y deliberar lo conveniente, en un solo debate.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "55",
+   "etiqueta": "Art. 55",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 55.- Si, a juicio de la mayoría de los miembros presentes, no hallare fundadas las observaciones sobre el proyecto en su totalidad, la Cámara en que tuvo origen, lo pasará con esta razón, a la otra Cámara; y si ésta las hallare justas, lo devolverá a la de su origen para que se archive; pero si tampoco las hallare fundadas, a juicio de la mayoría de sus miembros, se mandará el proyecto al Poder Ejecutivo para su sanción, que no podrá negarla en este caso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "56",
+   "etiqueta": "Art. 56",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 56.- Si el Poder Ejecutivo no devolviere el proyecto sancionado o con sus observaciones, dentro del término de nueve días, o en el de tres si fuere urgente, o si se resistiere a sancionarlo después de observados todos los requisitos constitucionales, el proyecto tendrá fuerza de ley, y, como tal, se mandará promulgar. Mas si, corriendo aquel término, el Congreso hubiere suspendido sus sesiones o puéstose en receso, deberá presentarse el proyecto en los primeros tres días de la próxima reunión, con las objeciones hechas dentro del término constitucional.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "57",
+   "etiqueta": "Art. 57",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 57.- Los proyectos que queden pendientes o sean rechazados y objetados, se publicarán por la prensa, para conocimiento del público; debiendo manifestarse la causa que hubiese impedido su sanción.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "58",
+   "etiqueta": "Art. 58",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 58.- Los proyectos de ley, u otro acto legislativo que pasen al Ejecutivo para su sanción, irán por duplicado y firmados ambos ejemplares por los Presidentes y Secretarios de las Cámaras; y al remitirlos, se expresarán los días en que hubiesen sido puestos a discusión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "59",
+   "etiqueta": "Art. 59",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 59.- Si el Ejecutivo observare que, respecto de algún proyecto, se ha faltado a lo dispuesto en los Artículos 50, 51 y 52, devolverá ambos ejemplares, dentro de dos días, a la Cámara en que se hubiese cometido la falta, para que, subsanada por ella, siga dicho proyecto su curso constitucional; y si no encontrare aquella falta, deberá sancionarlo u objetarlo, devolviendo a la Cámara de su origen uno de los ejemplares, con el correspondiente decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "60",
+   "etiqueta": "Art. 60",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 60.- Si el proyecto de ley fuere objetado como contrario a la Constitución, y las Cámaras Legislativas insistieren en él, el Poder Ejecutivo lo remitirá inmediatamente a la Corte Suprema de Justicia, para sólo el efecto de que declare si es o no contrario a la Constitución, y si se resolviere no serlo, le pondrá en ejecución en el acto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "61",
+   "etiqueta": "Art. 61",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 61.- Si la Cámara a la cual debe devolverse el proyecto hubiere suspendido sus sesiones, no se contarán los días de la suspensión en los términos fijados en el Artículo 59.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "62",
+   "etiqueta": "Art. 62",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 62.- No es necesaria la intervención del Poder Ejecutivo en las resoluciones del Congreso sobre trasladarse a otro lugar, conceder o retirar las facultades extraordinarias, celebrar elecciones, admitir renuncias y excusas, proveer a su policía interior, y para cualquier otro acto en que no se necesite la concurrencia de ambas Cámaras.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "63",
+   "etiqueta": "Art. 63",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 63.- En las leyes, decretos y resoluciones que diere el Congreso usará de esta fórmula: «El Congreso de la República del Ecuador, decreta»; y el Poder Ejecutivo usará de la siguiente: «Ejecútese», u «Objétese».",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "64",
+   "etiqueta": "Art. 64",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 64.- En la interpretación, modificación o derogación de las leyes existentes, se observarán los mismos requisitos que en su formación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "65",
+   "etiqueta": "Art. 65",
+   "epigrafe": "",
+   "ubicacion": "Título V. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 65.- Las leyes no serán obligatorias, sino después de publicadas en la forma legal.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "66",
+   "etiqueta": "Art. 66",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 66.- El Poder Ejecutivo se ejerce por un Magistrado con la denominación de Presidente de la República. En caso de faltar éste, le subrogará uno de los tres Designados que, por mayoría absoluta, elija el Congreso, en cada reunión ordinaria; y en falta de éstos, el Presidente de la Corte Suprema. Los Designados subrogarán al Presidente de la República según el orden de sus nombramientos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "67",
+   "etiqueta": "Art. 67",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 67.- Los Designados no pueden, durante el tiempo en que lo son, aceptar ni ejercer empleo alguno de libre nombramiento y remoción del Ejecutivo. El cargo de Designado no es obligatorio.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "68",
+   "etiqueta": "Art. 68",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 68.- El Presidente de la República será elegido por voto secreto y directo de los ciudadanos en ejercicio, conforme lo disponen la Constitución y la ley; debiendo el Congreso hacer el escrutinio y declarar la elección a favor del que hubiese obtenido mayor número de votos. En caso de igualdad, se decidirá por la suerte.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "69",
+   "etiqueta": "Art. 69",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 69.- Para ser Presidente de la República, o Designado, se requiere ser ecuatoriano nacido en el Ecuador, o en territorio extranjero de padres ecuatorianos de nacimiento, y tener las demás cualidades que para Senador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "70",
+   "etiqueta": "Art. 70",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 70.- La Presidencia de la República vaca por muerte, destitución, admisión de renuncia, imposibilidad física o mental, y por cumplirse el término del período que fija la Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "71",
+   "etiqueta": "Art. 71",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 71.- Cuando, por muerte, renuncia u otra causa, vaque el destino de Presidente, el que se encargue del Poder Ejecutivo dispondrá, en los primeros ocho días, que se proceda a nueva elección, la cual deberá estar concluida, a lo más, dentro de dos meses. El nombrado, en estos casos, cesará el día en que debía terminar su antecesor.\nPárrafo único. Si para terminar el periodo presidencial sólo faltare un año o menos, el Designado continuará ejerciendo el Poder Ejecutivo hasta la conclusión de aquél.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "72",
+   "etiqueta": "Art. 72",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 72.- El Presidente de la República durará en sus funciones cuatro años; y concluido el periodo constitucional, quedará vacante la Magistratura, la cual será ocupada por el que deba sucederle o subrogarle. El Presidente no podrá ser reelegido, sino después de un periodo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "73",
+   "etiqueta": "Art. 73",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 73.- El Presidente de la República no puede salir del territorio durante el tiempo de sus funciones, ni dos años después, sin permiso del Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "74",
+   "etiqueta": "Art. 74",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 74.- El Presidente de la República, al tomar posesión de su destino, hará la promesa siguiente: «Yo, N. N., prometo que cumpliré los deberes que me impone el cargo de Presidente de la República, con arreglo a la Constitución y a las leyes». Igual promesa harán, en su caso, los Designados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "75",
+   "etiqueta": "Art. 75",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección I. Del Presidente de la República y designados para el ejercicio del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 75.- Si el Congreso no estuviese reunido, el Presidente y Designados harán la promesa constitucional ante la Corte Suprema de Justicia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "76",
+   "etiqueta": "Art. 76",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 76.- Son atribuciones y deberes del Poder Ejecutivo:\n1. Sancionar las leyes y decretos del Congreso, y dar, para su ejecución, reglamentos que no los interpreten ni alteren;\n2. Cumplir y ejecutar, y hacer que se cumplan y ejecuten por los agentes y empleados que están bajo sus órdenes, la Constitución y las leyes, en la parte que les corresponde;\n3. Cuidar que los demás empleados públicos, que no le estén directamente subordinados, cumplan y ejecuten la Constitución y las leyes, y las hagan cumplir y ejecutar, en la parte que les corresponda, requiriendo a las autoridades competentes para que les exijan la responsabilidad;\n4. Convocar al Congreso, en el periodo ordinario, y extraordinariamente, cuando lo exija la conveniencia pública, removiendo para ello todo obstáculo;\n5. Conservar el orden interior y la seguridad exterior de la República;\n6. Disponer de la fuerza armada, para la defensa y seguridad de la República para mantener y restablecer el orden, y para los demás objetos que el servicio público exigiere;\n7. Nombrar y remover libremente a los Ministros Secretarios del Despacho, Agentes diplomáticos y a todos los empleados del ramo ejecutivo, así políticos, como militares y de hacienda, cuyo nombramiento y remoción no estén reservados a otra autoridad por la Constitución o la ley;\n8. Dirigir las negociaciones diplomáticas, celebrar tratados públicos con otras naciones, ratificarlos y canjear las ratificaciones, previa aprobación del Congreso;\n9. Proponer al Congreso los Generales y Coroneles;\n10. Nombrar los demás jefes y oficiales de menor graduación;\n11. Conceder letras de cuartel y de retiro a los Generales, Jefes y oficiales, tanto del ejército como de la marina, admitir o no las dimisiones que hagan de sus empleos o grados, y expedir cédulas de invalidez y letras de montepío, todo con arreglo a las leyes;\n12. Expedir patentes de navegación;\n13. Declarar la guerra, previo decreto del Congreso, y hacer la paz con aprobación de éste;\n14. Cumplir y hacer cumplir las sentencias de los tribunales y juzgados;\n15. Cuidar de que la administración e inversión de las rentas nacionales sean conforme a las leyes;\n16. Cuidar de que el Ministro de Hacienda presente anualmente la cuenta del manejo de las rentas públicas ante el Tribunal del ramo, a fin de que éste, con el respectivo fallo, la pase al Congreso, para los efectos de la Atribución 9, Artículo 47 de esta Constitución;\n17. Tener supervigilancia en el ramo de Instrucción Pública y en todos los objetos de policía de orden y seguridad;\n18. Conceder patentes de propiedad, en el caso 4 del Inciso 2 del Artículo 17;\n19. Perdonar, rebajar o conmutar, conforme a la ley, y con las limitaciones establecidas por ella, las penas que se hubiesen impuesto por crímenes o delitos. Esta atribución la ejercerá de acuerdo con el Consejo de Estado y previo informe del juez o tribunal que hubiese pronunciado la sentencia que cause ejecutoria; pero no la podrá ejercer sino después de ejecutoriada la sentencia, y en ningún caso en favor del que hubiese cometido una infracción por orden del Gobierno.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "77",
+   "etiqueta": "Art. 77",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 77.- No puede el Presidente o el Encargado del Poder Ejecutivo, violar las garantías que esta Constitución declara en favor de los ecuatorianos, detener el curso de los procedimientos judiciales, coartar la libertad de los jueces, impedir o coartar las elecciones, disolver las Cámaras Legislativas, suspender sus sesiones, ejercer el Poder Ejecutivo cuando se ausente ocho leguas de la capital de la República, ni admitir extranjeros al servicio de las armas, en clase de jefes u oficiales, sin permiso del Congreso, ante el cual es responsable por cualquiera de estas infracciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "78",
+   "etiqueta": "Art. 78",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 78.- También es responsable por traición o conspiración contra la República: por infringir la Constitución, atentar contra los otros poderes e impedir la reunión o deliberación del Congreso: por negar la sanción a las leyes y decretos acordados constitucionalmente: por ejercer facultades extraordinarias sin previo permiso del Congreso o del Consejo de Estado, en receso de aquél; y por haber provocado una guerra injusta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "79",
+   "etiqueta": "Art. 79",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 79.- El Presidente, de la República, o el Encargado del Poder Ejecutivo, al abrir el Congreso sus sesiones, debe darle cuenta por escrito, en cada una de sus Cámaras, del estado político y militar de la Nación, y de sus rentas y recursos, indicándole las mejoras y reformas que puedan hacerse en cada ramo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "80",
+   "etiqueta": "Art. 80",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 80.- En los casos de invasión exterior, o de conmoción interior, el Poder Ejecutivo ocurrirá al Congreso, si estuviere reunido, y si no, al Consejo de Estado, para que, después de considerar la urgencia, según el informe correspondiente, le conceda o niegue, con las restricciones que estime convenientes, en todo o en parte, las siguientes facultades:\n1. Para aumentar el Ejército y la Marina, llamar al servicio las Guardias Nacionales y establecer autoridades militares donde lo juzgue conveniente;\n2. Para disponer el cobro anticipado de las contribuciones, hasta por un año, y no más, con el descuento del interés que cobra el Gobierno;\n3. Para negociar empréstitos voluntarios, o exigirlos forzosos, con tal que sean generales, proporcionados y con el interés mercantil corriente. Sólo pueden exigirse estos empréstitos cuando no se alcance a cubrir los gastos con las rentas ordinarias; debiendo designarse los fondos para el pago y el término dentro del cual ha de verificarse;\n4. Para variar la Capital, cuando ésta se halle amenazada, o lo exija una grave necesidad, hasta que cese ésta;\n5. Para confinar o extrañar, en caso de guerra internacional, a los indiciados de favorecerla de cualquier modo; y para confinar o desterrar, previo dictamen del Consejo de Estado, a los indiciados de tener parte en una conjuración o conmoción interior. El confinamiento se hará en la cabecera de un Cantón o capital de Provincia que no sea la de Esmeraldas, o del Territorio Oriental, o del Archipiélago de Galápagos; y no se podrá obligar al confinado o extrañado a trasladarse al lugar de su destino por caminos que no sean los Acostumbrados y directos.\nAl cesar las facultades extraordinarias, el confinado o desterrado recobra su libertad por el mismo hecho, y puede volver a su domicilio, sin necesidad de amnistía ni salvoconducto.\nSi el indiciado pidiere pasaporte para el exterior de la República, se le concederá; y al cesar las facultades extraordinarias, podrá regresar libremente.\nLo dicho en los incisos interiores no se opone a que los indiciados sean sometidos a juicio y castigo, ante los tribunales comunes, por los crímenes o delitos cometidos, siempre que no hubiesen sido amnistiados o indultados. En caso de condena, se imputará a la pena impuesta el tiempo que hubiese durado el confinamiento o destierro;\n6. Para arrestar a los indiciados de favorecer o tener parte en una invasión exterior o conmoción interior; debiendo ponerlos, dentro de diez días, cuando más, a disposición del juez competente, con las diligencias practicadas y demás documentos que hubiesen motivado el arresto; o decretar el confinamiento o destierro, dentro del mismo término;\n7. Para admitir al servicio de la República tropas extranjeras, voluntarias o auxiliares, en caso de guerra exterior, con arreglo a los tratados preexistentes;\n8. Para cerrar y habilitar puertos temporalmente;\n9. Para disponer de los caudales públicos, aunque estén destinados a otros objetos excepto los pertenecientes a la Instrucción Pública, hospitales y lazaretos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "81",
+   "etiqueta": "Art. 81",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 81.- Las facultades que se concedan al Poder Ejecutivo, según los Artículos anteriores, se limitarán al tiempo, lugar y objetos indispensables para restablecer la tranquilidad o seguridad de la República, todo lo que se especificará en el decreto de concesión; y del uso que hiciere de ellas, dará cuenta al Congreso en su próxima reunión, dentro de los primeros ocho días.\nPárrafo 1. Pasado el peligro, a juicio del Consejo de Estado, éste bajo su responsabilidad, declarará que han cesado las facultades extraordinarias.\nPárrafo 2. Cuando el Poder Ejecutivo delegue a uno de sus agentes las facultades extraordinarias, no podrá éste separar a ningún ecuatoriano del lugar de su domicilio, sin orden expresa del mismo Poder Ejecutivo.\nPárrafo 3. Las autoridades a quienes el Poder Ejecutivo encargue la ejecución de sus mandatos, serán directamente responsables por los abusos que cometan, por los excesos en que incurran, por la ejecución de las órdenes que aquél diere excediéndose de sus facultades, o mandando cometer un atentado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "82",
+   "etiqueta": "Art. 82",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección II. De las atribuciones y deberes del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 82.- La ley asigna el sueldo que debe gozar el Presidente de la República; y cualquiera alteración que se haga, sólo puede tener efecto para los que después fueren nombrados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "83",
+   "etiqueta": "Art. 83",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 83.- Habrá hasta tres Ministros Secretarios de Estado, nombrados libremente por el Ejecutivo, para el Despacho de lo Interior y Relaciones Exteriores, Hacienda, Guerra y Marina.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "84",
+   "etiqueta": "Art. 84",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 84.- Para ser Ministro Secretario de Estado se necesitan los mismos requisitos que para Diputado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "85",
+   "etiqueta": "Art. 85",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 85.- Ningún decreto, orden o resolución del Poder Ejecutivo, de cualquier especie que sea, que no esté suscrito por alguno de los Ministros Secretarios de Estado, será válido ni podrá ser obedecido por sus agentes, ni por autoridad o persona alguna, excepto el nombramiento o remoción de los mismos Ministros Secretarios de Estado, que podrá hacer por sí solo el Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "86",
+   "etiqueta": "Art. 86",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 86.- Los Ministros Secretarios de Estado son responsables, en los casos de los Artículos 77 y 78, y, además, por infracción de ley, soborno, conclusión y malversación de los fondos públicos: por autorizar decretos o resoluciones del Poder Ejecutivo, sin exigir el dictamen del Consejo de Estado en los casos prescritos por la Constitución y las leyes; y por retardar la ejecución de éstas, o no haber dispuesto o cuidado de su cumplimiento. No salva de esta responsabilidad a los Ministros Secretarios de Estado, la orden verbal o por escrito del Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "87",
+   "etiqueta": "Art. 87",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 87.- Los Secretarios de Estado deben dar a las Cámaras Legislativas, con conocimiento del Poder Ejecutivo, todos los informes y noticias que les pidan sobre los negocios que versen en sus respectivas Secretarías, exceptuando aquellos que merezcan reserva, a juicio del Ejecutivo, sobre los cuales informarán en sesión secreta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "88",
+   "etiqueta": "Art. 88",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 88.- Los Secretarios de Estado deben presentar a las Cámaras Legislativas, en los seis primeros días de sus sesiones ordinarias, un informe escrito del estado que tengan los negocios correspondientes a la Secretaría de su cargo, proponiendo lo que estimen conveniente para mejorarlos. Pueden tomar parte, sin voto, en las discusiones de los proyectos de ley o decreto que presente el Ejecutivo, y deben asistir cuando fueren llamados por alguna de las Cámaras.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "89",
+   "etiqueta": "Art. 89",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 89.- El Secretario de Hacienda debe presentar, además, en los primeros seis días de las sesiones, el estado de las rentas nacionales y el presupuesto de los gastos que han de hacerse en el bienio siguiente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "90",
+   "etiqueta": "Art. 90",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección IV. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 90.- Habrá en la Capital de la República un Consejo de Estado, compuesto de los Ministros Secretarios de Estado, un vocal de la Corte Suprema, un Ministro del Tribunal de Cuentas, un Senador, un Diputado, un eclesiástico, un comerciante y un propietario. Estos siete últimos serán nombrados por el Congreso en cada reunión ordinaria. El Consejo será presidido por uno de los Designados que se halle en la Capital, según el orden de sus nombramientos, siempre que no esté encargado del Poder Ejecutivo, y a falta de éste, por el Vocal de la Corte Suprema.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "91",
+   "etiqueta": "Art. 91",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección IV. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 91.- El Presidente, o el Encargado del Poder Ejecutivo, debe oír el dictamen del Consejo de Estado, en los casos siguientes: para dar o rehusar su sanción a los proyectos de ley y demás actos legislativos que le pase el Congreso: para convocar a éste extraordinariamente: para solicitar del mismo Congreso el decreto que le autorice a declarar la guerra; y para los demás casos prescritos por la Constitución y las leyes, o en que el Ejecutivo tenga a bien pedir su dictamen, con el que puede conformarse o no.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "92",
+   "etiqueta": "Art. 92",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Ejecutivo · Sección IV. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 92.- Corresponde al Consejo de Estado:\n1. Conceder o negar, bajo su responsabilidad, al Poder Ejecutivo las facultades extraordinarias, y retirarlas, cuando haya pasado el peligro;\n2. Admitir y preparar para el Congreso los recursos de queja que se propongan contra los Ministros de la Corte Suprema;\n3. Ejercer las demás atribuciones que le prescriben la Constitución y las leyes; y\n4. Llenar, en receso del Congreso, las vacantes de los Consejeros de Estado, excepto las del Designado y de los Secretarios del Despacho.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "93",
+   "etiqueta": "Art. 93",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 93.- La justicia se administra en la República por la Corte Suprema, las Cortes Superiores y los demás tribunales y juzgados que la Constitución y la ley establecen.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "94",
+   "etiqueta": "Art. 94",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 94.- Para ser Ministro de la Corte Suprema se requiere:\n1. Ser ecuatoriano en ejercicio de los derechos de ciudadanía;\n2. Tener treinta y cinco años cumplidos de edad; y\n3. Haber ejercido por ocho años la profesión de abogado, con buen crédito.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "95",
+   "etiqueta": "Art. 95",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 95.- Para ser Ministro de las Cortes Superiores se requiere:\n1. Ser ecuatoriano en ejercicio de la ciudadanía;\n2. Haber ejercido en la República, por cinco años, la profesión de abogado, con buen crédito; y\n3. Tener treinta años cumplidos de edad.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "96",
+   "etiqueta": "Art. 96",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 96.- Los Ministros de la Corte Suprema de Justicia, del Tribunal de Cuentas y de las Cortes Superiores serán elegidos por el Congreso, por mayoría absoluta de votos. En receso del Congreso, la Corte Suprema será la que conozca de las excusas y renuncias de sus miembros y de los de las Cortes Superiores, y llene interinamente las vacantes.\nLa misma facultad tiene el Tribunal de Cuentas, respecto de sus miembros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "97",
+   "etiqueta": "Art. 97",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 97.- La ley designa el número de vocales que deben componer la Corte Suprema, las Cortes Superiores y el Tribunal de Cuentas, la provincia o provincias en que ejercen jurisdicción, sus atribuciones, las de los juzgados de primera instancia, modo y forma con que ha de procederse en el nombramiento de éstos, y la duración del cargo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "98",
+   "etiqueta": "Art. 98",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 98.- A las discusiones de los proyectos de ley presentados por la Corte Suprema, puede asistir uno de sus Ministros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "99",
+   "etiqueta": "Art. 99",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 99.- En ningún juicio habrá más de tres instancias. Los tribunales y juzgados, que no sean de hecho, fundarán siempre sus sentencias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "100",
+   "etiqueta": "Art. 100",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 100.- Los Magistrados y los jueces son responsables de su conducta en el ejercicio de sus funciones, de la manera que determine la ley; pero no pueden ser suspensos de sus destinos sin que preceda el auto motivado, por el que se declare haber lugar a formación de causa, ni destituidos sino en virtud de sentencia judicial.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "101",
+   "etiqueta": "Art. 101",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 101.- Los Magistrados de la Corte Suprema, de las Cortes Superiores y del Tribunal de Cuentas duran en sus destinos cuatro años, pudiendo ser reelegidos; mas les está prohibido admitir otro empleo, a no ser el de Consejero de Estado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "102",
+   "etiqueta": "Art. 102",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del régimen administrativo interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 102.- El territorio de la República se divide en Provincias, Cantones y Parroquias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 23
+     }
+    }
+   ]
+  },
+  {
+   "num": "103",
+   "etiqueta": "Art. 103",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del régimen administrativo interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 103.- En cada Provincia habrá un Gobernador, que será agente inmediato del Poder Ejecutivo; en cada Cantón, un Jefe Político; y en cada Parroquia, un Teniente. La ley determinará sus atribuciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "104",
+   "etiqueta": "Art. 104",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del régimen administrativo interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 104.- Para la administración de los intereses seccionales habrá Cámaras Provinciales en los lugares que determine la ley, y Municipalidades en todos los Cantones, sin más dependencia que la establecida por ella o por la Constitución. La ley determina sus atribuciones en todo lo concerniente a la policía, educación e instrucción de los habitantes de la localidad, mejoras materiales, creación, recaudación, manejo e inversión de sus rentas, fomento de los establecimientos públicos y demás objetos a que deban contraerse.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "105",
+   "etiqueta": "Art. 105",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del régimen administrativo interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 105.- No se ejecutan los acuerdos municipales en todo lo que se oponga a la Constitución o a las leyes; y, caso que, sobre ésta materia se suscitare alguna controversia entre la Municipalidad y la autoridad política, se decidirá por la Corte Suprema de Justicia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "106",
+   "etiqueta": "Art. 106",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del régimen administrativo interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 106.- La provincia del Oriente, el Archipiélago de Galápagos, y, en general, todos los lugares que, por su aislamiento y distancia, no puedan ser gobernados por las leyes comunes, serán recogidos por leyes especiales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "107",
+   "etiqueta": "Art. 107",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 107.- Para la defensa de la soberanía e Independencia de la República y la conservación del orden interior, habrá Fuerza Militar permanente y Guardias Nacionales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "108",
+   "etiqueta": "Art. 108",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 108.- El mando y jurisdicción militar sólo se ejercen sobre las personas puramente militares y que se hallen en servicio activo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "109",
+   "etiqueta": "Art. 109",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 109.- Las autoridades militares no deben obedecer las órdenes superiores que tengan por objeto atentar contra los altos poderes nacionales, o que sean manifiestamente contrarias a la Constitución o las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "110",
+   "etiqueta": "Art. 110",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 110.- Ningún cuerpo armado puede hacer requisiciones, ni pedir auxilios de ninguna especie, sino a las autoridades civiles, en el modo y forma que determine la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "111",
+   "etiqueta": "Art. 111",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 111.- La Fuerza Armada se formará en adelante con individuos enganchados voluntariamente, o por contingente proporcional que dará cada provincia, llamando al servicio de las armas a los ciudadanos que deban prestarlo, conforme a la ley de conscripción.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "112",
+   "etiqueta": "Art. 112",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 112.- No puede hacerse del Tesoro Nacional gasto alguno, para el cual no hubiese aplicado el Congreso la cantidad correspondiente, ni en mayor suma que la señalada.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "113",
+   "etiqueta": "Art. 113",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 113.- No puede una misma persona o corporación ejercer simultáneamente la autoridad política y la militar o judicial.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "114",
+   "etiqueta": "Art. 114",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 114.- Todo empleado, al tomar posesión de su destino, prometerá sostener y defender la Constitución y cumplir los deberes que le impone su empleo. El que no hiciere libremente esta promesa, sin modificaciones, no será reputado ciudadano.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "115",
+   "etiqueta": "Art. 115",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 115.- Nadie puede gozar de dos sueldos del Tesoro Nacional, excepto en los casos de subrogación permitida por la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "116",
+   "etiqueta": "Art. 116",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 116.- En toda negociación para celebrar tratados internacionales de amistad y comercio, se propondrá que las diferencias entre las partes contratantes deban decidirse por arbitramiento de potencia o potencias amigas, sin apelar a la guerra.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "117",
+   "etiqueta": "Art. 117",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 117.- No se permitirá en el territorio de la República enganches o levas que tengan o puedan tener por objeto atacar la libertad o la Independencia, o perturbar el orden de otra nación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "118",
+   "etiqueta": "Art. 118",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 118.- En el Ecuador no habrá títulos, denominaciones ni condecoraciones de nobleza, ni distinciones hereditarias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "119",
+   "etiqueta": "Art. 119",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 119.- Nadie aceptará título, empleo, condecoración o gracia alguna de gobierno extranjero, sin permiso del Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "120",
+   "etiqueta": "Art. 120",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 120.- Se prohíbe la fundación de mayorazgos y toda clase de vinculaciones, y que haya en el Ecuador bienes raíces que no sean enajenables.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "121",
+   "etiqueta": "Art. 121",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 121.- Los edificios destinados para detención deben ser diversos de los de prisión y corrección.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "122",
+   "etiqueta": "Art. 122",
+   "epigrafe": "",
+   "ubicacion": "Título X. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 122.- Sólo el Congreso puede resolver o interpretar las dudas que ocurran en la inteligencia de alguno o algunos artículos de esta Constitución, y lo que se resuelva debe constar en una ley expresa.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 25
+     }
+    }
+   ]
+  },
+  {
+   "num": "123",
+   "etiqueta": "Art. 123",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De la reforma de la Constitución",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 123.- En cualquier tiempo en que la mayoría de cada una de las Cámaras de una legislatura ordinaria, juzgue conveniente la reforma de alguno o algunos artículos de esta Constitución, podrá proponerla a la próxima legislatura ordinaria; y si entonces fuere también acordada por la mayoría absoluta de cada una de las Cámaras, procediéndose con las formalidades prescritas en la Sección VI del Título V, será válida, y hará parte de la Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "124",
+   "etiqueta": "Art. 124",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 124.- La presente Asamblea Nacional, aún después de promulgada esta Constitución, puede dar las leyes, decretos o resoluciones que considere necesarias, y ejercer todas las demás atribuciones contenidas en el Artículo 47.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "125",
+   "etiqueta": "Art. 125",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 125.- La Asamblea elegirá, por esta vez, Presidente de la República, Designados para ejercer el Poder Ejecutivo, y Ministros de la Corte Suprema, del Tribunal de Cuentas y de las Cortes Superiores, como también Consejeros de Estado; haciendo estas elecciones por escrutinio secreto y mayoría absoluta de votos.\nPor ahora, en lugar del Senador y Diputado, Consejeros de Estado, se elegirán para el desempeño de este cargo dos miembros de la Asamblea.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "126",
+   "etiqueta": "Art. 126",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 126.- El Presidente que fuere elegido en la actualidad, concluirá sus funciones el día treinta de agosto de mil ochocientos ochenta y dos; y la reunión del primer Congreso ordinario será el diez de agosto de mil ochocientos ochenta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "127",
+   "etiqueta": "Art. 127",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 127.- La presente Asamblea Nacional puede ordenar, por un decreto especial, que se ponga en observancia el Código de Enjuiciamientos en materia civil, redactado por la Corte Suprema de la República. Este decreto será expedido, previo informe, de las comisiones de legislación, y con una sola lectura, del expresado Código, sin necesidad de sujetarlo a los trámites prescritos por la Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "128",
+   "etiqueta": "Art. 128",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Artículo 128.- Quedan en plena libertad los presos o perseguidos políticos que se encuentren dentro del territorio de la República, y no hubiesen sido autores de la última invasión a la Capital. Los que estén actualmente emigrados o extrañados, podrán volver al país cuando soliciten y obtengan salvoconducto del Ejecutivo. Esta restricción sólo regirá, cuando más tarde, hasta la reunión del próximo Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 27
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Expedición y promulgación",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1878-04-06",
+     "texto": "Dada en la Sala de Sesiones de la Asamblea Nacional, en Ambato, a treinta y uno de marzo de mil ochocientos setenta y ocho.\nEl Presidente de la Asamblea, Diputado por Guayaquil, José M. Urbina. El Vicepresidente, Diputado por Pichincha. Julio Castro. El Diputado por Imbabura, Pedro Rafael González, Obispo de Ibarra. El Diputado por Imbabura, Javier Endara. El Diputado por Imbabura, José Francisco Espinosa. El Diputado por Imbabura, Francisco A. Arboleda. El Diputado por Pichincha, Antonio Portilla. El Diputado por Pichincha, Cornelio E. Vernaza. El Diputado por Pichincha. Amable Enríquez Ante. El Diputado por Pichincha, Mantiel Stacey. El Diputado por Pichincha, Domingo Gangotena. El Diputado por Pichincha, Pedro José de Arteta. El Diputado por Pichincha, José M. Batallas. El Diputado por León, Rafael Quevedo. El Diputado por León, Lorenzo Espinoza de los Monteros. El Diputado por León, Juan Donoso. El Diputado por León, Modesto Albuja. El Diputado por León, Antonio Enrique Arcos. El Diputado por Tungurahua, Luis F. Ortega. El Diputado por Tungurahua, Francisco Barona. El Diputado por Tungurahua, José Álvarez. El Diputado por Tungurahua, Juan Guerrero Duprat. El Diputado por el Chimborazo, Víctor Proaño. El Diputado por el Chimborazo, Julio Mancheno. El Diputado por el Chimborazo, Juan Dávalos Echévez. El Diputado por el Chimborazo, Javier Sáenz. El Diputado por el Chimborazo, Daniel Salvador. El Diputado por el Chimborazo, José Mariano Borja. El Diputado por el Azuay, Juan Bautista Vázquez. El Diputado por el Azuay, Antonio J. Valdivieso. El Diputado por el Azuay, Federico González Suárez. El Diputado por el Azuay, Mariano Cueva. El Diputado por el Azuay, Juan de D. Corral. El Diputado por el Azuay, José Félix Chacón. El Diputado por Loja, Luis Fernando Riofrío. El Diputado por Loja, José M. Bermeo. El Diputado por Loja, Benigno Carrión. El Diputado por Loja, Miguel Castillo. El Diputado por Los Ríos, Agustín Leónidas Yerovi. El Diputado por Los Ríos, Lorenzo Rufo Peña. El Diputado por Los Ríos, Camilo Montenegro. El Diputado por Los Ríos, Miguel Seminario. El Diputado por Guayaquil, Pedro Carbo. El Diputado por Guayaquil, José Vélez. El Diputado por Guayaquil, José M. Sáenz. El Diputado por Guayaquil, Carlos Coello. El Diputado por Guayaquil, Tácito Cucalón. El Diputado por Manabí, Pedro Pablo Echeverría. El Diputado por Manabí, Francisco Boloña. El Diputado por Manabí, Nicolás Alarcón. El Diputado por Esmeraldas, Ramón Valdez. El Secretario, J. Gómez Carbo. El Secretario, Agustín Nieto.\nCasa de Gobierno en Ambato, a 6 de abril de 1878. Promúlguese y circúlese. Dado y firmado de mi mano, sellado con el gran sello de la República y refrendado por el Subsecretario de lo Interior Encargado del Despacho.\nIgnacio de Veintemilla.\nPor el Subsecretario de lo Interior, el de Guerra y Marina, Antonio J. Mata.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1878",
+      "nombre": "Constitución de 1878, promulgada en Ambato el 6 de abril de 1878",
+      "url": "https://web.archive.org/web/20130820171105id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1878.pdf",
+      "pagina": 27
+     }
+    }
+   ]
+  }
+ ]
+}

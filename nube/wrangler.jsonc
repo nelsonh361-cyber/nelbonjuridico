@@ -1,0 +1,19 @@
+// NelbonJuridico en Cloudflare Workers (plan gratis).
+// Publicar (crea un servicio en su cuenta de Cloudflare):  npx wrangler deploy
+{
+  "name": "leyes-en-linea",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "rules": [{ "type": "Data", "globs": ["**/*.traineddata"], "fallthrough": true }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "../web", "binding": "PAGINA", "run_worker_first": ["/api/*", "/salud"] },
+  "durable_objects": { "bindings": [{ "name": "LEYES", "class_name": "Leyes" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Leyes"] }],
+  // La revisión automática viene apagada. Para encenderla: REVISION "si" y crons ["0 12 * * *"], que son las 7h00 de Ecuador.
+  "vars": { "REVISION": "no" },
+  "triggers": { "crons": [] },
+  "observability": { "enabled": true }
+  // Secreto: CLAVE_CARGA (npx wrangler secret put CLAVE_CARGA). Lo usa la PC para enviar novedades.
+}

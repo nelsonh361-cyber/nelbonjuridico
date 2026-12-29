@@ -1,0 +1,43 @@
+[[p9]]
+Artículo 1.- Incorpórese, como Disposición General Tercera del Decreto Ejecutivo No. 83 de 11 de agosto de 2025, que reformó el Decreto Ejecutivo No. 308 de 26 de junio de 2024, la siguiente:
+[[p10]]
+Tercera. - Con la finalidad de reducir las asimetrías que puedan generarse entre los precios internacionales y los precios nacionales del diésel, gasolina extra y gasolina extra con etanol, del segmento automotriz, cuando concurran las condiciones previstas en la presente disposición, la Agencia de Regulación y Control de Hidrocarburos aplicará, de manera excepcional y temporal, un mecanismo de ajuste, el cual comprenderá las etapas de activación, implementación y salida:
+I. Activación
+El mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn) se activará únicamente cuando concurran, de manera simultánea, las siguientes condiciones:
+1. Que la variación acumulada del Precio de Paridad de Importación (PPI), correspondiente a los dos periodos inmediatamente anteriores (bimestral), registren una disminución igual o superior al quince por ciento (15 %).
+(PPIn / PPIn-2 - 1) * 100 ≤ -15%
+Donde:
+PPI: Precio de Paridad de Importación
+n = Período de cálculo actual
+n - 2 = Segundo período de cálculo inmediatamente anterior.
+2. Que, en hasta tres períodos de cálculo consecutivos inmediatamente anteriores a los períodos de reducción señalados en el numeral precedente, la variación acumulada positiva del Precio de Paridad de Importación (trimestral) sea igual o superior al cincuenta por ciento (50 %).
+(PPIn-2 / PPIn-5 - 1) * 100 ≥ 50%
+Donde:
+PPI: Precio de Paridad de Importación
+[[p11]]
+n - 2 = Segundo período de cálculo inmediatamente anterior.
+n - 5 = Quinto período de cálculo inmediatamente anterior.
+3. Que el cálculo del Precio de Venta en Terminal (PTn-1) correspondiente al período inmediatamente anterior y del Precio de Venta en Terminal (PTn) a determinar para el período actual conforme a la metodología del mecanismo de estabilización de precios, dé como resultado en cada período el límite superior de variación, equivalente al 5 %.
+(PTn / PTn-1 - 1) * 100 = 5%
+(PTn-1 / PTn-2 - 1) * 100 = 5%
+Donde:
+PT = Precio de Venta en Terminal.
+n = Período de cálculo actual
+n - 1 = Período de cálculo inmediatamente anterior.
+n - 2 = Segundo período de cálculo inmediatamente anterior.
+La verificación del cumplimiento de estas condiciones se realizará por una sola vez y activará de inmediato la regla de excepción.
+II. Implementación:
+Verificado el cumplimiento de las condiciones de activación, la reducción mensual del Precio de Venta en Terminal del periodo actual (PTn) a determinarse corresponderá al diez por ciento (10 %) de la variación acumulada del Precio de Paridad de Importación (PPI) registrada en los dos últimos períodos de cálculo, conforme a la metodología prevista en la presente disposición.
+El porcentaje de reducción así obtenido se aplicará al Precio de Venta en Terminal del periodo inmediato anterior (PTn-1). El límite máximo de reducción mensual será el uno coma cinco puntos porcentuales (1,5 %):
+[[p12]]
+(PPIn / PPIn-2 - 1) * 10% ≤ -1,5%
+Donde:
+PPI: Precio de Paridad de Importación
+n = Período de cálculo actual
+n - 2 = Segundo período de cálculo inmediatamente anterior.
+III.Salida:
+El mecanismo excepcional dejará de aplicarse cuando ocurra cualquiera de las siguientes circunstancias:
+1. El Precio de Paridad de Importación (PPI) correspondiente al período de cálculo sea igual o inferior al Precio de Venta en Terminal (PT) vigente.
+2. La variación mensual del Precio de Paridad de Importación del período actual (PPIn) respecto del PPI del período de cálculo inmediatamente anterior, sea positiva.
+3. El Precio de Venta en Terminal calculado para el período actual (PTn) sea inferior al Precio Base en terminal previstos en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.
+Verificadas cualquiera de estas circunstancias, el Precio de Venta en Terminal del periodo actual (PTn) volverá a determinarse conforme al mecanismo de estabilización previsto en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.

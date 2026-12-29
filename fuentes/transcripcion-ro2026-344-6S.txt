@@ -1,0 +1,19 @@
+[[p4]]
+Artículo 1.- Sustitúyase el acápite “II. Implementación” de la Disposición General Tercera del Decreto Ejecutivo No. 308 de 26 de junio de 2024, por el siguiente:
+II. Implementación
+Verificado el cumplimiento de las condiciones de activación, la reducción mensual del Precio de Venta en Terminal del periodo de cálculo (PTn) corresponderá al Precio de Venta en Terminal del periodo anterior (PTn-1) multiplicado por (1- α):
+PTn = PTn-1 * (1-α); donde α ∈ [0,0075; 0,0150]
+Donde:
+PTn = Precio de Venta en terminal del periodo actual
+PTn-1 = Precio de Venta en terminal del periodo inmediatamente anterior
+n = Período de cálculo actual
+n-1 = Periodo de cálculo inmediatamente anterior
+El factor α tomará valores que partirán desde el valor mínimo del rango comprendido entre 0,75% hasta llegar al 1,5%, donde la variación de dicho factor, a partir del segundo mes de entrada en vigencia del presente mecanismo, será equivalente a un tercio del rango mínimo de α.
+Artículo 2.- Sustitúyase el numeral 2 del acápite “III. Salida” de la Disposición General Tercera del Decreto Ejecutivo No. 308 de 26 de junio de 2024, por el siguiente:
+2. La variación del Precio Paridad de Importación del periodo actual (PPIn) respecto al Precio Paridad de Importación de cuatro periodos anteriores (PPIn-4) sea igual o superior al cuarenta por ciento (≥40%).
+[[p5]]
+(PPIn / PPIn-4 - 1) * 100 ≥ 40%
+Artículo 3.- En la Disposición General Tercera del Decreto Ejecutivo No. 308 de 26 de junio de 2024, agréguese al final del acápite III “Salida” el siguiente inciso:
+Mientras no se configure alguna de las circunstancias previstas en el presente acápite, el mecanismo excepcional continuará aplicándose automáticamente en cada período de cálculo, manteniendo la reducción mensual conforme las condiciones establecidas en la sección de implementación del mecanismo.
+DISPOSICIÓN TRANSITORIA
+Única.- La Agencia de Regulación y Control de Hidrocarburos - ARCH actualizará la resolución que fija la “Tarifa de uso de Infraestructura Hidrocarburífera” para el componente CuIn, conforme al esquema de tarifas, en un término de sesenta (60) días, contado a partir de la salida del mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn).

@@ -1,0 +1,47 @@
+[[p31]]
+Artículo 3.- Al final del artículo 195 del Código Orgánico de Organización Territorial, Autonomía y Descentralización, agréguese un nuevo literal, h), con el siguiente texto:
+“h) Número de kilómetros existentes, planificados y proyectados de vías rurales:
+Para este criterio se aplicará la siguiente fórmula de cálculo:
+CriterioVialᵢ = [DenVialᵢ − min(DenVial)] / (max(DenVial) − min(DesnVial)) + (TiemPromᵢ − min(TiemProm)) / (max(TiemProm) − min(TiemProm)) + (PoblaRurCerᵢ − mini(PoblaRurCer)) / (max(PoblaRurCer) − min(PoblaRurCer)) + (PuntCritᵢ − min(PuntCrit)) / (max(PuntCrit) − min(PuntCrit)
+Las variables representan:
+DenVial: La densidad vial del gobierno autónomo descentralizado i.
+max(DenVial): Máximo de la densidad vial territorial de los gobiernos autónomos Descentralizados.
+min(DenVial): Mínimo de la densidad vial territorial de los gobiernos autónomos Descentralizados.
+TiemProm: Tiempo promedio de desplazamiento entre los poblados rurales a los establecimientos de salud en el territorio del gobierno autónomo descentralizado i.
+max(TiemProm): Máximo de tiempo promedio de desplazamiento entre los poblados rurales a los establecimientos de salud de los gobiernos autónomos Descentralizados.
+min(TiemProm): Mínimo de tiempo promedio de desplazamiento entre los poblados rurales a los establecimientos de salud de los gobiernos autónomos Descentralizados.
+[[p32]]
+PoblaRurCer: Porcentaje de poblados rurales cercanos a la red vial del gobierno autónomo descentralizado i.
+max(PoblaRurCer): Máximo porcentaje de poblados rurales cercanos a la red vial de los gobiernos autónomos descentralizados.
+min(PoblaRurCer): Mínimo porcentaje de poblados rurales cercanos a la red vial de los gobiernos autónomos descentralizados.
+PuntCrit: Puntos críticos solucionados de la red vial del gobierno autónomo descentralizado i.
+max(PuntCrit): Máximo de los puntos críticos solucionados de la red vial de los gobiernos autónomos descentralizados.
+min(PuntCrit): Mínimo de los puntos críticos solucionados de la red vial de los gobiernos autónomos descentralizados.
+La fórmula y sus variables arriba mencionadas se definirán de la siguiente manera:
+Criterio Vial: Se define como la sumatoria estandarizada de la densidad vial, el tiempo de llegada promedio a centros de salud, los poblados rurales cercanos a la red vial, y los puntos críticos solucionados.
+La densidad vial del gobierno autónomo descentralizado i, es igual a:
+DenVialᵢ = (kmTotᵢ + kmEjeᵢ) / Extᵢ
+Las variables representan:
+kmTotᵢ: Kilómetros totales rurales en el territorio del gobierno autónomo descentralizado i.
+kmEje: Kilómetros rurales totales ejecutados del total planificado y proyectado en el territorio del gobierno autónomo descentralizado i.
+Extᵢ: Extensión territorial bajo el gobierno autónomo descentralizado i
+El tiempo promedio de desplazamiento entre los poblados rurales a los establecimientos de salud en el territorio del gobierno autónomo descentralizado i, es igual a:
+[[p33]]
+TiemPromᵢ = ∑ⱼ∈ᵢ TiemPromPoblaRurⱼ / TotPoblaRurⱼ
+Las variables representan:
+∑(TiemPromPoblaRurⱼ): Sumatoria del tiempo de desplazamiento de los poblados rurales j del gobierno autónomo descentralizado i.
+TotPoblaRurⱼ: Total poblados rurales j del gobierno autónomo descentralizado i.
+J: Sumatoria todos los poblados rurales de la provincia i.
+El porcentaje de poblados rurales cercanos a la red vial del gobierno autónomo descentralizado i, es igual a:
+PoblaRurCerᵢ = ∑ⱼ∈ᵢ PoblaRurCerⱼ / TotPoblaRurⱼ
+Las variables representan:
+∑(PoblaRurCerᵢ): Sumatoria de poblados rurales j a más de 3 kilómetros de la red vial estatal y provincial de los poblados rurales j del gobierno autónomo descentralizado i.
+TotPoblaRurᵢ: Total de poblados rurales j del gobierno autónomo descentralizado i.
+J: Sumatoria de todos los poblados rurales de la provincia i.
+Porcentaje de puntos críticos de la red vial rural solucionados del gobierno autónomo descentralizado i es igual a:
+PuntCritᵢ = PuntCritᵢ / TotPuntCritᵢ
+Las variables representan:
+[[p34]]
+PuntCritᵢ: puntos críticos solucionados de la red vial del gobierno autónomo descentralizado i.
+TotPuntCritᵢ: Total puntos críticos de la red vial del gobierno autónomo descentralizado i.”
+DISPOSICIONES GENERALES

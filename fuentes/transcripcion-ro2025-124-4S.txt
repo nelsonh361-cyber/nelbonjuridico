@@ -1,0 +1,68 @@
+[[p32]]
+A).- Sustitúyanse los numerales 2.1.1, 2.1.2; y, 2.1.3 del artículo 2, por los siguientes numerales:
+2.1.1. Cálculo del precio de venta en terminales
+Para la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.
+Para la determinación del mecanismo de estabilización, se requiere estimar tres componentes:
+- Precio de paridad de importación con margen de abastecedora (PPImgn)
+- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).
+- Precio de venta en terminal del periodo de cálculo (PTn)
+Donde:
+n = periodo de cálculo
+n-1 = periodo de cálculo anterior
+2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)
+Es el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.
+Los componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:
+PPIn = PM + Flete + Seguro + CuIn + Cf n-1
+Donde:
+PM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.)
+Flete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)
+[[p33]]
+Seguro = (PM + Flete) *0,05%
+CuIn = Tarifa de uso de infraestructura hidrocarburífera
+Cf n-1 = Costo financiero del período de cálculo anterior
+Consideraciones:
+Para el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional.
+Para el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.
+El CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.
+El desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.
+Precio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.
+Los componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:
+PPImgn = PPIn + Mgan
+Donde:
+PPIn = Precio de Paridad de Importación sin margen de abastecedora
+Mgan = Margen de abastecedora
+El margen de abastecedora se obtendrá de la siguiente manera:
+Mgan = PPIn * Rtn
+[[p34]]
+Donde:
+Rtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.
+2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)
+PTn = PTn-1 * (1+a)
+Donde:
+a: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1
+a = (PPImgn / PTn-1 - 1) * 100
+Condición:
+- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)
+- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)
+- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.
+El componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,229421 USD/galón sin IVA.
+2.1.4. Precio de Venta al Público
+2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:
+PVPsn = (PTn + Mgc) * (1 +IVAn)
+2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:
+[[p35]]
+- Diésel premium (valor sin IVA):
+Mgc = 0,128438 USD/galón
+2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.
+La diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.
+B).- En el numeral 2.2.2 del artículo 2, en la fórmula que detalla los componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, suprímase el término Cf n-1
+C).- Elimínese el numeral 6.2 del artículo 6.
+D).- Sustitúyase la Disposición General Segunda por la siguiente:
+SEGUNDA.- La Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, calculará y publicará los precios en terminal y de venta al público a nivel de surtidor del diésel y las gasolinas extra y extra con etanol del segmento automotriz, hasta el día 11 de cada mes, precios que estarán vigentes a partir de las 00h00 del día 12 de cada mes.
+E).- Elimínese la Disposición General Décima Sexta.
+F).- Elimínese la Disposición General Décima Séptima.
+G).- Elimínese la Disposición General Vigésima Segunda.
+DISPOSICIONES TRANSITORIAS
+PRIMERA.- Se establece por esta única vez, el precio de venta al público a nivel de surtidores y/o dispensadores de diésel premium del segmento automotriz en USD 2.80/galón, mismo que se aplicará a partir de la vigencia del presente Decreto Ejecutivo hasta el 11 de diciembre de 2025. Posterior a este período se aplicará el mecanismo de estabilización de precios establecido en este Decreto Ejecutivo.
+[[p36]]
+SEGUNDA.- EP Petroecuador deberá reducir progresivamente el contenido de azufre en el diésel premium hasta alcanzar, en un plazo máximo de 12 meses, las cincuenta partes por millón (equivalente a la calidad EURO IV).

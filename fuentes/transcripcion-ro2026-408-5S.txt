@@ -1,0 +1,6 @@
+[[p4]]
+Artículo 1.- Sustitúyase el numeral 2 del acápite III, denominado “Salida”, de la Disposición General Tercera del Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos, por el siguiente texto:
+2. La variación del Precio Paridad de Importación del periodo de cálculo actual (PPIn) respecto al Precio Paridad de Importación de cinco periodos anteriores (PPIn-5) sea igual o superior al cuarenta por ciento (≥40%).
+(PPIn / PPIn-5 - 1) * 100 ≥ 40%
+DISPOSICIÓN TRANSITORIA
+Única.- A fin de captar la reducción promedio de los precios de diésel premium y gasolinas en el mercado internacional, por esta única vez, para el cálculo del PTn del diésel premium y gasolinas extra y extra con etanol, segmento automotriz, se aplicará 0,017 para el valor de α; conforme la fórmula del primer inciso del acápite II, denominado “Implementación”: PTn = PTn-1 * (1-α).

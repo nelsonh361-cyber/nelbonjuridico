@@ -1,0 +1,145 @@
+[[p47]]
+del Estado, la Policía Nacional y demás entidades competentes, definirán el estándar único de reporte y desarrollarán la herramienta tecnológica correspondiente.
+Hasta la definición y adopción del estándar único de reporte, los sujetos obligados del sector financiero deberán remitir la información en la forma y condiciones que determine la Unidad de Análisis Financiero y Económico (UAFE).
+TERCERA.- El Ministerio de Gobierno en el plazo de cuatro (4) meses, contados a partir de la publicación del presente Reglamento en el Registro Oficial, habilitará el Sistema Unificado de Información de las Organizaciones Sociales sin Fines de Lucro a la SEPS, UAFE y el SRI, a través de interoperabilidad, con la finalidad de que se ejerza un efectivo control de acuerdo a lo dispuesto en este Reglamento.
+CUARTA.- Para la aplicación del pago del anticipo del año 2025 las empresas podrán declarar y pagar hasta el mes de noviembre de 2025, considerando el vencimiento de los plazos para declarar y pagar las retenciones en la fuente de Impuesto a la Renta del periodo septiembre 2025.
+Cuando una fecha de vencimiento coincida con fines de semana o feriados nacionales o locales, se trasladará al siguiente día hábil, en caso de que esta nueva fecha de vencimiento se traslade al siguiente mes, la fecha de vencimiento corresponderá al último día hábil del mes de vencimiento.
+El contribuyente podrá diferir el pago hasta en 2 cuotas iguales, a pagarse en los meses de noviembre y diciembre de 2025, considerando el vencimiento de los plazos para declarar y pagar las retenciones en la fuente de Impuesto a la Renta de los periodos septiembre, octubre y noviembre de 2025. No se otorgará convenio de pago adicional para el pago de este anticipo.
+QUINTA.- Respecto del anticipo sobre utilidades no distribuidas a pagarse en el ejercicio 2025, las sociedades deberán realizar el cálculo con base en la declaración del impuesto a la renta del ejercicio fiscal 2024, observando la siguiente fórmula:
+(+) Utilidad del ejercicio = casilla 615 del formulario de declaración de impuesto a la renta del ejercicio fiscal 2024.
+(-) Pérdida del ejercicio casilla 616 del formulario de declaración de impuesto a la renta del ejercicio fiscal 2024.
+[[p48]]
+(+) Utilidades acumuladas de ejercicios anteriores = casilla 611 del formulario de declaración de impuesto a la renta del ejercicio fiscal 2024.
+(-) Pérdidas acumuladas de ejercicios anteriores casilla 612 del formulario de declaración de impuesto a la renta del ejercicio fiscal 2024.
+(+/-) Ajuste del año 2024 por Valoración de Ingresos por el método de participación (empresas que reconocen el ingreso por inversiones en otras sociedades bajo el método de participación).
+(-) Dividendos distribuidos desde el 1 de enero al 31 de julio de 2025.
+A este resultado se aplicará la tarifa que corresponda según la tabla del artículo 39.2.1. de la Ley de Régimen Tributario Interno.
+Para la aplicación del presente artículo, las instituciones del sistema financiero y de seguros no considerarán el monto de utilidades que se encuentren impedidas de distribuir por disposición de la entidad de control correspondiente.
+SEXTA.- Para efectos del cálculo del anticipo sobre utilidades no distribuidas a pagarse en 2025, previsto en el artículo 39.2.1. de la Ley de Régimen Tributario Interno, serán vinculantes para los contribuyentes las declaraciones de impuesto a la renta de 2024 presentadas hasta el 31 de julio de 2025, sin considerar las declaraciones modificatorias o sustitutivas.
+SÉPTIMA.- Para la aplicación de la condonación de tributos dispuesta en la Disposición Transitoria Novena de la Ley Orgánica de Transparencia Social, las administraciones tributarias únicamente deberán considerar los impuestos propios del sujeto pasivo empresa pública en liquidación de la Función Ejecutiva determinadas hasta la publicación de la Ley, así como las sanciones por contravenciones y faltas reglamentarias. No son susceptibles de esta condonación aquellos tributos originados por impuestos retenidos o percibidos.
+OCTAVA.- De manera excepcional, para efectos de la compensación o devolución del anticipo previsto en el artículo 39.2.1 de la Ley de Régimen Tributario Interno, correspondiente a los ejercicios 2025 y 2026, también se considera capitalización la adquisición de activos productivos nuevos, propiedad, planta y equipo, activos intangibles, activos biológicos y/o inventarios realizada por el sujeto pasivo durante los dos ejercicios fiscales inmediatos anteriores a la fecha de publicación de la Ley Orgánica de Transparencia Social en el Registro Oficial, siempre que se satisfagan las condiciones establecidas en el reglamento y se encuentren plenamente incorporados al proceso productivo de bienes y servicios vinculados con una o más actividades económicas del sujeto pasivo.
+[[p49]]
+La adquisición de estos activos detallados en el inciso anterior deberá estar sustentada en los elementos probatorios y registros contables pertinentes; el Servicio de Rentas Internas podrá establecer procedimientos específicos para la verificación de esta información.
+NOVENA.- Las compañías holding o tenedoras de acciones no estarán sujetas al pago del anticipo previsto en el artículo 39.2.1 de la Ley de Régimen Tributario Interno, en el ejercicio 2025.
+DISPOSICIONES REFORMATORIAS
+PRIMERA.- En el Reglamento del Código Orgánico de Planificación y Finanzas Públicas, a continuación de la Disposición General Séptima, incorpórese la siguiente:
+'OCTA VA.- En aplicación de lo dispuesto en las disposiciones generales Trigésima Tercera y Trigésima Sexta del Código Orgánico de Planificación y las Finanzas Públicas, se encuentran exentas del pago de todo tributo de carácter nacional y subnacional, toda forma de transferencia de dominio o enajenación de bienes muebles o inmuebles, exclusivamente a operaciones entre entidades del sector público, cuando estas intervengan como compradoras, beneficiarias o en cualquier otra calidad. Esta exoneración se extiende a los casos en los que las transferencias se realizan con el objeto de extinguir obligaciones con el sector privado, a título de dación en pago.
+SEGUNDA.- En el Reglamento para la Aplicación de la Ley de Régimen Tributario Interno, realícense las siguientes reformas:
+1. En el quinto artículo innumerado posterior al artículo 7, a continuación del tercer inciso, agréguese los siguientes:
+"Así también, se considera distribución de dividendos a las donaciones efectuadas a los accionistas, a sus partes relacionadas o a sus parientes hasta el cuarto grado de consanguinidad y segundo de afinidad.
+[[p50]]
+De igual forma, constituye distribución de dividendos toda figura que tenga como propósito la descapitalización de una sociedad, cuando estos capitales provengan de utilidades no distribuidas.
+Se excluye del concepto de distribución de dividendos a los rendimientos que otorguen los Fondos de Inversión o Fideicomisos de Inversión; en estos casos estos ingresos se sujetarán al régimen general de impuesto a la renta.
+2. Sustitúyase el tercer artículo innumerado posterior al artículo 67 por el siguiente:
+"Art. (...).- Formas de determinar la utilidad.- Para efectos de determinar la utilidad, se tomará el mayor valor, entre el valor patrimonial proporcional de la sociedad correspondiente al ejercicio fiscal inmediato anterior a aquel en el que se efectúa la enajenación y el valor de adquisición; en relación con el valor real de la enajenación.
+En caso de herencias, legados o donaciones, se considerará como costo exclusivamente el valor patrimonial proporcional.
+No se considerarán para el cálculo del valor patrimonial proporcional a las utilidades no distribuidas. Para la aplicación de este artículo se entiende como utilidad distribuida únicamente a aquella cuya distribución a los socios ha sido dispuesta y así conste en las actas de la junta general de accionistas o del máximo órgano de decisión de la sociedad, según corresponda, y que se encuentre pagada o contablemente registrada en el pasivo, todo lo que no cumpla con este criterio se considerará como utilidad no distribuida, independientemente de la cuenta contable en que esté registrada.
+Tampoco se consideran para el cálculo del Valor Patrimonial Proporcional los ajustes derivados de revalorizaciones de activos que se reconozcan directamente en el patrimonio, sin que hayan afectado los resultados del ejercicio.
+Cuando los derechos representativos de capital que se enajenen, se hayan adquirido en varias transacciones y en diferentes momentos, se utilizará el método para valoración de inventario Primeras Entradas Primeras Salidas PEPS.
+Para efectos de la aplicación del presente artículo, el Servicio de Rentas Internas podrá verificar los criterios de valoración utilizados en las operaciones.
+[[p51]]
+3. Sustitúyase el artículo 125 por el siguiente:
+"Art. 125.- Retención por dividendos. - Cuando una sociedad residente o un establecimiento permanente en el Ecuador distribuya dividendos actuará de la siguiente manera:
+1. Las sociedades que distribuyan dividendos retendrán el 100% del impuesto causado.
+2. Cuando la distribución de dividendos sea a favor de personas naturales residentes en el Ecuador, la base imponible para la determinación del impuesto causado será el valor distribuido considerando una franja exenta de tres salarios unificados del trabajador en general, respecto de cada sociedad que distribuya el dividendo, y dentro de un mismo periodo fiscal. En caso de que una sociedad realice dos o más distribuciones en el año, el valor de franja exenta aplicada en el año nunca podrá superar los tres salarios unificados del trabajador en general. En estos casos, el comprobante de retención se emitirá a nombre del titular de los derechos representativos de capital o su equivalente.
+El beneficiario del dividendo deberá reportar el monto del dividendo en su declaración de Impuesto a la Renta. En caso de que el beneficiario del dividendo no haya sido sujeto de retención por la empresa que distribuye, deberá declarar y pagar el impuesto considerando la franja exenta por empresa.
+3. Cuando la distribución del dividendo sea a favor de una persona no residente en el Ecuador, siempre que los dividendos no sean atribuibles a establecimientos permanentes en el país, cuyo beneficiario efectivo sea una persona natural residente en el Ecuador, se aplicará de igual forma lo estipulado en el numeral anterior. En estos casos, el comprobante de retención se emitirá a nombre del beneficiario efectivo residente en el Ecuador.
+4. Cuando la distribución se realice directamente a personas no residentes en el Ecuador, siempre que los dividendos no sean atribuibles a establecimientos permanentes en el país, y el beneficiario efectivo no sea residente en el Ecuador, el comprobante de retención se emitirá a nombre del no residente, titular directo de los derechos representativos de capital, en el momento de la distribución del dividendo.
+[[p52]]
+5. Cuando una sociedad residente o un establecimiento permanente en el Ecuador distribuya dividendos a favor de un no residente en el Ecuador, siempre que los dividendos no sean atribuibles a establecimientos permanentes en el país, incumpliendo el deber de informar sobre su composición societaria en forma previa a la distribución, se efectuará la retención en la fuente del impuesto a la renta del 14%, únicamente respecto del porcentaje de aquellos beneficiarios sobre los cuales se ha omitido esta obligación. El comprobante de retención se emitirá a nombre del no residente, titular directo de los derechos representativos de capital, en el momento de la distribución del dividendo.
+Se configura el incumplimiento de la obligación de reportar cuando la sociedad no haya informado sobre su composición societaria, incluyendo lo relativo a los beneficiarios efectivos, en el plazo y formas que establezca el Servicio de Rentas Internas mediante resolución.
+6. Cuando una sociedad residente o un establecimiento permanente en el Ecuador distribuya dividendos a favor de una persona no residente en el Ecuador y se verifica la concurrencia de los siguientes supuestos: a) que en cualquier nivel de la cadena de propiedad exista un residente en un paraíso fiscal o jurisdicción de menor imposición; y, b) que el beneficiario efectivo del dividendo sea residente en el Ecuador, se aplicará una tarifa del 14%, únicamente respecto del porcentaje de aquellos beneficiarios que incurran en estos supuestos. En estos casos, el comprobante de retención se emitirá a nombre del beneficiario efectivo residente en el Ecuador.
+7. No procederá retención en la fuente en los casos de exención establecidos en el artículo 15 de este reglamento, ni en los casos que la franja exenta para personas naturales residentes en el Ecuador sea igual o mayor al dividendo distribuido; sin embargo, se deberá emitir el respectivo comprobante con la retención en cero.
+Lo dispuesto en el presente artículo aplica también para las utilidades, dividendos o beneficios anticipados, sin perjuicio de la retención respectiva que constituye crédito tributario para la sociedad que efectúe el pago.
+4. A continuación del artículo 126, incorpórese los siguientes:
+"Art. (...).- Pago a cuenta sobre las utilidades no distribuidas.- Las sociedades residentes y los establecimientos permanentes en el Ecuador de sociedades no residentes que, hasta el 31 de julio del ejercicio fiscal corriente, no distribuyan las utilidades acumuladas de los ejercicios anteriores, pagarán un anticipo con base en un porcentaje de dicho saldo de conformidad con el artículo 39.2.1 de la Ley de Régimen Tributario Interno.
+[[p53]]
+"Art. (...).- Cálculo del pago a cuenta.- Los contribuyentes deberán realizar el cálculo del anticipo sobre utilidades no distribuidas con base en la siguiente fórmula:
+1. (+) Utilidad o (-) pérdida del ejercicio fiscal inmediato anterior (utilidad o pérdida contable menos participación laboral, menos gasto de impuesto a la renta, menos la reserva legal, en el porcentaje exigido por la normativa de la materia).
+2. (+/-) Utilidades o pérdidas acumuladas de ejercicios anteriores distintos al señalado en el numeral 1.
+3. (-) Distribución de dividendos efectuada entre el 1 de enero y el 31 de julio del ejercicio fiscal en el cual se determina el anticipo.
+4. (-) Capitalización de las utilidades según lo dispuesto en la Ley de Régimen Tributario Interno y el presente reglamento, efectuada entre el 1 de enero y el 31 de julio del ejercicio fiscal en el cual se determina el anticipo.
+5. (+/-) Ajuste por Valoración de Ingresos por el método de participación del periodo anterior.
+Para la aplicación del numeral 1 del presente artículo, las instituciones del sistema financiero y de seguros no considerarán el monto de utilidades que se encuentren impedidas de distribuir por disposición de la entidad de control correspondiente.
+"Art. (...).- Formas y fechas de pago.- Las sociedades sujetas al anticipo previsto en el artículo 39.2.1 de la Ley de Régimen Tributario Interno deberán declarar y pagar, durante el mes de agosto de cada año, el valor del anticipo determinado según el noveno dígito del RUC, conforme la siguiente tabla:
+[[p54]]
+Noveno dígito del RUC | Fecha de pago
+1 | 10 de agosto
+2 | 12 de agosto
+3 | 14 de agosto
+4 | 16 de agosto
+5 | 18 de agosto
+6 | 20 de agosto
+7 | 22 de agosto
+8 | 24 de agosto
+9 | 26 de agosto
+0 | 28 de agosto
+Cuando una fecha de vencimiento coincida con fines de semana o feriados nacionales o locales, se trasladará al siguiente día hábil, en caso de que esta nueva fecha de vencimiento se traslade al siguiente mes, la fecha de vencimiento corresponderá al último día hábil del mes de vencimiento.
+Para el caso de contribuyentes especiales presentarán y pagarán hasta el día once (11) del respectivo mes de vencimiento de cada obligación, sin atender al noveno dígito de su Registro Único de Contribuyentes. Cuando esta fecha coincida con días de descanso obligatorio o feriados nacionales o locales, aquella se trasladará al día hábil siguiente a esta.
+El contribuyente podrá diferir el pago hasta en 3 cuotas iguales que se pagarán en agosto, septiembre y octubre de cada año, considerando de igual forma el noveno dígito del RUC, según lo previsto en este artículo. No se otorgará convenio de pago adicional para el pago de este anticipo.
+No tienen la obligación de presentar la declaración de este anticipo las sociedades que no superen la fracción exenta para el pago establecido en el presente artículo.
+"Art. (...).- Extinción del crédito por pago a cuenta.- Las sociedades sujetas al pago del anticipo por utilidades no distribuidas, podrán compensar o recuperar este crédito, en los siguientes casos:
+1) Siempre que se haya realizado la distribución de dividendos, el contribuyente podrá compensar el crédito con el valor a pagar por retenciones efectuadas en la distribución de los dividendos derivados de las utilidades acumuladas.
+[[p55]]
+En los casos en que, pese a haber realizado la distribución de dividendos, el contribuyente no logre compensar íntegramente el crédito, podrá compensar el saldo con el impuesto a la renta del periodo fiscal en el que distribuya los dividendos, o con el impuesto a la renta causado de otros periodos. La compensación podrá realizarse hasta dentro de tres años desde que el crédito se hizo exigible.
+El saldo del crédito que no haya podido ser compensado luego del procedimiento previsto en el presente numeral, podrá ser devuelto dentro de los plazos de prescripción previstos en la ley.
+La compensación, así como la devolución del anticipo, se realizará en la misma proporción del valor distribuido.
+2) Cuando realizare la capitalización de utilidades según las condiciones del artículo posterior, el contribuyente podrá compensar el anticipo con el impuesto a la renta causado de cualquier periodo, siempre que, hasta el 31 de diciembre del año en que se realiza el aumento de capital, se perfeccione el mismo con la inscripción de la escritura respectiva en el Registro Mercantil, o el trámite que corresponda según el tipo de sociedad. El saldo del crédito que no haya podido ser compensado luego del procedimiento previsto en el presente inciso, podrá ser devuelto dentro de los plazos previstos en la ley.
+Las compañías holding y las sociedades sujetas al régimen de impuesto a la renta único, podrán acceder a la devolución del crédito a partir del primer día del mes siguiente al que realicen la capitalización o la distribución de dividendos, en la parte en la que el crédito no se hubiese compensado, hasta dentro del plazo previsto en el artículo 305 del Código Tributario.
+La compensación, así como la devolución del anticipo, se realizará en la misma proporción del monto de utilidades reinvertidas.
+Las sociedades que no distribuyan ni capitalicen las utilidades acumuladas, durante los dos ejercicios fiscales posteriores al cual se pague la obligación establecida en el presente artículo, no podrán compensarlo; tampoco podrán acceder a su devolución. En estos casos, el saldo de los valores pagados se registrará como gasto no deducible en el ejercicio fiscal en el que fenezca dicho plazo.
+[[p56]]
+"Art. (...).- Crédito del pago a cuenta por capitalización de utilidades.- El pago del anticipo dará lugar a crédito tributario, que podrá ser compensado o devuelto según las reglas previstas en este reglamento, cuando la capitalización de las utilidades se realice cumpliendo alternativamente cualquiera de las siguientes condiciones:
+a) Adquisición de activos productivos nuevos.- Se entenderá por adquisición de activos productivos nuevos la compra de propiedad, planta y equipo, activos intangibles, activos biológicos, siempre que dichos bienes estén destinados exclusivamente al proceso productivo y/o comercial de bienes y servicios vinculados con una o más actividades económicas del sujeto pasivo.
+Se reputa activos productivos nuevos los adquiridos a partir del 28 de agosto de 2025, los que deberán estar incorporados al giro productivo declarado por el sujeto pasivo. El mero cambio de propiedad de activos que hayan estado en funcionamiento u operación, no se consideran activos nuevos. Tampoco constituyen activos nuevos aquellos que se localicen en el exterior.
+b) Adquisición de inventarios nuevos a partir del 28 de agosto de 2025, se incluyen materias primas, insumos, productos intermedios y bienes terminados que formen parte del ciclo operativo del negocio, cuya adquisición esté directamente relacionada con la generación de ingresos y se encuentren registrados conforme a las normas contables y tributarias vigentes.
+c) Generación de empleo.- Para efectos de este Reglamento, se entiende por año base el ejercicio fiscal inmediatamente anterior al año en que se realice la inversión que da derecho a la compensación o devolución. De manera excepcional, para el primer cálculo aplicable tras la publicación de la Ley en el Registro Oficial, se considerarán como plazas previas las existentes el día anterior a dicha publicación.
+El contribuyente deberá acreditar un incremento neto de plazas de empleo no inferior al cinco por ciento (5%) respecto del año base.
+La determinación del incremento de plazas se realizará comparando el número de contratos de trabajo en relación de dependencia registrados por el empleador ante el Ministerio del Trabajo en el año base de inversión, con el total de contratos registrados desde la fecha de publicación de la Ley en el Registro Oficial hasta la fecha de la solicitud de devolución o compensación.
+[[p57]]
+El cálculo se efectuará conforme a la siguiente fórmula:
+Crecimiento de empleo neto= (total plazas de trabajo — plazas de trabajo previas) / (plazas de trabajo previas)
+Total de plazas de trabajo= número de contratos de trabajo vigentes y registrados ante el Ministerio del Trabajo a la fecha de la solicitud de devolución o compensación, bajo cualquiera de las modalidades establecidas en el Código del Trabajo.
+Plazas de trabajo previas= número de contratos de trabajo registrados ante el Ministerio del Trabajo en el ejercicio fiscal inmediatamente anterior al año en que se efectuó la inversión.
+Para este cálculo, se considerarán todos los contratos de trabajo bajo cualquiera de las modalidades establecidas en el Código del Trabajo para el efecto.
+En los casos en que una empresa no cuente con trabajadores a la fecha de publicación de la Ley, no podrá acceder de manera inmediata a la compensación o devolución. Podrá hacerlo únicamente a partir de su segundo registro de trabajadores, momento en el cual se realizará el análisis correspondiente.
+Mediante Resolución la Administración Tributaria podrá emitir directrices adicionales respecto del cumplimiento de esta condición.
+5. En el artículo 136, sustitúyase el literal a) por el siguiente texto:
+"a) Lo dispuesto anteriormente aplicará también en el caso de dividendos distribuidos por sociedades extranjeras, sobre utilidades obtenidas en el exterior, a sociedades o personas naturales residentes en el Ecuador. Constituye crédito tributario del Impuesto a la Renta en el Ecuador, tanto la retención efectuada al perceptor de los dividendos como el impuesto pagado por la sociedad residente en el extranjero atribuible directamente a tales dividendos, siempre que la sociedad extranjera haya tributado en el exterior por las rentas que generaron dichos dividendos.
+[[p58]]
+En este sentido, se considera como ingreso gravado para efectos del cálculo de la renta global, el dividendo neto recibido más el crédito tributario al que se tenga derecho, conforme el párrafo anterior.
+Cuando el beneficiario efectivo residente fiscal en el Ecuador hubiese tributado previamente sobre dividendos distribuidos directamente a un no residente por una sociedad residente o un establecimiento permanente en Ecuador, aplicará la exención sobre la proporción que corresponda de dichos dividendos, respecto de los dividendos distribuidos desde el exterior.
+6. Sustitúyase el primer inciso del artículo 216 por el siguiente:
+"Art. 216.- Actividades excluyentes y limitaciones al régimen.- No podrán acogerse al Régimen RIMPE los sujetos pasivos que desarrollen las actividades establecidas en el literal d) artículo 97.4 de la Ley de Régimen Tributario Interno. Esta prohibición no se extiende a las Unidades Económicas Populares.
+7. Agréguese como Disposición Transitoria la siguiente:
+"Primera.- Los contribuyentes sujetos al anticipo sobre las utilidades no distribuidas correspondiente al ejercicio 2025, previsto en el artículo 39.2.1 de la Ley de Régimen Tributario Interno, deberán declarar y pagar esta obligación en los meses de noviembre y diciembre, en dos cuotas iguales sin intereses, considerando las fechas señaladas en las siguientes tablas:
+a) Primera cuota:
+Noveno dígito del RUC | Fecha máxima de pago
+1 y 2 | 13 noviembre de 2025
+3 y 4 | 19 noviembre de 2025
+5 y 6 | 21 noviembre de 2025
+7 y 8 | 25 noviembre de 2025
+9 y 0 | 27 noviembre de 2025
+b) Segunda cuota:
+Noveno dígito del RUC | Fecha máxima de pago
+1 y 2 | 3 diciembre de 2025
+3 y 4 | 4 diciembre de 2025
+5 y 6 | 5 diciembre de 2025
+7 y 8 | 8 diciembre de 2025
+9 y 0 | 9 diciembre de 2025
+[[p59]]
+Cuando una fecha de vencimiento coincida con días de descanso obligatorio o feriados nacionales o locales, aquella se trasladará al siguiente día hábil, a menos que por efectos del traslado la fecha de vencimiento corresponda al siguiente mes; en ese caso no aplicará esta regla y la fecha de vencimiento deberá adelantarse al último día hábil del mes de vencimiento.
+Las sociedades que no superen la fracción exenta prevista en la ley no tienen la obligación de presentar la declaración de este anticipo.
+DISPOSICIONES DEROGATORIAS
+PRIMERA.- Deróguese el Reglamento para el Otorgamiento de Personalidad Jurídica a las Organizaciones Sociales, expedido mediante Decreto Ejecutivo No. 193 de 23 de octubre de 2017, publicado en el Registro Oficial Suplemento No. 109 de 27 de octubre de 2017, y sus reformas posteriores.
+SEGUNDA.- Deróguese toda norma de igual o menor jerarquía contraria a lo establecido en el presente Decreto Ejecutivo.
+DISPOSICIONES FINALES
+PRIMERA.- De la ejecución del presente Decreto Ejecutivo encárguese a las entidades competentes.
+SEGUNDA.- El presente Decreto Ejecutivo entrará en vigencia a partir de la fecha de su publicación en el Registro Oficial.
+Dado en la ciudad de Guayaquil, el 27 de octubre de 2025.
+Firmado electrónicamente por:
+DANIEL ROYGILCHRIST NOBOA AZIN Validar únicamente con FirmaEC
+Daniel Noboa Azín PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA Quito, 28 de octubre del 2025, certifico que el que antecede es fiel copia del original.
+[[p60]]
+Documento firmado electrónicamente
+Abg. Stalin Santiago Andino González SECRETARIO GENERAL JURÍDICO DE LA PRESIDENCIA DE LA REPÚBLICA DEL ECUADOR

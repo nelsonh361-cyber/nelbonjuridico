@@ -1,0 +1,21 @@
+{
+ "name": "NelbonJuridico",
+ "short_name": "NelbonJuridico",
+ "lang": "es-EC",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#0E1B30",
+ "theme_color": "#0E1B30",
+ "icons": [
+  {
+   "src": "/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

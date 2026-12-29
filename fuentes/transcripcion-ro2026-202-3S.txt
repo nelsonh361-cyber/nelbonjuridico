@@ -1,0 +1,5 @@
+[[p4]]
+Artículo 1.- Sustitúyase, en el numeral 2.2.2. del artículo 2 del Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos, la definición del componente “Rtn” por la siguiente:
+Rtn = Corresponde al promedio simple de la tasa de interés efectiva referencial mensual para el segmento Productivo Empresarial, publicada por el Banco Central del Ecuador, de los dos últimos ejercicios fiscales.
+Artículo 2.- Incorpórese como Disposición General Vigésima Cuarta, la siguiente:
+VIGÉSIMA CUARTA.- En el mes de enero de cada año, la Agencia de Regulación y Control de Hidrocarburos actualizará el componente “Rtn” del numeral 2.2.2., y estará vigente para todo el ejercicio fiscal.

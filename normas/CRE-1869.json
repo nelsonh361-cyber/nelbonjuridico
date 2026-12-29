@@ -1,0 +1,2398 @@
+{
+ "sigla": "CRE-1869",
+ "nombre": "Constitución Política de la República del Ecuador de 1869",
+ "estado": "borrador",
+ "ultima_reforma": "1869-08-11",
+ "revisado_por": null,
+ "revisado_el": null,
+ "fuentes": [
+  {
+   "ro": "cre-1869",
+   "fecha": "1869-08-11",
+   "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+   "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf"
+  }
+ ],
+ "articulos": [
+  {
+   "num": "",
+   "etiqueta": "Preámbulo",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "En el nombre de Dios, Uno y Trino, autor, legislador y conservador del Universo, la Convención Nacional del Ecuador ha decretado y sometido a la aprobación del pueblo la siguiente Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "1",
+   "etiqueta": "Art. 1",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 1.- La República del Ecuador se compone de todos los ecuatorianos reunidos bajo el imperio de unas mismas leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "2",
+   "etiqueta": "Art. 2",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 2.- El territorio del Ecuador comprende el de las provincias que formaban la antigua Presidencia de Quito y el archipiélago de Galápagos. Los límites se fijarán definitivamente por tratados con los Estados vecinos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "3",
+   "etiqueta": "Art. 3",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 3.- La soberanía o el derecho de gobernarse con arreglo a la justicia, reside esencialmente en la Nación, la cual delega su ejercicio a las autoridades establecidas por la Constitución. La República es una, indivisible, libre e independiente de todo poder extranjero, y no puede ser patrimonio de ninguna, familia ni persona.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "4",
+   "etiqueta": "Art. 4",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 4.- Los ecuatorianos lo son por nacimiento o por naturalización.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "5",
+   "etiqueta": "Art. 5",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 5.- Son ecuatorianos por nacimiento:\n1. Los nacidos en el territorio del Ecuador.\n2. Los nacidos en otro país de padre o madre ecuatorianos por nacimiento, siempre que vengan a residir en la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "6",
+   "etiqueta": "Art. 6",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 6.- Son ecuatorianos por naturalización:\n1. Los naturales de otros Estados que se hallen actualmente en el goce de este derecho;\n2. Los extranjeros que profesen alguna ciencia, arte o industria útil, o que sean dueños de alguna propiedad raíz o capital en giro, y, después de un año de residencia, declaren ante la autoridad que designe la ley, su intención de naturalizarse en el Ecuador y obtengan carta de naturaleza;\n3. Los que la obtengan del Congreso por servicios que hayan prestado o puedan prestar al país.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "etiqueta": "Art. 7",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 7.- Los deberes de los ecuatorianos son:\n1. Respetar la religión del Estado y a las autoridades;\n2. Sostener la Constitución;\n3. Obedecer las leyes, servir y defender a la Patria;\n4. Contribuir para los gastos de la Nación; y\n5. Velar sobre la conservación de las libertades públicas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "8",
+   "etiqueta": "Art. 8",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 8.- Los derechos de los ecuatorianos son: igualdad ante la ley y opción a elegir y ser elegidos para desempeñar los destinos públicos, siempre que tengan las aptitudes legales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 2
+     }
+    }
+   ]
+  },
+  {
+   "num": "9",
+   "etiqueta": "Art. 9",
+   "epigrafe": "",
+   "ubicacion": "Título II. De la religión de la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 9.- La Religión de la República, es la Católica, Apostólica, Romana con exclusión de cualquiera otra, y, se conservará siempre con los derechos y prerrogativas de que debe gozar según la ley de Dios y las disposiciones canónicas. Los poderes políticos están obligados a protegerla y hacerla respetar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "10",
+   "etiqueta": "Art. 10",
+   "epigrafe": "",
+   "ubicacion": "Título III. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 10.- Para ser ciudadano se requiere:\n1. Ser católico;\n2. Saber leer y escribir;\n3. Ser casado o mayor de veintiún años.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "11",
+   "etiqueta": "Art. 11",
+   "epigrafe": "",
+   "ubicacion": "Título III. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 11.- Pierde los derechos de ciudadanía:\n1. El que entra al servicio de una nación enemiga;\n2. El que se naturaliza en país extranjero;\n3. El que incurre en quiebra fraudulenta;\n4. El que vende su voto o compra el de otro;\n5. El condenado a pena corporal o infamante.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "12",
+   "etiqueta": "Art. 12",
+   "epigrafe": "",
+   "ubicacion": "Título III. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 12.- Los ecuatorianos que, por alguna de las causas mencionadas en el Artículo anterior, hubieren perdido los derechos de ciudadanía, podrán obtener rehabilitación del Senado; excepto los condenados a pena corporal o infamante, que no podrán obtenerla sin haber cumplido la condena.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "13",
+   "etiqueta": "Art. 13",
+   "epigrafe": "",
+   "ubicacion": "Título III. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 13.- Los derechos de ciudadanía se suspenden:\n1. Por pertenecer a las sociedades prohibidas por la Iglesia;\n2. Por interdicción judicial;\n3. Por ser ebrio de costumbre, tahúr de profesión, vago declarado, o tener casa de juego que prohíbe la ley;\n4. Por ineptitud mental que impida obrar libre y reflexivamente;\n5. Por hallarse procesado como reo que merezca pena corporal o infamante, desde que se declare haber lugar a formación de causa, hasta que sea absuelto, o condenado a otra pena;\n6. Por no haber presentado a su debido tiempo la cuenta de los caudales públicos que hubiese manejado, o por no haber satisfecho el alcance que contra él hubiese resultado, después de tres días de hecho el requerimiento.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 3
+     }
+    }
+   ]
+  },
+  {
+   "num": "14",
+   "etiqueta": "Art. 14",
+   "epigrafe": "",
+   "ubicacion": "Título IV. Del Gobierno ecuatoriano",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 14.- El Gobierno del Ecuador es republicano, representativo, electivo, alternativo y responsable.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "15",
+   "etiqueta": "Art. 15",
+   "epigrafe": "",
+   "ubicacion": "Título IV. Del Gobierno ecuatoriano",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 15.- El Poder Supremo se divide en Legislativo, Ejecutivo y Judicial. Cada uno ejercerá las atribuciones que le señala esta Constitución, sin excederse de los límites que ella prescribe.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "16",
+   "etiqueta": "Art. 16",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las Elecciones",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 16.- Habrá elecciones populares por sufragio directo y secreto en los términos que señale la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "17",
+   "etiqueta": "Art. 17",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las Elecciones",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 17.- Para ser sufragante se requiere ser ciudadano en ejercicio y vecino de la parroquia en que sufrague.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "etiqueta": "Art. 18",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 18.- El Poder Legislativo reside en el Congreso Nacional compuesto de dos Cámaras, una de Senadores y otra de Diputados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "19",
+   "etiqueta": "Art. 19",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 19.- El Congreso se reunirá cada dos años el 10 de Agosto, aunque no haya sido convocado, y sus sesiones ordinarias durarán sesenta días prorrogables por quince más. Se reunirá también extraordinariamente cuando lo convoque el Ejecutivo y por el tiempo que le prefije; sin que pueda ocuparse en otros objetos que en aquellos para los cuales fuere convocado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "20",
+   "etiqueta": "Art. 20",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 20.- La Cámara del Senado se compondrá de los Senadores que designe la ley, elegidos para nueve años por los sufragantes de la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "21",
+   "etiqueta": "Art. 21",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 21.- Para ser Senador se requiere:\n1. Ser ecuatoriano por nacimiento en ejercicio de la ciudadanía;\n2. Ser mayor de treinta y cinco años; y\n3. Tener una propiedad raíz valor libre de cuatro mil pesos, o una renta anual de quinientos pesos, proveniente de alguna profesión o industria útil.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "22",
+   "etiqueta": "Art. 22",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 22.- Son atribuciones exclusivas del Senado:\n1. Calificar sus miembros;\n2. Conocer de las acusaciones que le dirija la Cámara de Diputados; y\n3. Ejercer las demás que le dieren la Constitución y las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "23",
+   "etiqueta": "Art. 23",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara del Senado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 23.- Cuando el Senado conozca de alguna acusación, se limitará a autorizar o no el enjuiciamiento; y en caso afirmativo suspenderá y entregará, al acusado al Tribunal competente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "24",
+   "etiqueta": "Art. 24",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 24.- La Cámara de Diputados se compondrá de los Diputados que fije la ley, elegidos para seis años por los sufragantes de la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "25",
+   "etiqueta": "Art. 25",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 25.- Para ser Diputado se requiere:\n1. Ser ecuatoriano en ejercicio de la ciudadanía; y\n2. Mayor de veinticinco años.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "26",
+   "etiqueta": "Art. 26",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección III. De la Cámara de Diputados",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 26.- Son atribuciones de la Cámara de Diputados:\n1. Calificar a sus miembros;\n2. Acusar ante el Senado al Presidente de la República o al que le subrogue, a los Ministros Secretarios del Despacho, a los Magistrados de la Corte Suprema y a los Consejeros de Estado; y\n3. Proponer las leyes sobre impuestos y contribuciones.\nLa falta de vacante de Senadores y Diputados, se llenará en el modo y forma que prescriba la ley de elecciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "27",
+   "etiqueta": "Art. 27",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 27.- Ninguna de las Cámaras podrá comenzar sus sesiones sin las dos terceras partes de la totalidad de sus Miembros, ni continuarlas sin la mayoría absoluta, excepto el caso prevenido en el Artículo siguiente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "28",
+   "etiqueta": "Art. 28",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 28.- Ningún Senador o Diputado podrá separarse de la Cámara a que pertenezca sin permiso de ella, y si lo hiciere perderá por cuatro años los derechos de ciudadanía, pudiendo la Cámara continuar sus sesiones con los miembros concurrentes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "29",
+   "etiqueta": "Art. 29",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 29.- Las Cámaras se reunirán para declarar o perfeccionar, en los casos y en la forma que prescribe la ley, la elección de Presidente de la República, para recibir su juramento, admitir o negar su renuncia, aprobar o no las propuestas que hiciere el Ejecutivo de Generales y Coroneles de acuerdo con el Consejo de Estado, para las demás elecciones que les atribuyan esta Constitución y las leyes y para el caso en que lo pida alguna de las Cámaras; mas nunca para ejercer las atribuciones que les competen separadamente conforme al Artículo 25.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "30",
+   "etiqueta": "Art. 30",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 30.- La Cámaras se instalarán por sí mismas, abrirán y cerrarán sus sesiones en el mismo día, permanecerán en la misma población, y ninguna podrá trasladarse a otro lugar, ni suspender sus sesiones por más de tres días, sin conocimiento de la otra. En caso de discrepancia, se reunirán y decidirá la mayoría.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "31",
+   "etiqueta": "Art. 31",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 31.- Los Diputados y Senadores no serán jamás responsables de las opiniones que manifiesten en el Congreso, y gozarán de inmunidad mientras duren las sesiones, treinta días antes y treinta días después; no podrán ser acusados, perseguidos o arrestados sino en caso de delito infraganti, si la Cámara a que pertenecen no autoriza previamente el enjuiciamiento con el voto de la mayoría absoluta de los Diputados presentes. Si algún Senador o Diputado fuere arrestado por delito infraganti, se le pondrá inmediatamente a disposición de la Cámara respectiva, junto con la sumaria que se le haya seguido, para que autorice el enjuiciamiento; mas si el delito, se cometiere en los treinta días posteriores a las sesiones del Congreso, podrá el juez competente proceder al arresto y juzgamiento del Senador o Diputado que delinquiere.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "32",
+   "etiqueta": "Art. 32",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 32.- Cada tres años, en la época designada por la ley, se elegirán la mitad de los Diputados y la tercera parte de los Senadores. En la primera época se elegirá la totalidad de los individuos de ambas Cámaras, las cuales sortearán a los que deben ser reemplazados en las elecciones siguientes, incluyendo en este número a los que dejaren de ser Senadores y Diputados por muerte o cualquier otro motivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "33",
+   "etiqueta": "Art. 33",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 33.- Están excluidos de ser Senadores y Diputados, el Presidente de la República, los Magistrados de los Tribunales de Justicia y los miembros del Consejo de Estado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "34",
+   "etiqueta": "Art. 34",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a las dos Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 34.- Las sesiones serán públicas, a no ser que una de las Cámaras decida que algún asunto deba tratarse en sesión secreta, o lo pida el Poder Ejecutivo en negocios que él presente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "35",
+   "etiqueta": "Art. 35",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección V. De las atribuciones del Congreso funcionando separadamente en Cámaras Legislativas",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 35.- Son atribuciones del Congreso:\n1. Decretar los gastos públicos con vista de los presupuestos que presente el Poder Ejecutivo, conformándose o no con ellos, y velar en la recta y legal inversión de las rentas;\n2. Establecer impuestos y contraer deudas sobre el crédito público;\n3. Decretar la enajenación y aplicación a usos públicos de los bienes nacionales y arreglar su administración;\n4. Autorizar empréstitos u otros contratos, para llenar el déficit del tesoro nacional, y permitir que se hipotequen los bienes y rentas de la República para la seguridad del pago de los enunciados empréstitos o contratos, fijando la basa conveniente;\n5. Examinar en cada reunión ordinaria la cuenta correspondiente al bienio anterior, que el Poder Ejecutivo debe presentarle, tanto del rendimiento de las rentas y producto de los bienes nacionales, como de los gastos del tesoro;\n6. Crear o suprimir empleos, determinar o modificar sus atribuciones, aumentar o disminuir sus dotaciones y fijar el tiempo que deban durar, siempre que por la Constitución o la ley no pertenezca esta facultad a otra autoridad o corporación;\n7. Conceder premios únicamente personales a los que hayan hecho grandes servicios a la Patria y decretar honores públicos a su memoria;\n8. Determinar y uniformar la ley, peso, valor, forma, tipo y denominación de la moneda y arreglar el sistema de pesos y medidas;\n9. Fijar el máximo de la fuerza armada de mar y tierra que en tiempo de paz deba mantenerse en servicio activo;\n10. Decretar la guerra, con vista de los informes del Poder Ejecutivo, requerir a éste para que negocie la paz, y prestar o negar su aprobación a los tratados públicos y convenios celebrados por el Poder Ejecutivo, sin cuyo requisito no podrán ser ratificados ni canjeados;\n11. Dar leyes generales de enseñanza para los establecimientos de educación o instrucción pública;\n12. Promover y fomentar la educación pública y el progreso de las ciencias y las artes, concediendo con este objeto y por tiempo ilimitado, privilegios exclusivos, o las ventajas e indemnizaciones convenientes; promover las empresas, fomentar los descubrimientos y favorecer las mejoras útiles que puedan introducirse en la República; 13. Conceder amnistía o indultos generales cuando lo exija algún grave motivo de conveniencia pública;\n14. Designar el lugar en que deban residir los Supremos Poderes políticos;\n15. Permitir o negar el tránsito de tropas extranjeras por el territorio de la República, o la estación de buques de guerra extranjeros en los puertos, cuando excediere de dos meses;\n16. Erigir nuevas provincias y cantones, fijar sus límites; habilitar o cerrar puertos y establecer aduanas;\n17. Formar los códigos nacionales y dar las leyes y decretos necesarios para el arreglo de los diferentes ramos de la administración pública: interpretar, reformar y derogar cualesquiera leyes o actos legislativos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 7
+     }
+    }
+   ]
+  },
+  {
+   "num": "36",
+   "etiqueta": "Art. 36",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 36.- Las leyes pueden tener origen en una de las Cámaras, a propuesta de cualquiera de sus miembros, o del Poder Ejecutivo o de la Corte Suprema de Justicia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "37",
+   "etiqueta": "Art. 37",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 37.- El proyecto de ley o de cualquiera otro acto legislativo que no fuere admitido, se diferirá hasta la Legislatura siguiente, y si lo fuere, se discutirá en tres sesiones distintas y en diferentes días.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "38",
+   "etiqueta": "Art. 38",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 38.- Aprobado un proyecto de ley, decreto o resolución en la Cámara de su origen, pasará inmediatamente a la otra con expresión de los días en que se haya sometido a discusión; y esta Cámara podrá dar o no su aprobación, o poner los reparos, adiciones o modificaciones que juzgare convenientes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "39",
+   "etiqueta": "Art. 39",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 39.- Si la Cámara en que ha tenido origen el proyecto no considerare fundados los reparos, adiciones o modificaciones propuestas, podrá insistir hasta segunda vez con nuevas razones; y si a pesar de esta insistencia no aprobare el proyecto la Cámara revisora, no podrá ya tomarlo en consideración hasta la próxima Legislatura, siempre que los reparos, adiciones o modificaciones versen sobre el proyecto en su totalidad; pero si sólo se contrajeren a alguno o algunos de sus Artículos, quedarán éstos suprimidos, y el proyecto seguirá su curso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 9
+     }
+    }
+   ]
+  },
+  {
+   "num": "40",
+   "etiqueta": "Art. 40",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 40.- El proyecto de ley, decreto o resolución que fuere aprobado por ambas Cámaras, no tendrá fuerza de ley sin la sanción constitucional. Si el Ejecutivo lo aprobare, lo mandará ejecutar y publicar; mas si hallare inconvenientes para su sanción, lo devolverá con sus observaciones, dentro de quince días, a la Cámara en que hubiese tenido origen.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "41",
+   "etiqueta": "Art. 41",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 41.- Si las observaciones del Poder Ejecutivo se dirigieren a desechar el proyecto en su totalidad, se reservará éste hasta la siguiente Legislatura.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "42",
+   "etiqueta": "Art. 42",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 42.- Si las observaciones del Poder Ejecutivo se dirigieren a corregir o modificar el proyecto, se reconsiderará en ambas Cámaras, y si por éstas fuere aprobado con las correcciones y modificaciones del Poder Ejecutivo, se devolverá para su promulgación. En caso de no ser aprobado por ambas Cámaras con aquéllas correcciones y modificaciones, se reservará hasta la siguiente Legislatura.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "43",
+   "etiqueta": "Art. 43",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 43.- Si se reservare el proyecto por haber sido objetado, volverá a discutirse en la Legislatura siguiente; y si la mayoría de ambas Cámaras volviere a aprobarlo como estaba, el Poder Ejecutivo lo sancionará necesariamente; pero si lo aprobaren con variaciones o modificaciones, se tendrá como nuevo proyecto, observándose los Artículos precedentes. Si a pesar de la insistencia de ambas Cámaras, el Ejecutivo sostuviere que el proyecto es contrario a la Constitución, lo pasará a la Corte Suprema, la cual se limitará a declarar si es o no contrario. En el último caso se promulgará y tendrá fuerza de ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "44",
+   "etiqueta": "Art. 44",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 44.- Si el Poder Ejecutivo no devolviere el proyecto sancionado o con sus observaciones dentro del término de quince días, el proyecto tendrá fuerza de ley, y como tal se mandará promulgar, a menos de que, corriendo aquel término, el Congreso haya suspendido sus sesiones, o puéstose en receso, en cuyo caso deberá presentarlo en los primeros tres días de la próxima reunión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "45",
+   "etiqueta": "Art. 45",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 45.- Los proyectos de ley u otro acto legislativo que se pasen al Ejecutivo para su sanción, irán por duplicado y firmados ambos ejemplares por los Presidentes y Secretarios de las Cámaras, y al remitirlos se expresarán los días en que hayan sido puestos en discusión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "46",
+   "etiqueta": "Art. 46",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 46.- La ley posterior deroga la anterior en todo lo que le fuere contraria.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "47",
+   "etiqueta": "Art. 47",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 47.- Si el Ejecutivo observare que, respecto de algún proyecto, se ha faltado a lo dispuesto en los Artículos 37, 38 y 39, devolverá ambos ejemplares, dentro de seis días a la Cámara en que se hubiere cometido la falta para que, subsanada por ella, siga el proyecto su curso constitucional. En los que no encontrare aquélla falta, deberá sancionarlos u objetarlos, devolviendo a la Cámara de su origen uno de los ejemplares de cada proyecto con el correspondiente decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 10
+     }
+    }
+   ]
+  },
+  {
+   "num": "48",
+   "etiqueta": "Art. 48",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 48.- Si dentro del término prefijado en el Artículo anterior, la Cámara a la cual deba devolverse el proyecto, hubiere suspendido sus sesiones, no se contarán en dicho término los días que haya durado la suspensión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "49",
+   "etiqueta": "Art. 49",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 49.- No es necesaria la intervención del Poder Ejecutivo en las resoluciones del Congreso sobre trasladarse a otro lugar, conceder o retirar la facultad de declarar total o parcialmente en estado de sitio la República, celebrar elecciones, admitir renuncias y excusas, proveer a su policía interior y en cualquier otro acto en que no sea necesaria la concurrencia de ambas Cámaras.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "50",
+   "etiqueta": "Art. 50",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 50.- En las leyes, decretos y resoluciones que diere el Congreso, usará de esta fórmula: «El Senado y Cámara de Diputados de la República del Ecuador, reunidos en Congreso, decretan». El Poder Ejecutivo usará de la siguiente: «Ejecútese u objétese».",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "51",
+   "etiqueta": "Art. 51",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 51.- En la interpretación, modificación o derogación de las leyes existentes, se observarán los mismos requisitos que para su formación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "52",
+   "etiqueta": "Art. 52",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 52.- El Poder Ejecutivo se ejerce por un magistrado con la denominación de Presidente de la República. Cuando éste mandare personalmente la fuerza armada, o cuando por enfermedad, ausencia u otro motivo temporal no pudiere ejercer su cargo, le subrogará el Ministro de lo Interior con el título de Vicepresidente de la República; a falta del Ministro le lo Interior, los otros Ministros según la prioridad de sus nombramientos; y a falta de éstos, los Consejeros de Estado, no eclesiásticos, según la prioridad de sus nombramientos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "53",
+   "etiqueta": "Art. 53",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 53.- Para ser Presidente de la República se requiere tener las mismas calidades que para ser Senador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "54",
+   "etiqueta": "Art. 54",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 54.- El Presidente de la República será elegido por voto secreto y directo de los ciudadanos en ejercicio, debiendo el Congreso hacer el escrutinio y declarar la elección a favor del que haya obtenido la mayoría absoluta de votos, o en su falta, la relativa. En caso de igualdad, decidirá la mayoría absoluta del Congreso por votación secreta, contraída a los que hayan obtenido el mayor e igual número de votos en la elección popular. Si el empate se repitiere en el Congreso, el Presidente del Senado tendrá voto decisivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "55",
+   "etiqueta": "Art. 55",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 55.- El Vicepresidente concluirá el período constitucional del Presidente a quien reemplace, si vacare la Presidencia por muerte, destitución, renuncia o impedimento físico o mental que, calificado previamente por la Corte Suprema y el Consejo de Estado, inhabilite al Presidente para el ejercicio de sus funciones, y siempre que falte menos de dos años para concluir el período; pero si faltaren dos o más años, convocará a elecciones dentro de treinta días, las que se efectuarán en los noventa siguientes. El que fuere elegido de este modo, concluirá el período, y será subrogado en los mismos términos del Artículo 52.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "56",
+   "etiqueta": "Art. 56",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 56.- El Presidente de la República durará en sus funciones seis años, y terminará en el día señalado por la Constitución. Podrá ser elegido para el período siguiente; mas para serlo por tercera vez, deberá mediar entre ésta y la segunda elección el intervalo de un período.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "57",
+   "etiqueta": "Art. 57",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 57.- El Presidente de la República no podrá salir de ella durante el tiempo de sus funciones, ni dos años después, sin permiso del Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "58",
+   "etiqueta": "Art. 58",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 58.- El Presidente electo, al tomar posesión del cargo, prestará ante el Congreso o en receso de éste ante la Corte Suprema, el juramento siguiente:\n«Yo, N. N., juro por Dios Nuestro Señor y estos Santos Evangelios desempeñar fielmente el cargo de Presidente de la República, profesar y proteger la Religión Católica Apostólica Romana, conservar la integridad e independencia del Estado, guardar y hacer guardar la Constitución y las leyes. Si así lo hiciere, Dios me ayude y sea en mi defensa; y si no, Él y la Patria me lo demanden.»",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "59",
+   "etiqueta": "Art. 59",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 59.- La administración y Gobierno del Estado están confiados al Presidente de la República. Su autoridad se extiende a cuanto tiene por objeto la conservación del orden interior y la seguridad exterior de la Nación, guardando y haciendo guardar la Constitución y las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "60",
+   "etiqueta": "Art. 60",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 60.- Son atribuciones especiales del Poder Ejecutivo:\n1. Convocar el Congreso en el periodo ordinario y extraordinariamente cuando lo exija la conveniencia pública, removiendo los obstáculos que puedan impedir su reunión;\n2. Concurrir a la formación de las leyes con arreglo a la Constitución, sancionarlas y promulgarlas, y expedir los decretos, reglamentos e instrucciones convenientes para la ejecución de ellas;\n3. Proponer al Congreso en terna los Magistrados de la Corte Suprema y del Tribunal de Cuentas, y nombrarlos en receso de aquél; nombrar en terna de la Corte Suprema, a los Magistrados de las demás Cortes de Justicia, y a propuesta de éstas los jueces letrados de hacienda y agentes fiscales;\n4. Conceder indultos particulares perdonando, rebajando o conmutando la pena de acuerdo con el Consejo de Estado; pero no la de los empleados que hayan delinquido contra la hacienda nacional, o en virtud de una orden del Gobierno;\n5. Nombrar y remover libremente a los Ministros y Consejeros de Estado, empleados diplomáticos y consulares, a los Gobernadores, Jefes Políticos y Tenientes parroquiales, y en general a todos los empleados del ramo ejecutivo, civiles, militares y de hacienda, y admitir sus renuncias;\n6. Dirigir las negociaciones diplomáticas, celebrar Tratados y ratificarlos con aprobación del Congreso;\n7. Declarar la guerra, previo decreto del Congreso, y hacer la paz con aprobación del Senado;\n8. Cuidar de la recaudación de las rentas públicas, decretar la inversión, con arreglo a la ley, y disponer, si fuere necesario, con dictamen del Consejo de Estado, el cobro anticipado de las contribuciones en cada año con el descuento respectivo;\n9. Tener la suprema inspección en todos los objetos de policía y establecimientos públicos de instrucción y beneficencia conforme a los reglamentos, estatutos y leyes que los rijan;\n10. Conceder, con arreglo a las leyes, letras de cuartel, de retiro, de invalidez y montepío, cartas de naturaleza y patentes de navegación;\n11. Disponer de la fuerza armada de mar y tierra, organizarla y distribuirla del modo más conveniente, y mandarla personalmente en caso de campaña, con acuerdo del Congreso, y en su receso, del Consejo de Estado;\n12. Declarar en estado de sitio, con acuerdo del Congreso, o en su receso del Consejo de Estado, íntegra o parcialmente el territorio de la República por tiempo determinado, en caso de suceder o amenazar ataque exterior o conmoción interior; y decretar su cesación. Si reunido el Congreso durare todavía el estado de sitio, corresponde al Poder Legislativo decretar la cesación o continuación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "61",
+   "etiqueta": "Art. 61",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 61.- Declarado el estado de sitio, corresponde al Gobierno:\n1. Ordenar el allanamiento y registro del domicilio de personas sospechosas;\n2. Prenderlas, trasladarlas a otro punto habitado de la República, o extrañarlas por tiempo determinado;\n3. Ordenar la entrega de armas y municiones, y proceder a su descubrimiento y captura;\n4. Prohibir las publicaciones y reuniones que a su juicio favorezcan o exciten el desorden;\n5. Aumentar la fuerza armada y llamar al servicio activo a la guardia nacional, y trasladar la Capital cuando lo exija una grave necesidad;\n6. Exigir contribuciones de guerra a los que promuevan o favorezcan la guerra exterior o civil;\n7. Disponer se juzgue militarmente como en campaña, y con las penas de las ordenanzas militares, a los autores, cómplices y auxiliadores de los crímenes de invasión exterior o conmoción interior, aún cuando haya cesado el estado de sitio. Si la sentencia fuere condenatoria, no se llevará, a ejecución antes de ponerla en conocimiento del Poder Ejecutivo para que haga o no uso de la atribución que le confiere el párrafo 4 del Artículo 60 de la Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "62",
+   "etiqueta": "Art. 62",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del jefe del Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 62.- El Presidente de la República puede ser acusado, durante sus funciones y dos años después, por todos los actos de su administración en que haya comprometido gravemente el honor, la seguridad o la independencia del Estado, o infringido abiertamente la Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "63",
+   "etiqueta": "Art. 63",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 63.- Habrá tres Ministros Secretarios, nombrados libremente por el Ejecutivo para el Despacho del Interior y Relaciones Exteriores, Hacienda, Guerra y Marina. Su número puede ser reducido o aumentado por la ley.\nPárrafo único. Para ser Ministro se requieren los mismos requisitos que para ser Senador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "64",
+   "etiqueta": "Art. 64",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 64.- Ningún decreto, orden o resolución del Poder Ejecutivo, de cualquier especie que sea, que no esté suscrito o sea comunicado por alguno de los Secretarios del Despacho, será válido ni obedecido por sus agentes ni por autoridad o persona alguna, excepto el nombramiento o remoción de los mismos Secretarios, que lo podrá hacer, por sí solo el Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "65",
+   "etiqueta": "Art. 65",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 65.- Los Secretarios del Despacho son responsables por infracción de Constitución o de ley, soborno o concusión y malversación de los fondos públicos, por autorizar proyectos de ley, decretos o resoluciones del Poder Ejecutivo, sin exigir el dictamen del Consejo de Estado, en los casos que previenen la Constitución y las leyes y por retardar la ejecución de éstas o no haber dispuesto y cuidado de su cumplimiento. No salva de esta responsabilidad a los Ministros la orden verbal o por escrito del Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "66",
+   "etiqueta": "Art. 66",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 66.- Los Secretarios de Estado darán a las Cámaras Legislativas, con conocimiento del Poder Ejecutivo, los informes y noticias que les pidan sobre los negocios que se versen en sus respectivas Secretarías, exceptuando los que merezcan reserva a juicio del Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "67",
+   "etiqueta": "Art. 67",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 67.- Los Secretarios presentarán a las Cámaras Legislativas en los seis primeros días de sus sesiones ordinarias, un informe escrito del Estado que tengan los negocios correspondientes a la Secretaría de su cargo, proponiendo lo que estimen conveniente para mejorarlos. Tienen derecho a tomar parte en las discusiones de las Cámaras, pero sin voto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "68",
+   "etiqueta": "Art. 68",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 68.- El Secretario de Hacienda presentará, además, en los primeros veinte días de las sesiones, el presupuesto de los gastos que deban hacerse en el bienio siguiente, junto con el estado de las rentas nacionales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "69",
+   "etiqueta": "Art. 69",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 69.- Habrá un Consejo de Estado, presidido por el Presidente de la República y compuesto de los Ministros Secretarios del Despacho, de un Ministro de la Corte Suprema, de otro del Tribunal de Cuentas, de un eclesiástico y de un propietario, que tengan las calidades que se requieren para ser Senador, nombrados por el Presidente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "70",
+   "etiqueta": "Art. 70",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 70.- El Presidente o Encargado del Poder Ejecutivo oirá el dictamen del Consejo de Estado en los casos siguientes:\n1. Para dar o rehusar su sanción a los proyectos de ley y demás actos legislativos que le pase el Congreso;\n2. Convocar éste extraordinariamente;\n3. Solicitar del mismo Congreso el decreto que le autorice a declarar la guerra;\n4. Nombrar Agentes Diplomáticos, empleados judiciales y Gobernadores de las provincias;\n5. Ejercer el derecho de indulto y para los demás casos prescritos por la Constitución y las leyes, o en los que el Ejecutivo tenga a bien exigir su dictamen.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "num": "71",
+   "etiqueta": "Art. 71",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 71.- Corresponde al Consejo de Estado:\n1. Autorizar bajo su responsabilidad, al Poder Ejecutivo, para declarar el estado de sitio;\n2. Preparar los proyectos de ley que en su concepto deba el Poder Ejecutivo presentar al Congreso;\n3. Admitir y preparar para el Congreso los recursos de queja que se interpongan contra la Corte Suprema o sus Ministros;\n4. Ejercer las demás atribuciones que prescriben la Constitución y las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "72",
+   "etiqueta": "Art. 72",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. Del Consejo de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 72.- Los Consejeros de Estado son responsables de sus dictámenes, con los que se podrá o no conformar el Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "73",
+   "etiqueta": "Art. 73",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 73.- La Justicia será administrada por una Corte Suprema y por los demás Tribunales y Juzgados que la ley establezca. Ni el Congreso, ni el Presidente de la República, pueden en ningún caso ejercer funciones judiciales, abocar causas pendientes o hacer revivir procesos fenecidos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "74",
+   "etiqueta": "Art. 74",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 74.- Para ser Ministro de la Corte Suprema se requieren las mismas calidades que para ser Senador, y además haber sido Ministro en algún Tribunal de la República por seis años, o ejercido por diez la profesión de abogado con buena reputación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "75",
+   "etiqueta": "Art. 75",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 75.- Para ser Ministro de los Tribunales Superiores, se requiere:\n1. Ser ecuatoriano en ejercicio de la ciudadanía;\n2. Haber ejercido en la República por cinco años la profesión de abogado con buen crédito; y\n3. Tener treinta años cumplidos de edad.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "num": "76",
+   "etiqueta": "Art. 76",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 76.- Una ley especial designará el número de Ministros de que deban componerse la Corte Suprema y los Tribunales Superiores, la provincia o provincias en que deban ejercer su jurisdicción y las atribuciones de los enunciados Tribunales y de los Juzgados de Primera Instancia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "77",
+   "etiqueta": "Art. 77",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 77.- A las discusiones de los proyectos de ley, presentados por la Corte Suprema, podrá asistir uno de sus Ministros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "78",
+   "etiqueta": "Art. 78",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 78.- En ningún juicio habrá más de tres instancias. Los Tribunales y Juzgados que no sean de hecho, fundarán sus sentencias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "79",
+   "etiqueta": "Art. 79",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 79.- Los Magistrados y los jueces son responsables de su conducta en el ejercicio de sus funciones, de la manera que determine la ley; pero no pueden ser suspensos de sus destinos sin que preceda el auto motivado, por el que se declare haber lugar a formación de causa, ni destituidos, sino en virtud de sentencia judicial.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "80",
+   "etiqueta": "Art. 80",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 80.- Los Magistrados de la Corte Suprema y los de las Cortes Superiores, durarán en sus destinos seis años, pudiendo ser reelegidos; mas les está prohibido admitir empleo alguno de libre nombramiento del Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "81",
+   "etiqueta": "Art. 81",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del régimen y administración interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 81.- El territorio de la República se divide en provincias, cantones y parroquias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "82",
+   "etiqueta": "Art. 82",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del régimen y administración interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 82.- En cada provincia habrá un Gobernador que será el agente inmediato del Poder Ejecutivo; en cada cantón un Jefe Político y en cada parroquia un Teniente:,la ley determinará sus atribuciones.\nPárrafo único. La provincia de Esmeraldas, así como las poblaciones ecuatorianas de la banda oriental, y en general los lugares que por su aislamiento y distancia no puedan hacer parte de algún cantón o provincia, o que por su escaso vecindario no puedan ser erigidos en parroquia, cantón o provincia, serán regidos por disposiciones especiales hasta que el aumento de su población o los progresos de su civilización, les permitan gobernarse como las demás provincias o cantones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "83",
+   "etiqueta": "Art. 83",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del régimen y administración interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 83.- Habrá Municipalidades en todas las capitales de cantón, y serán presididas por los Jefes Políticos. La ley determinará sus atribuciones en todo lo concerniente a la policía, educación e instrucción de los habitantes, de la localidad, sus mejores materiales, recaudación, manejo e inversión de las rentas municipales, fomento de los establecimientos públicos y demás objetos y funciones a que deban contraerse.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "84",
+   "etiqueta": "Art. 84",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 84.- Para defensa de la República y la conservación del orden interior, habrá una fuerza militar permanente, y guardias nacionales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "85",
+   "etiqueta": "Art. 85",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 85.- La Fuerza Armada es esencialmente obediente, no deliberante.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "86",
+   "etiqueta": "Art. 86",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 86.- El mando y jurisdicción militar sólo se ejercen en las personas puramente militares, y que se hallen en servicio activo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "87",
+   "etiqueta": "Art. 87",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 87.- Sólo los ecuatorianos en ejercicio de los derechos de ciudadanía, pueden ser funcionarios públicos en el Ecuador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "88",
+   "etiqueta": "Art. 88",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 88.- Nadie nace esclavo en la República, ni puede entrar en ella en tal condición, sin quedar libre.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "89",
+   "etiqueta": "Art. 89",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 89.- Todo ecuatoriano puede mudar de domicilio, permanecer o salir del territorio de la República, o volver a él, según le convenga; y disponer de sus bienes, salvo el derecho de tercero, guardando las formalidades legales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "90",
+   "etiqueta": "Art. 90",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 90.- Ningún ecuatoriano puede ser puesto fuera de la protección de las leyes, ni distraído de sus jueces naturales, ni juzgado por ley que no sea anterior al delito, ni privado del derecho de defensa en cualquier estado de la causa.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "91",
+   "etiqueta": "Art. 91",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 91.- Nadie puede ser preso ni arrestado sino por autoridad competente, a menos que sea sorprendido cometiendo un delito, en cuyo caso cualquiera puede conducirle a la presencia del juez. Dentro de veinticuatro horas, a lo más, del arresto de alguna persona, el juez expedirá una orden firmada, en la que se expresen los motivos de la prisión, y si debe o no estar incomunicado; de es la orden dará copia al preso o arrestado. El Juez que faltare a esta disposición y el alcaide que no la reclamare, serán castigados como reos de detención arbitraria.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "92",
+   "etiqueta": "Art. 92",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 92.- A excepción de los casos de prisión por vía de apremio legal o de pena correccional, ninguno podrá ser preso, sino por delito que merezca pena corporal; y en cualquier estado de la causa en que resulte no debérsele imponer esta pena, se pondrá en libertad al preso, dando éste la seguridad bastante.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "93",
+   "etiqueta": "Art. 93",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 93.- Nadie será obligado a prestar testimonio en causa criminal contra su consorte, sus ascendientes, descendientes y parientes dentro del cuarto grado civil de consanguinidad y segundo de afinidad; ni a darlo con juramento u otro apremio contra sí mismo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "94",
+   "etiqueta": "Art. 94",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 94.- Queda abolida la confiscación de bienes, y ninguna pena afecta a otro sino al culpable.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "95",
+   "etiqueta": "Art. 95",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 95.- Todo individuo se presume inocente y tiene derecho a conservar su buena reputación, mientras no se le declare delincuente conforme a las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "96",
+   "etiqueta": "Art. 96",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 96.- Se garantiza el crédito público.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "97",
+   "etiqueta": "Art. 97",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 97.- El autor o inventor tendrá la propiedad exclusiva de su descubrimiento o producción por el tiempo que le concediere la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "98",
+   "etiqueta": "Art. 98",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 98.- Nadie será privado de su propiedad o del derecho que a ella tuviere, sino en virtud de sentencia judicial. En caso de que la utilidad pública, calificada por una ley, exija el uso o enajenación de una propiedad particular, se dará inmediatamente al dueño el precio que se ajustare con él o la suma en que se avaluare, a juicio de hombres buenos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "99",
+   "etiqueta": "Art. 99",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 99.- El funcionario público que atentare contra la propiedad particular, quedará sujeto con su persona y bienes a indemnizar los daños y perjuicios que ocasionare.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "100",
+   "etiqueta": "Art. 100",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 100.- Se prohíben las vinculaciones, y todos los bienes son enajenables en la forma que determinen las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "101",
+   "etiqueta": "Art. 101",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 101.- No puede exigirse ningún impuesto, derecho o contribución sino por autoridad competente y en virtud de un decreto que, conforme a la ley, autorice aquella exacción. En todo impuesto se guardará la proporción posible con los haberes o industria de cada persona.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "102",
+   "etiqueta": "Art. 102",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 102.- Es libre la expresión del pensamiento, sin previa censura, por medio de la palabra o por escrito, sean o no impresos, con tal que se respete la religión, la moral y la decencia; pero el que abusare de este derecho será castigado según las leyes y por los jueces comunes, quedando abolido el jurado de imprenta.",
+     "manual": true,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "103",
+   "etiqueta": "Art. 103",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 103.- El derecho de petición será ejercido personalmente o por uno o más individuos a su nombre; pero jamás en el del pueblo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "104",
+   "etiqueta": "Art. 104",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 104.- Todo ecuatoriano puede reclamar ante el Congreso, el Poder Ejecutivo o el Poder Judicial, contra las infracciones de la Constitución y las leyes, e introducir en la Cámara de Representantes una acusación contra cualquier alto funcionario.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "105",
+   "etiqueta": "Art. 105",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 105.- La morada de toda persona que habite en el territorio ecuatoriano es un asilo inviolable, y sólo puede ser allanada por motivo especial que determine la ley y por orden de la autoridad competente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "106",
+   "etiqueta": "Art. 106",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 106.- Nadie será obligado a dar alojamientos en su casa a ningún militar, ni se ocuparán como cuarteles los colegios y casas de educación. Cuando se tomen edificios que no pertenezcan al Estado para alojar las tropas, se pagará el alquiler correspondiente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "107",
+   "etiqueta": "Art. 107",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 107.- La correspondencia epistolar es inviolable. No podrán abrirse, ni interceptarse, ni registrarse los papeles o efectos de propiedad particular, sino en los casos señalados por la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "108",
+   "etiqueta": "Art. 108",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 108.- Los extranjeros serán admitidos en el Ecuador y gozarán de seguridad y libertad siempre que respeten la Constitución y las leyes de la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "109",
+   "etiqueta": "Art. 109",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 109.- Los ecuatorianos tienen el derecho de asociarse sin armas, con tal que respeten la religión, la moral y el orden público. Estas asociaciones estarán bajo la vigilancia del Gobierno. Los institutos católicos establecidos en la República no serán extinguidos ni disueltos sino de acuerdo con la Santa Sede.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "110",
+   "etiqueta": "Art. 110",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 110.- La República del Ecuador tiene el derecho de extrañar de su territorio a los extranjeros que comprometen la seguridad interior o exterior del Estado; sin perjuicio de las penas que por ello merecieren.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "111",
+   "etiqueta": "Art. 111",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 111.- No se hará del Tesoro Nacional gasto alguno para el cual no haya aplicado el Congreso la cantidad correspondiente, ni en mayor suma que la señalada.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "112",
+   "etiqueta": "Art. 112",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 112.- Todo funcionario al tomar posesión de su destino, jurará sostener y defender la Constitución y cumplir los deberes que le imponga su empleo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "113",
+   "etiqueta": "Art. 113",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 113.- Ningún ecuatoriano podrá renunciar los derechos ni eximirse de los deberes de tal; ni aceptar, residiendo en la República, destino alguno de otra nación, sin permiso de las Cámaras Legislativas, y en su receso del Consejo de Estado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "114",
+   "etiqueta": "Art. 114",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 114.- Sólo el Congreso podrá resolver e interpretar las dudas que ocurran en la inteligencia de alguno o algunos Artículos de esta Constitución; y lo que se resuelva constará de una ley expresa.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "115",
+   "etiqueta": "Art. 115",
+   "epigrafe": "",
+   "ubicacion": "Título XIII. De la reforma de la Constitución",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 115.- En cualquier tiempo que el Congreso juzgue conveniente la reforma de algunos Artículos de esta Constitución, podrá proponerla para que de nuevo se tome en consideración en otra Legislatura ordinaria; y si entonces fuere también ratificada por la mayoría de cada una, de las Cámaras, procediéndose con las formalidades prescritas en la Sección VI del Título VI, la reforma será válida, si la mayoría de los sufragantes la aprueba, votando por SI o NO. Pero nunca podrán alterarse las bases contenidas en los Artículos 9, 14 y 15.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "116",
+   "etiqueta": "Art. 116",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 116.- La presente Convención elegirá por esta vez, por escrutinio secreto y por mayoría absoluta de votos, al Presidente de la República, Magistrados de la Corte Suprema y del Tribunal de Cuentas. Los elegidos de este modo durarán en sus destinos hasta el 10 de Agosto de 1875.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 21
+     }
+    }
+   ]
+  },
+  {
+   "num": "117",
+   "etiqueta": "Art. 117",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Artículo 117.- También dará, aun después de promulgada esta Constitución, las leyes, decretos y resoluciones que considere necesarios.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Expedición y promulgación",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1869-08-11",
+     "texto": "Dada en Quito, en la Sala de Sesiones, a nueve de Junio de mil ochocientos sesenta y nueve.\nEl Presidente de la Convención Nacional, Diputado por la provincia de Imbabura, Rafael Carvajal. El Vicepresidente, Diputado por la provincia de Pichincha, Elías Laso. Diputado por Imbabura, Manuel Tobar. Diputado por Imbabura, Francisco A. Arboleda. Diputado por Pichincha, Julio Sáenz. Diputado por Pichincha, Roberto de Ascásubi. Diputado por León, Felipe Sarrade. Diputado por León, Pablo Herrera. Diputado por León, Ignacio del Alcázar. Diputado por Tungurahua, Nicolás Martínez. Diputado por Tungurahua, Pablo Bustamante. Diputado por Chimborazo, José Ignacio Ordóñez. Diputado por Chimborazo, Carlos Zambrano. Diputado por Chimborazo, Pedro Lizarzaburu. Diputado por Cuenca, Vicente Cuesta. Diputado por Cuenca, Vicente Salazar. Diputado por Cuenca, Rafael Borja. Diputado por Loja, Manuel Eguigúren. Diputado por Loja, Juan Torres. Diputado por Loja, Pedro José Bustamante. Diputado por Guayaquil, José Domingo Santisteban. Diputado por Guayaquil, Jacinto Ignacio Caamaño. Diputado por Los Ríos, Tomás Hermenegildo Noboa. Diputado por Los Ríos, Jacinto Ramón Muñoz. Diputado por Los Ríos, Miguel Uquillas. Diputado por Manabí, Francisco Javier Salazar. Diputado por Manabí, José María Aragundi. Diputado por Manabí, Francisco J. Menéndez. Víctor Laso, Secretario.\nPalacio de Gobierno en Quito, a 11 de Agosto de 1869. Imprímase y circúlese. Dado, firmado de mi mano, sellado con el gran sello de la República y refrendado por el Ministro de Estado en el Despacho de Interior.\nG. García Moreno\nEl Ministro del Interior, Francisco J. Salazar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1869",
+      "nombre": "Constitución de 1869, promulgada en Quito el 11 de agosto de 1869",
+      "url": "https://web.archive.org/web/20130820180411id_/http://cancilleria.gob.ec/wp-content/uploads/2013/06/constitucion_1869.pdf",
+      "pagina": 22
+     }
+    }
+   ]
+  }
+ ]
+}

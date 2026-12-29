@@ -1,0 +1,40 @@
+[[p11]]
+A).- Elimínese los numerales 1.2.2, 1.2.3 y último inciso del numeral 1.2 del artículo 1.
+B).- Sustitúyase el numeral 2.2.2 del artículo 2, por el siguiente texto:
+[[p12]]
+2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)
+Es el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.
+Los componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:
+PPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + CF n-1 + Ct n-1
+Dónde:
+PM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).
+Flete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)
+Seguro = (PM Ajustado Calidad + Flete) *0,05%
+COpn-1 = Costos operativos de inspección, uso de muelle y demorajes del período de cálculo anterior
+CK = Costo de capital promedio ponderado de importación
+Ct n-1 = Costos de transporte interno, almacenamiento y despacho del período de cálculo anterior.
+Consideraciones:
+Para el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.
+[[p13]]
+El ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.
+Para el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.
+El costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.
+Precio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan
+Los componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:
+PPImgn = PPIn + Mgan
+Donde:
+PPIn = Precio de Paridad de Importación sin margen de abastecedora
+Mgan = Margen de abastecedora
+El margen de abastecedora se obtendrá de la siguiente manera:
+Mgan = PPIn * Rtn
+[[p14]]
+Rtn = Corresponde al promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los dos últimos ejercicios fiscales.
+C).- Incorpórese como inciso final en el numeral 2.2.5 del artículo 2, el siguiente texto:
+Como resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.
+DISPOSICIONES GENERALES
+Primera.- El rubro Rtn para el cálculo del margen de abastecedora, será actualizado por la Agencia de Regulación y Control de Hidrocarburos cada dos años.
+Segunda.- Los costos COpn-1 y Ct n-1 para el cálculo del Precio de Paridad de Importación sin margen de abastecedora PPIn, se determinarán con base en el sistema de tarifas y usos de la infraestructura de los sistemas de poliductos y terminales.
+DISPOSICIONES TRANSITORIAS
+Primera.- La Agencia de Regulación y Control de Hidrocarburos, en el plazo máximo de 60 días, actualizará el esquema de tarifas y las condiciones de uso de la infraestructura de los sistemas de poliductos y terminales de la EP PETROECUADOR, considerando costos de mercado y acceso a la infraestructura en igualdad de condiciones.
+Segunda.- Hasta que se cuente con la actualización del sistema de tarifas y uso de la infraestructura de los sistemas de poliductos y terminales, el desglose de los costos (COpn-1,Ctn-1), seguirán siendo entregados oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.
+Tercera.- Para lo que resta del año 2025 y para los años 2026 y 2027, el rubro Rtn es el promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los ejercicios fiscales 2023 y 2024.

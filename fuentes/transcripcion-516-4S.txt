@@ -1,0 +1,42 @@
+[[p3]]
+Artículo 27.1.- Informe de Pertinencia.- Previo al inicio de un procedimiento de contratación pública, la máxima autoridad de la entidad contratante o su delegado deberá solicitar a la Contraloría General del Estado un Informe de Pertinencia para dicha contratación.
+El Informe de Pertinencia será solicitado por la entidad contratante y deberá contar con la certificación de disponibilidad presupuestaria y existencia presente o futura de recursos suficientes a la que se refiere el artículo 24 de la Ley Orgánica del Sistema Nacional de Contratación Pública y artículos 116 y 117 del Código Orgánico de Planificación y Finanzas Públicas, previo al inicio de la fase precontractual del proceso de contratación pública.
+Artículo 27.2.- Requisitos para solicitar el informe.- La entidad contratante deberá remitir a la Contraloría General del Estado la solicitud a través de medios electrónicos, la que deberá contener al menos la siguiente información:
+1. El formulario de solicitud de pertinencia determinado por la Contraloría General del Estado que contendrá lo siguiente:
+a. Objeto de la contratación;
+b. Tipo de contratación;
+c. Plazo de la contratación;
+d. Presupuesto referencial de la contratación;
+e. Declaración de existencia presente o futura de recursos suficientes para cubrir las obligaciones derivadas de la contratación; y,
+f. Declaración de que la contratación consta en el Plan Anual de Contratación.
+2. El estudio de mercado realizado según la normativa vigente; y,
+3. Los demás documentos que la Contraloría General del Estado haya dispuesto mediante resolución.
+[[p4]]
+Artículo 27.3.- Información incompleta.- En caso de que la Contraloría General del Estado determine que la información es incompleta y/o imprecisa y/o errónea y/o falsa, devolverá la solicitud a la Entidad Contratante archivándola y la entidad contratante deberá iniciar un nuevo trámite. Los términos establecidos en el artículo 27.6 serán contados a partir de la fecha de presentación de la nueva solicitud.
+Artículo 27.4.- Contenido del Informe.- Al ser el objetivo de este informe el determinar la pertinencia y favorabilidad para el inicio de la contratación pública, el Informe de Pertinencia que emita la Contraloría General del Estado deberá contener lo siguiente:
+1. Determinación de pertinencia: congruencia de la información provista por la entidad contratante respecto a la necesidad de contratación declarada por la misma.
+2. Determinación de favorabilidad: congruencia de la información provista por la entidad contratante a los requisitos que establece la normativa vigente.
+La determinación de pertinencia y favorabilidad en ningún momento valorará la utilidad o conveniencia de realizar la contratación, ni otros aspectos que son de gestión exclusiva de la Entidad Contratante.
+Toda la información y documentación consignada por la entidad contratante será de su única y exclusiva responsabilidad.
+Artículo 27.5.- Régimen de los Procedimientos de Emergencia.- En el caso de los procedimientos de emergencia, para la emisión del Informe de Pertinencia, además de los requisitos señalados en el artículo 27.2 exceptuando el literal f, la entidad contratante debe adjuntar la resolución que contenga la declaratoria de emergencia. La Contraloría General del Estado no analizará ni se pronunciará en el Informe de Pertinencia sobre las circunstancias que dan lugar a la declaratoria de emergencia, sino únicamente sobre su existencia y cumplimiento de requisitos formales de conformidad a la Ley Orgánica del Sistema Nacional de Contratación Pública y su Reglamento.
+Artículo 27.6.- Emisión del Informe.- La Contraloría General del Estado emitirá el Informe de Pertinencia dentro del término de quince (15) días. En los procesos de contratación bajo régimen especial y en los procesos de contratación de emergencia se emitirá en el término de tres (3) días.
+Una vez emitido el Informe de Pertinencia, la Contraloría General del Estado notificará a la Entidad Contratante y al Servicio Nacional de Contratación Pública a través de medios electrónicos.
+La Entidad Contratante podrá solicitar nuevamente el Informe de Pertinencia las veces que considere necesarias, y los términos establecidos en el primer inciso de este artículo serán contados a partir de la fecha de presentación de cada solicitud.
+[[p5]]
+Artículo 27.7.- Informe de Pertinencia Negativo.- La Contraloría General del Estado emitirá un Informe de Pertinencia negativo cuando, de la revisión de la documentación solicitada en el artículo 27.2, encuentre que la necesidad declarada por la entidad contratante es manifiestamente arbitraria. En este caso, la entidad contratante no podrá continuar a la fase precontractual.
+Artículo 27.8.- Términos.- Los tiempos para el pronunciamiento de la Contraloría General del Estado cuando se le solicita el Informe de Pertinencia serán contabilizados en días hábiles. Los términos empezarán a correr a partir del día siguiente a la presentación de la solicitud.
+Si transcurrido el término la Contraloría General del Estado no notificare el Informe de Pertinencia, se considerará como favorable para proceder inmediatamente con la contratación, sin necesidad de pronunciamiento alguno.
+Artículo 27.9.- Firmas electrónicas.- El formulario de la solicitud de Informe de Pertinencia, así como los requisitos exigidos en el artículo 27.2 del presente Reglamento, deberán ser suscritos mediante firma electrónica y ser ingresados a través de los medios electrónicos dispuestos por la Contraloría General del Estado mediante resolución.
+Artículo 27.10.- Control posterior.- La emisión del Informe de Pertinencia no limita en ningún sentido la facultad de la Contraloría General del Estado de realizar acciones de control posterior sobre el proceso de contratación, en el marco de sus competencias.
+Artículo 27.11.- Excepciones.- No se requerirá Informe de Pertinencia para los siguientes procedimientos de contratación:
+1. Las contrataciones por Catálogo Electrónico General y Catálogo Dinámico Inclusivo que realicen las Entidades Contratantes mediante el portal institucional del Servicio Nacional de Contratación Pública;
+2. Contratos complementarios definidos en el artículo 85 de la Ley Orgánica del Sistema Nacional de Contratación Pública;
+3. Contratos modificatorios conforme el artículo 72 de la Ley Orgánica del Sistema Nacional de Contratación Pública;
+4. Las contrataciones que no estén previstas o amparadas bajo las disposiciones de la Ley Orgánica del Sistema Nacional de Contratación Pública;
+5. Contrataciones fuera del ámbito de aplicación territorial de este Reglamento, según el artículo 3; y,
+6. Las contrataciones de ínfima cuantía.
+[[p6]]
+Artículo 27.12.- Reglamentación.- La Contraloría General del Estado regulará, mediante resolución, el formulario de solicitud de Informe de Pertinencia, los documentos a requerir de las entidades contratantes, y los aspectos tecnológicos necesarios para su operatividad.
+[[p7]]
+Artículo 107.- Contratación de seguros.- Para la contratación de seguros, las entidades contratantes previstas en el artículo 1 de la Ley, se sujetarán al proceso de licitación de seguros.
+Por la especialidad y naturaleza de la contratación de seguros, el Servicio Nacional de Contratación Pública determinará el modelo de pliegos a aplicarse, sin que sean aplicables al mismo las condiciones establecidas en los artículos 73, 74, 75 y 76 de la Ley Orgánica del Sistema Nacional de Contratación Pública.

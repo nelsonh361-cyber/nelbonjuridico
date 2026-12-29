@@ -1,0 +1,3011 @@
+{
+ "sigla": "CRE-1845",
+ "nombre": "Constitución Política de la República del Ecuador de 1845",
+ "estado": "borrador",
+ "ultima_reforma": "1845-12-08",
+ "revisado_por": null,
+ "revisado_el": null,
+ "fuentes": [
+  {
+   "ro": "cre-1845",
+   "fecha": "1845-12-08",
+   "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+   "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html"
+  },
+  {
+   "ro": "cre-1845-impreso",
+   "fecha": "1845-12-12",
+   "nombre": "Impreso oficial de Guayaquil, 1845 (Universidad de Londres)",
+   "url": "https://repository.london.ac.uk/articles/online_resource/Constitucion_de_la_Republica_del_Ecuador_sancionada_por_la_Convencion_Nacional_en_el_a_o_de_1845/34840089/1"
+  }
+ ],
+ "articulos": [
+  {
+   "num": "",
+   "etiqueta": "Preámbulo",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "EN EL NOMBRE DE DIOS,\nAUTOR Y SUPREMO LEGISLADOR DEL UNIVERSO:\nNosotros los Representantes de la Nación Ecuatoriana reunidos en Convención, con el objeto de establecer la forma de Gobierno más conveniente a la voluntad y necesidad de los pueblos que representamos, hemos acordado la siguiente:\nCONSTITUCIÓN DE LA REPÚBLICA DEL ECUADOR.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "1",
+   "etiqueta": "Art. 1",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 1.- La República del Ecuador se compone de todos los Ecuatorianos reunidos bajo un mismo pacto de asociación política.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "2",
+   "etiqueta": "Art. 2",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 2.- La Soberanía reside en el pueblo, y éste delega su ejercicio a las autoridades que establece la Constitución. La República es una, indivisible, libre e independiente de todo poder extranjero, y no puede ser patrimonio de ninguna familia ni persona.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "3",
+   "etiqueta": "Art. 3",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección I. De la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 3.- El territorio de la República comprende actualmente el de las provincias de Pichincha, Chimborazo, Imbabura, Guayaquil, Manabí, Cuenca, Loja, y el Archipiélago de Galápagos. Sus límites se fijarán por tratados que se celebren con los Estados limítrofes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "4",
+   "etiqueta": "Art. 4",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos, de sus deberes y derechos políticos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 4.- Los ecuatorianos lo son por nacimiento, o por naturalización.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "5",
+   "etiqueta": "Art. 5",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos, de sus deberes y derechos políticos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 5.- Son ecuatorianos por nacimiento:\n1. Los nacidos en el territorio del Ecuador;\n2. Los nacidos en país extranjero de padres ecuatorianos, siempre que vengan a avecindarse en el Ecuador;\n3. Los naturales que, habiéndose domiciliado en otro país, vuelvan y declaren ante la autoridad que designe la ley, que desean recuperar su antiguo domicilio.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "6",
+   "etiqueta": "Art. 6",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos, de sus deberes y derechos políticos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 6.- Son ecuatorianos por naturalización:\n1. Los naturales de otros Estados que se hallen actualmente en el goce de este derecho;\n2. Los extranjeros que, profesando alguna ciencia, arte o industria útil, o poseyendo alguna propiedad raíz, o capital en giro, declaren ante el Gobernador de la provincia en que residan, su intención de avecindarse en el Ecuador, después de haber cumplido cinco años de residencia en el territorio de la República. Bastarán tres años de residencia, si son casados con ecuatoriana. Para los americanos de otros Estados bastará la residencia por tres años en el primer caso, y por uno en el segundo;\n3. Las mujeres extranjeras desde que se hayan casado o se casaren con ecuatoriano;\n4. Los que por sus servicios positivos al país obtengan del Congreso carta de naturaleza.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "etiqueta": "Art. 7",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos, de sus deberes y derechos políticos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 7.- Los deberes de los ecuatorianos son:\na) Respetar la Religión;\nb) Sostener la Constitución;\nc) Obedecer las leyes y a las autoridades;\nd) Servir y defender a la Patria;\ne) Contribuir para los gastos del Estado, y;\nf) Velar sobre la conservación de las libertades públicas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "8",
+   "etiqueta": "Art. 8",
+   "epigrafe": "",
+   "ubicacion": "Título I. De la República del Ecuador y de los ecuatorianos · Sección II. De los ecuatorianos, de sus deberes y derechos políticos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 8.- Los derechos de los ecuatorianos son:\na) Igualdad ante la ley, y;\nb) Opción a elegir y ser elegidos para los destinos públicos, teniendo las aptitudes legales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "9",
+   "etiqueta": "Art. 9",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 9.- Son ciudadanos del Ecuador los que reúnan las calidades siguientes:\n1. Ser casado o mayor de veintiún años;\n2. Tener propiedades raíces, valor libre de doscientos pesos o ejercer una profesión científica, o industria útil de algún arte mecánico, o liberal, sin sujeción a otro, como sirviente doméstico, o jornalero;\n3. Saber leer y escribir.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "10",
+   "etiqueta": "Art. 10",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 10.- Los derechos de ciudadanía se pierden:\n1. Por entrar al servicio de otra nación sin permiso del Gobierno;\n2. Y por naturalizarse en país extranjero;\n3. Por admitir empleo o condecoración de un gobierno extranjero, sin especial permiso del Congreso;\n4. Por quiebra fraudulenta;\n5. Por vender su sufragio o comprar el de otro;\n6. Por condena a pena corporal o infamante.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "11",
+   "etiqueta": "Art. 11",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 11.- Los que por alguna de las causas mencionadas en el Artículo anterior hubiesen perdido la calidad de ciudadanos, podrán impetrar rehabilitación del Senado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "12",
+   "etiqueta": "Art. 12",
+   "epigrafe": "",
+   "ubicacion": "Título II. De los ciudadanos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 12.- Los derechos de ciudadanía se suspenden:\n1. Por adeudar a los fondos públicos, con plazo cumplido;\n2. Por hallarse procesado como reo de delito que merezca pena corporal, o infamante, después de decretada la prisión hasta ser absuelto, o condenado a pena que no sea de aquella naturaleza;\n3. El funcionario público contra quien hubiese declarado el juez haber lugar o formación de causa, o que hubiese sido declarado suspenso por sentencia definitiva;\n4. Por interdicción judicial;\n5. Por ser vago declarado, ebrio de costumbre, o deudor fallido;\n6. Por ineptitud física y mental que impida obrar libre y reflexivamente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "13",
+   "etiqueta": "Art. 13",
+   "epigrafe": "",
+   "ubicacion": "Título III. De la religión de la República",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 13.- La Religión de la República del Ecuador, es la Católica, Apostólica, Romana, con exclusión de cualquiera otra. Los poderes políticos están obligados a protegerla y hacerla respetar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "14",
+   "etiqueta": "Art. 14",
+   "epigrafe": "",
+   "ubicacion": "Título IV. Del gobierno del Ecuador",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 14.- El Gobierno del Ecuador es popular, representativo, electivo, alternativo y responsable.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "15",
+   "etiqueta": "Art. 15",
+   "epigrafe": "",
+   "ubicacion": "Título IV. Del gobierno del Ecuador",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 15.- El Poder Supremo se divide para su administración en Legislativo, Ejecutivo y Judicial; cada uno ejercerá las atribuciones que le señala esta Constitución, sin exceder de los límites que ella prescribe.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "16",
+   "etiqueta": "Art. 16",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las elecciones · Sección I. De las Asambleas Parroquiales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 16.- En cada parroquia habrá una asamblea parroquial cada cuatro años, el día que designe la ley. Esta asamblea se compondrá de los ciudadanos de la parroquia y la presidirá un juez de ella, asociado de cuatro vecinos honrados y escogidos según la ley, y votará por los electores que correspondan al Cantón, sin guardar orden alguno para verificarlo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "17",
+   "etiqueta": "Art. 17",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las elecciones · Sección I. De las Asambleas Parroquiales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 17.- Para ser elector se requiere:\n1. Ser ciudadano en ejercicio;\n2. Haber cumplido veinticinco años;\n3. Ser vecino residente en una de las parroquias del Cantón;\n4. Gozar de una renta anual de doscientos pesos, que provenga de bienes raíces, o del ejercicio de alguna profesión o industria útil;\n5. No tener mando o jurisdicción eclesiástica, política, civil, o militar en el cantón o parroquia que lo elige.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "etiqueta": "Art. 18",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las elecciones · Sección II. De las Asambleas Electorales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 18.- La asamblea electoral se compondrá de los electores nombrados por las parroquias de cada Cantón.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "19",
+   "etiqueta": "Art. 19",
+   "epigrafe": "",
+   "ubicacion": "Título V. De las elecciones · Sección II. De las Asambleas Electorales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 19.- Son funciones de las asambleas electorales:\n1. Sufragar por los Senadores de la provincia y sus suplentes;\n2. Por los Representantes de la provincia y sus suplentes;\n3. Por los Concejeros Municipales de la provincia conforme a la ley;\n4. Hacer las demás elecciones que les atribuya la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "20",
+   "etiqueta": "Art. 20",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 20.- El Poder Legislativo reside en el Congreso Nacional compuesto de dos Cámaras, una de Senadores y otra de Representantes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "21",
+   "etiqueta": "Art. 21",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección I. Del Congreso",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 21.- El Congreso se reunirá cada año el día 15 de septiembre, aun cuando no haya sido convocado, y sus sesiones ordinarias durarán sesenta días prorrogables por quince más. Se reunirá también extraordinariamente cuando lo convoque el Ejecutivo, y por el tiempo que éste lo prefije; sin que pueda ocuparse en otros objetos que en aquellos que él le someta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "22",
+   "etiqueta": "Art. 22",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Senadores",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 22.- El Senado se compone de dieciocho Senadores, a razón de seis por cada antiguo departamento.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "23",
+   "etiqueta": "Art. 23",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Senadores",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 23.- Para ser Senador se requiere:\n1. Ser ecuatoriano de nacimiento, en ejercicio de la ciudadanía;\n2. Tener cuarenta años cumplidos de edad;\n3. Tener propiedades raíces cuyo valor libre sea de seis mil pesos, o una renta de mil, como producto de una profesión científica, o de alguna industria útil, o de un empleo, que no sea de libre remoción del Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "24",
+   "etiqueta": "Art. 24",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Senadores",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 24.- Son atribuciones exclusivas del Senado:\n1. Conocer de las acusaciones que le dirija la Cámara de Representantes;\n2. Conocer de las renuncias de los Ministros de la Corte Suprema;\n3. Rehabilitar a los destituidos del ejercicio de ciudadanía, si lo considerase conveniente;\n4. Rehabilitar la memoria de los que hayan muerto después de condena a pena capital, o infamante, probada la inocencia;\n5. Aprobar o no las propuestas que hiciere el Ejecutivo para Generales y Coroneles.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "25",
+   "etiqueta": "Art. 25",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Senadores",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 25.- Cuando el Senado conozca de alguna acusación, y ésta se contrajere a las funciones oficiales, no podrá imponer otra pena en caso de condena, que la de suspender por tiempo, o deponer de su empleo al acusado, declarándolo temporal o perpetuamente incapaz de servir destinos públicos; quedando sin embargo sujeto a acusación, juicio y sentencia en el tribunal competente, si el hecho le constituyere responsable a alguna pena o indemnización ulterior con arreglo a las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "26",
+   "etiqueta": "Art. 26",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Senadores",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 26.- Si la acusación no tuviese por objeto la conducta oficial, el Senado se limitará a declarar; si ha o no lugar a formación de causa; y en caso afirmativo, a entregar al acusado al tribunal competente. La ley arreglará el curso y formalidades de estos juicios, determinando las penas y los casos en que deban imponerse.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "27",
+   "etiqueta": "Art. 27",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Representantes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 27.- La Cámara de Representantes se compone de treinta Diputados, a razón de diez por cada antiguo departamento.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "28",
+   "etiqueta": "Art. 28",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Representantes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 28.- Para ser Representante se necesita:\n1. Ser ecuatoriano en ejercicio de la ciudadanía;\n2. Tener treinta años cumplidos de edad;\n3. Tener propiedades raíces cuyo valor libre sea de tres mil pesos, o quinientos pesos de renta, como producto de una profesión, científica, o de alguna industria útil, o de un empleo que no sea de libre remoción del Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "29",
+   "etiqueta": "Art. 29",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección II. De la Cámara de Representantes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 29.- Son atribuciones especiales de la Cámara de Representantes:\n1. Acusar ante el Senado al Presidente y Vicepresidente de la República o a la persona que se hubiese encargado del Poder Ejecutivo, a los Ministros Secretarios del Despacho, a los Consejeros de Gobierno, y a los individuos de la Corte Suprema de Justicia;\n2. Denunciar al Senado con los datos que tenga, a cualesquiera otros empleados públicos, por abusos de las atribuciones que les correspondan, o por falta de cumplimiento en los deberes de su destino; sin perjuicio de la jurisdicción que las leyes dan a los tribunales y juzgados sobra dichas autoridades; y de requerir a las autoridades competentes, para que por las mismas causas les exijan la responsabilidad;\n3. Tener la iniciativa en las leyes sobre impuestos y contribuciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "30",
+   "etiqueta": "Art. 30",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 30.- Ninguna de las dos Cámaras podrá comenzar sus sesiones sin las dos terceras partes, ni continuarlas sin la pluralidad absoluta de la totalidad de sus miembros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "31",
+   "etiqueta": "Art. 31",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 31.- Las Cámaras se reunirán para las elecciones de Presidente y Vicepresidente de la República; para recibir su juramento; para admitir o negar su renuncia; para elegir los Ministros de la Corte Suprema, y para el caso que lo pida alguna de las Cámaras; pero nunca para ejercer las atribuciones que les competen separadamente, conforme al Artículo 42.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "32",
+   "etiqueta": "Art. 32",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 32.- Las Cámaras se instalarán por sí mismas: abrirán y cerrarán sus sesiones en el mismo día; residirán en la misma población, y ninguno podrá trasladarse a otro lugar, ni suspender sus sesiones por más de tres días sin conocimiento de la otra; en caso de discrepancia se reunirán y decidirá la mayoría.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "33",
+   "etiqueta": "Art. 33",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 33.- Corresponde a cada una de las Cámaras calificar las elecciones de sus miembros; conocer de la nulidad de ellas; mandarlas reformar, ordenándolo a los Gobernadores de las provincias; admitir o no las excusas y renuncias; y darse los reglamentos necesarios para el régimen interior y dirección de sus trabajos; todo sin la necesidad de la intervención de la otra Cámara, ni de la sanción ejecutiva.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "34",
+   "etiqueta": "Art. 34",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 34.- Los Representantes y Senadores no serán jamás responsables de las opiniones que manifiesten en el Congreso, y gozarán de inmunidad, mientras duren las sesiones, un mes antes, y otro después de ellas; no podrán ser acusados, perseguidos o arrestados, salvo en el caso de delito infraganti, si la Cámara a que pertenece no autoriza previamente la acusación, declarando haber lugar a formación de causa con el voto de la mayoría absoluta de los Diputados presentes. En caso de que algún Senador o Representante fuese arrestado por delito infraganti, será puesto inmediatamente, con la información sumaria, a disposición la respectiva Cámara, para que declare si ha lugar a la formación de causa.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "35",
+   "etiqueta": "Art. 35",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 35.- Los Senadores y Representantes podrán ser elegidos indistintamente por cualquiera provincia de la República; siempre que tengan las calidades prevenidas en esta Constitución.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "36",
+   "etiqueta": "Art. 36",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 36.- Los Senadores y Representantes tienen este carácter por la Nación, y no por la provincia que los nombra; no recibirán órdenes ni instrucciones de las asambleas electorales, ni de ninguna otra corporación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "37",
+   "etiqueta": "Art. 37",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 37.- Los Senadores y Representantes durarán en sus funciones cuatro años, pudiendo ser reelegidos. Durante el desempeño de su cargo no podrán recibir del Ejecutivo empleo que sea de su libre nombramiento y remoción.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "38",
+   "etiqueta": "Art. 38",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 38.- Cada dos años, se renovarán por mitad los Senadores y Representantes. Las Cámaras sortearán por la primera vez, según su reglamento interior, los que deban cesar.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "39",
+   "etiqueta": "Art. 39",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 39.- Están excluidos de ser Senadores y Representantes, el Presidente, y Vicepresidente de la República, los Secretarios de Estado, los individuos del Consejo de Gobierno, los Magistrados de las Cortes de Justicia, y toda persona que tenga mando, jurisdicción o autoridad eclesiástica, política civil, o militar sobre toda la provincia que la elija.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "40",
+   "etiqueta": "Art. 40",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 40.- Cuando llegado el día señalado para abrir las sesiones no hubiese el número designado, o que abiertas no pueda continuarlas alguna de las Cámaras, por falta de la pluralidad requerida; los miembros concurrentes de la respectiva Cámara en cualquier número que sea, apremiarán a los ausentes, a que concurran, con las penas establecidas en la ley, y se mantendrán reunidos, hasta que concurran, y se complete la pluralidad.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "41",
+   "etiqueta": "Art. 41",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección IV. Disposiciones comunes a ambas Cámaras",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 41.- Las sesiones serán públicas, excepto el caso de que alguna de las Cámaras tenga motivo de tratar algún negocio en sesión secreta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "42",
+   "etiqueta": "Art. 42",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección V. De las atribuciones del Congreso funcionando separadamente en Cámaras legislativas",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 42.- Son atribuciones del Congreso:\n1. Decretar los gastos públicos en vista de los Presupuestos que presente el Ejecutivo, conformándose o no con ellos; y velar sobre la recta y fiel inversión de las rentas;\n2. Establecer impuestos, y contraer deudas sobre el crédito público;\n3. Decretar la enajenación, o aplicación a usos públicos de los bienes nacionales, y arreglar su administración;\n4. Autorizar empréstitos u otros contratos para llenar el déficit del tesoro nacional, y permitir que se hipotequen los bienes y rentas de la República, para la seguridad del pago de dichos empréstitos o contratos, fijando las bases para todo;\n5. Examinar en cada reunión ordinaria la cuenta correspondiente al año anterior económico, que el Poder Ejecutivo, deba presentarle, tanto el rendimiento de las rentas y producto de los bienes nacionales, como de los gastos del tesoro;\n6. Crear o suprimir empleos públicos, determinar o modificar sus atribuciones, aumentar o disminuir su dotación, y fijar el tiempo que deban durar;\n7. Conceder premios personales y honoríficos a los que hayan hecho grandes e importantes servicios a la República y decretar honores públicos a su memoria;\n8. Determinar y uniformar la ley, peso, valor, forma, tipo y denominación de la moneda; y arreglar el sistema de pesos y medidas;\n9. Fijar el máximo de la fuerza armada de mar y tierra, que en tiempo de paz, pueda mantenerse en servicio activo;\n10. Decretar la guerra en vista de los informes del Poder Ejecutivo; requerir a éste para que negocie la paz, y prestar o negar su consentimiento y aprobación a los tratados públicos y convenios celebrados por el Poder Ejecutivo; sin cuyo requisito, no podrán ser ratificados, ni canjeados;\n11. Formar planes generales de enseñanza para todo establecimiento de educación e instrucción pública;\n12. Promover y fomentar la educación pública y el progreso de las ciencias y de las artes, concediendo con este objeto, por tiempo limitado privilegios exclusivos o las ventajas e indemnizaciones convenientes para la realización o mejora de empresas u obras públicas interesantes a la Nación, o para el establecimiento de artes o industrias desconocidas en el Ecuador;\n13. Conceder amnistías o indultos generales, cuando lo exija algún grave motivo de conveniencia pública;\n14. Elegir el lugar donde deban residir los supremos poderes;\n15. Permitir o negar el tránsito de tropas extranjeras por el territorio o la estación de buques de guerra extranjeros en los puertos, por más de dos meses;\n16. Crear nuevas provincias o cantones, arreglar sus límites, habilitar o cerrar puertos, y establecer aduanas;\n17. Declarar si debe o no procederse a nueva elección en caso de imposibilidad perpetua del Presidente o Vicepresidente;\n18. Formar los Códigos nacionales, y dar las leyes y decretos necesarios para el arreglo de los diferentes ramos de la administración; interpretar, reformar o derogar cualesquiera leyes o actos legislativos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "43",
+   "etiqueta": "Art. 43",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección V. De las atribuciones del Congreso funcionando separadamente en Cámaras legislativas",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 43.- El Congreso no puede delegar a uno o más de sus miembros, o a otra persona, corporación o autoridad, ninguna de las atribuciones expresadas en el Artículo anterior, o de las funciones que por esta Constitución, le están atribuidas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "44",
+   "etiqueta": "Art. 44",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 44.- Las leyes pueden tener origen en una de las dos Cámaras, a propuesta de cualquiera de sus miembros o del Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "45",
+   "etiqueta": "Art. 45",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 45.- El proyecto de ley u otro acto legislativo no admitido, se diferirá hasta la Legislatura siguiente; y si fuese admitido, se discutirá en tres sesiones distintas, y en diferentes días, conforme al reglamento de debates.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "46",
+   "etiqueta": "Art. 46",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 46.- Aprobado un proyecto de ley, decreto o resolución en la Cámara de su origen, pasará inmediatamente a la otra Cámara, con expresión de los días en que se haya sometido a discusión, y ésta podrá dar o no su aprobación, o poner los reparos, adiciones o modificaciones que juzgue convenientes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "47",
+   "etiqueta": "Art. 47",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 47.- Sí la Cámara en que ha tenido origen el proyecto, no considerase fundados los reparos, adiciones o modificaciones propuestos, podrá insistir hasta segunda vez con nuevas razones, y si a pesar de esta insistencia no aprobase el proyecto la Cámara revisora, ya no podrá tomarse en consideración hasta la próxima Legislatura.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "48",
+   "etiqueta": "Art. 48",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 48.- El proyecto de ley, decreto o resolución que fuere aprobado por ambas Cámaras, no tendrá fuerza de ley, sin la sanción constitucional. Si el Ejecutivo lo aprobare, lo mandará ejecutar y publicar; mas si hallase inconvenientes para su ejecución, lo devolverá con sus observaciones a Cámara de su origen, dentro de nueve días. Los proyectos que ambas Cámaras hayan pasado como urgentes, serán sancionados u objetados por el Poder Ejecutivo, dentro de tres días, sin mezclarse en la urgencia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "49",
+   "etiqueta": "Art. 49",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 49.- Examinadas las observaciones del Ejecutivo por la Cámara respectiva, si las hallase fundadas y si versasen sobre el proyecto en su totalidad, se archivará y no podrá renovarse hasta la siguiente Legislatura, pero si sólo se limitasen a modificaciones, se podrá tomar en consideración y deliberarse lo conveniente.",
+     "manual": true,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ],
+   "nota": {
+    "texto": "Corregido con el impreso oficial de 1845: la copia de la Biblioteca Cervantes agrega «o a ciertas correcciones», que el impreso no trae.",
+    "desde": "1845-12-12",
+    "nombre": "Impreso oficial de Guayaquil, 1845 (Universidad de Londres)",
+    "url": "https://repository.london.ac.uk/articles/online_resource/Constitucion_de_la_Republica_del_Ecuador_sancionada_por_la_Convencion_Nacional_en_el_a_o_de_1845/34840089/1",
+    "pagina": 8
+   }
+  },
+  {
+   "num": "50",
+   "etiqueta": "Art. 50",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 50.- Si las observaciones sobre el proyecto en su totalidad, no las hallase fundadas la Cámara de su origen, a juicio de las dos terceras parte de los Diputados presentes, pasará el proyecto con esta razón a la otra Cámara; y si ésta las hallare justas, las manifestará a la Cámara de su origen, devolviéndole el proyecto para que se archive; pero si tampoco las hallare fundadas, a juicio de las dos terceras partes se mandará el proyecto al Poder Ejecutivo para su sanción, que no la podrá negar en este caso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "51",
+   "etiqueta": "Art. 51",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 51.- El Poder Ejecutivo no devolviese el proyecto sancionado, con sus observaciones dentro de nueve días o en el de tres, si fuere urgente, o se resistiere a sancionarla, después de observados todos los requisitos constitucionales, el proyecto tendrá fuerza de ley, y como tal se mandará promulgar; a menos que, corriendo aquel término, el Congreso haya suspendido sus sesiones, o puéstose en receso, en cuyo caso deberá presentarlo en los primeros tres días de la próxima reunión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "52",
+   "etiqueta": "Art. 52",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 52.- Los proyectos que hayan quedado pendientes, o rechazados, se publicarán por la prensa para conocimiento de la Nación, notándose la causa que haya impedido su sanción.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "53",
+   "etiqueta": "Art. 53",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 53.- Los proyectos de ley o de otro acto legislativo que se pasen al Ejecutivo para su sanción, irán por duplicado, y firmados ambos ejemplares por los presidentes y secretarios de las dos Cámaras; y al remitirlos, se le expresarán los días en que hayan sido sometidos a discusión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "54",
+   "etiqueta": "Art. 54",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 54.- La ley derogatoria debe puntualizar la que por ella queda derogada, y la reformatoria debe comprender las disposiciones que de la Ley reformada deja subsistentes, y declarar aquellas que fuesen abolidas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "55",
+   "etiqueta": "Art. 55",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 55.- Si el Ejecutivo observase que respecto de algún proyecto se ha faltado a lo dispuesto en los Artículos 45, 43 y 47 devolverá ambos ejemplares, dentro de los dos días siguientes al de su recepción, a la Cámara de su origen, para que, subsanada la falta por aquella en que se haya cometido, siga el proyecto de allí adelante su curso constitucional. En los que no notase tal falta, deberá sancionarlos u objetarlos, devolviendo a la Cámara de su origen uno de los ejemplares de cada proyecto con el correspondiente decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "56",
+   "etiqueta": "Art. 56",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 56.- Si dentro de los términos prefijados en el Artículo anterior, la Cámara a la cual debe devolverse el proyecto, hubiere suspendido, sus sesiones, no se contarán en dichos términos los días que haya durado la suspensión.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "57",
+   "etiqueta": "Art. 57",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 57.- No es necesaria la intervención del Poder Ejecutivo en las resoluciones del Congreso sobre trasladarse a otro lugar, sobre renuncias y excusas, sobre su Policía Interior, y sobre cualquiera otro acto para el que no se necesita la concurrencia de ambas Cámaras.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "58",
+   "etiqueta": "Art. 58",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 58.- El Congreso encabezará los actos legislativos que expidiere con esta fórmula: «El Senado y Cámara de Representantes del Ecuador, reunidos en Congreso, etc., etc.».",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "59",
+   "etiqueta": "Art. 59",
+   "epigrafe": "",
+   "ubicacion": "Título VI. Del Poder Legislativo · Sección VI. De la formación de las Leyes y demás actos legislativos",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 59.- En la interpretación, modificación o derogación de las leyes existentes, se observarán los mismos requisitos que en su formación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "60",
+   "etiqueta": "Art. 60",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 60.- El Poder Ejecutivo se ejerce por un magistrado con la denominación de Presidente de la República del Ecuador; y por su muerte, destitución, renuncia, o por cualquier impedimento temporal, por el Vicepresidente; y en defecto de éste, por el último Presidente de la Cámara del Senado; y en su falta, por el último Presidente de la Cámara de Representantes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "61",
+   "etiqueta": "Art. 61",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 61.- La Presidencia y Vicepresidencia de la República vacan por muerte, por admisión de la renuncia, por imposibilidad perpetua, física o moral, y por llegar al término del período constitucional.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "62",
+   "etiqueta": "Art. 62",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 62.- Cuando por muerte, renuncia u otra causa vacare el destino de Presidente o Vicepresidente, para llenar la vacante deber hacerse elección extraordinaria por el Congreso en su próxima reunión ordinaria. Los nombrados de esta manera, cesarán el día que debían terminar sus antecesores.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "63",
+   "etiqueta": "Art. 63",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 63.- Para ser Presidente y Vicepresidente de la República se necesita ser ecuatoriano de nacimiento, y tener todas las demás cualidades que se requieren para ser Senador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "64",
+   "etiqueta": "Art. 64",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 64.- El Presidente y Vicepresidente durarán en sus funciones cuatro años, contados desde el día de su elección; y concluido el período, queda vacante el destino, que será ocupado por el que deba sucederle, o subrogarle. El Presidente y Vicepresidente no podrán ser reelegidos sino después de un período. El Presidente no podrá, sin que hayan pasado cuatro años, ser elegido Vicepresidente, y éste, durante su período, no podrá ser nombrado Presidente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "65",
+   "etiqueta": "Art. 65",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 65.- El Presidente y Vicepresidente de la República serán elegidos por el Congreso en sesión permanente, y por Votos secretos. Si en el primer escrutinio no reuniere ninguno los dos tercios de los votos de los miembros concurrentes a la elección, se contraerá la votación a los dos que hayan tenido más votos; y si ninguno de éstos los obtuviere, se repetirán las votaciones hasta que los obtenga uno de los dos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "66",
+   "etiqueta": "Art. 66",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 66.- El Presidente y Vicepresidente de la República no podrán salir del territorio durante el tiempo de su nombramiento, ni un año después, sin permiso del Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "67",
+   "etiqueta": "Art. 67",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 67.- La elección del Vicepresidente de la República se hará a los dos años de hecha la de Presidente, en los mismos términos prevenidos por esta Constitución en los Artículos precedentes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "68",
+   "etiqueta": "Art. 68",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 68.- El que haya sido electo Presidente o Vicepresidente de la República, tomará posesión de su destino, prestando el juramento constitucional ante el Congreso en la forma siguiente: «Yo N. N. juro por Dios Nuestro Señor y estos Santos Evangelios, que desempeñaré legalmente el cargo de Presidente o Vicepresidente que me confiere la Nación; que protegeré la Religión del Estado, conservaré la integridad e independencia de la República observaré y haré observar la Constitución y las leyes; y trabajaré en cuanto pueda por el bien general. Si así lo hiciere, Dios me ayude y si no, él me demande, y la Patria ante la ley».",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "69",
+   "etiqueta": "Art. 69",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección I. Del Jefe de Estado",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 69.- Si el que haya sido electo Presidente o Vicepresidente de la República no pudiese prestar el juramento constitucional ante el Congreso, por hallarse éste en receso, lo prestará ante el Encargado del Poder Ejecutivo en audiencia pública.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "70",
+   "etiqueta": "Art. 70",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 70.- Son atribuciones del Poder Ejecutivo:\n1. Conservar el orden interior y seguridad exterior de la República;\n2. Convocar el Congreso en el periodo ordinario, y extraordinariamente, cuando lo exija la salud de la Patria, removiendo todo inconveniente que pueda impedir este importante deber;\n3. Sancionar las leyes y decretos del Congreso, y dar para su ejecución reglamentos que no interpreten, ni alteren la letra de la ley;\n4. Disponer de la fuerza armada de mar y tierra para la defensa y seguridad de la República, para mantener o restablecer el orden y tranquilidad en ella, y para los demás objetos que exija el servicio público, pero ni el Presidente de la República, mientras dure en su destino, ni el que se halle encargado del Poder Ejecutivo, podrán mandarles personalmente sin permiso del Congreso;\n5. Cumplir y ejecutar, y hacer que se cumplan y ejecuten por sus agentes y por los empleados que le están directamente subordinados, la Constitución y leyes en la parte que les corresponde;\n6. Cuidar de que los demás empleados públicos que no le están directamente subordinados, las cumplan y ejecuten, y las hagan cumplir y ejecutar en la parte que les corresponde, requeriéndoles al efecto, o a las autoridades competentes, para que les exijan la responsabilidad;\n7. Suspender o remover libremente a los empleados en la administración de la hacienda nacional y suspender con causa a los empleados políticos, entregándolos al juez competente con el correspondiente sumario;\n8. Nombrar y remover libremente a los Secretarios del Despacho y a los Agentes diplomáticos, y hacer efectiva su responsabilidad según las leyes, a no ser que los remueva sin culpa;\n9. Dirigir las negociaciones diplomáticas, celebrar tratados públicos, y ratificarlos con aprobación del Congreso;\n10. Nombrar, previa aprobación del Senado, los Coroneles y Generales;\n11. Nombrar los demás Jefes y Oficiales de menor graduación, y proveer cualesquiera empleos cuya provisión no reserve la ley a otra autoridad;\n12. Conceder retiro conforme a la ley a los Generales, Jefes y Oficiales del ejército y marina, y admitir o no las dimisiones que hagan de sus empleos;\n13. Conceder cartas de naturaleza con arreglo a la ley;\n14. Nombrar, con acuerdo del Consejo de Gobierno, y a propuesta en terna de la Corte Suprema, los demás Magistrados de Justicia;\n15. Expedir patentes de navegación, y conceder las de curso, y cartas de represalias cuando se haya decretado la guerra por el Congreso;\n16. Declarar la guerra, previo decreto del Congreso;\n17. Conmutar la pena capital en otra grave cuando lo exija la conveniencia pública, previo informe del tribunal respectivo;\n18. Proveer internamente en receso del Congreso, y con acuerdo del Consejo de Gobierno, las vacantes de los empleos que son de provisión del mismo Congreso al que dará cuenta en su próxima reunión;\n19. Cuidar de que se administre justicia por los tribunales y juzgados, y que las sentencias de éstos se cumplan y ejecuten;\n20. Cuidar de la exacta administración e inversión de las rentas públicas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "71",
+   "etiqueta": "Art. 71",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 71.- No puede el Presidente o el Encargado del Ejecutivo privar a un ecuatoriano de su libertad, imponerle pena ni expulsarle del territorio, detener el curso de los procedimientos judiciales, coartar la libertad de los jueces, impedir las elecciones, disolver las Cámaras directa ni indirectamente, suspender sus sesiones, ejercer el Poder Ejecutivo cuando se ausente ocho leguas de la Capital, ni admitir extranjero al servicio de las armas, en clase de Jefe u Oficial, sin previo permiso del Congreso; y por cualquiera de estas infracciones será responsable ante el Senado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "72",
+   "etiqueta": "Art. 72",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 72.- También será responsable por traición o por conspiración contra la República ya sea que favorezca los intereses de una Nación extraña o enemiga contra la independencia o intereses del Ecuador, o ya que favorezca directa o indirectamente la destrucción o alteración de la Constitución del Estado, por medio de escritos, representaciones o actos tumultuosos. Es responsable, además, por infringir la misma Constitución; por atentar contra los otros Poderes; impedir la reunión y deliberaciones del Congreso; negar la sanción a las leyes y decretos acordados constitucionalmente, y por provocar una guerra injusta.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "73",
+   "etiqueta": "Art. 73",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 73.- El Presidente de la República o Encargado del Ejecutivo, al abrir el Congreso sus sesiones, le dará cuenta por escrito en cada una de sus Cámaras del estado político y militar de la Nación, de sus rentas, gastos y recursos, indicándole las mejoras y reformas que puedan hacerse en cada ramo. Estos documentos serán suscritos por los respectivos Secretarios del Despacho, y las Cámaras no tomarán jamás en consideración comunicación alguna del Ejecutivo, que no sea suscrita, por uno de sus Secretarios.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "74",
+   "etiqueta": "Art. 74",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 74.- Cuando el bien y seguridad pública exijan el arresto de alguna persona, podrá decretarlo, interrogar o hacer interrogar a los indiciados, debiendo ponerlos dentro de 48 horas a disposición del juez competente, a quien pasará los documentos que dieron lugar al arresto y las diligencias que se hayan practicado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "75",
+   "etiqueta": "Art. 75",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 75.- En los casos de grave peligro, por causa de conmoción interior, o de ataque exterior, que amenace la seguridad del Estado, el Poder Ejecutivo ocurrirá al Congreso, y en su receso al Consejo de Gobierno, para que considerando la urgencia, según el informe correspondiente, le niegue o conceda, con las restricciones o ampliaciones que estime convenientes, en todo o en parte, las siguientes facultades:\n1. Para llamar al servicio aquella parte de la guardia nacional que se considere necesaria;\n2. Para exigir anticipadamente las contribuciones de las rentas nacionales con el correspondiente descuento o para negociar por vía de empréstito una suma suficiente, siempre que no puedan cubrirse los gastos con las rentas ordinarias, designando los fondos de donde, y el término dentro del cual deba verificarse el pago;\n3. Para conceder amnistías o indultos particulares cuando lo exija algún grave motivo de conveniencia pública, y que no se oponga a alguna ley preexistente;\n4. Para poder variar la capital, cuerdo ésta se hallare amenazada, hasta que cese el peligro.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "76",
+   "etiqueta": "Art. 76",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección II. De las atribuciones del Poder Ejecutivo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 76.- La ley asignará los sueldos que deben gozar el Presidente y Vicepresidente de la República; pero cualquiera alteración que se haga en dichos sueldos, sólo tendrá efecto para los que después fueren nombrados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "77",
+   "etiqueta": "Art. 77",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 77.- Habrá hasta tres Ministros Secretarios nombrados libremente por el Ejecutivo para el Despacho del Interior, Relaciones Exteriores, Hacienda, Guerra y Marina.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "78",
+   "etiqueta": "Art. 78",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 78.- Para ser Ministro Secretario de Estado, se necesita ser ecuatoriano de nacimiento, en ejercicio de los derechos de ciudadano, y tener las demás cualidades que se requieren para ser Representante.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "79",
+   "etiqueta": "Art. 79",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 79.- Ningún Decreto, orden o disposición que se diga del Poder Ejecutivo, que no esté suscrito por alguno de los Ministros, deberá ser tenido por tal, ni obedecido por sus agentes, ni por autoridad o persona alguna.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "80",
+   "etiqueta": "Art. 80",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 80.- Se exceptúa de lo dispuesto en el Artículo anterior, el nombramiento o remoción de los mismos Secretarios, que podrá hacer por sí solo el Presidente o el que se halle encargado del Ejecutivo, sin que sean suscritos por otro Secretario.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "81",
+   "etiqueta": "Art. 81",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 81.- Los Secretarios de Estado deben, no sólo dar su dictamen al que ejerce el Poder Ejecutivo, en los actos que expida, sino proponerle también cada uno los que deba expedir en los negocios correspondientes a la Secretaria de su cargo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "82",
+   "etiqueta": "Art. 82",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 82.- Los Secretarios del Despacho son responsables en los mismos casos de los Artículos 71 y 72, y además por infracción de ley, por soborno o concusión y malversación de los fondos públicos. No salva a los Ministros de esta responsabilidad, la orden verbal, o por escrito del Poder Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "83",
+   "etiqueta": "Art. 83",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 83.- Los Secretarios de Estado darán a las Cámaras Legislativas, con anuencia del Poder Ejecutivo, todos los informes y noticias que les pidan sobre los negocios que se versan en sus respectivas Secretarias, excepto sólo aquéllos que merezcan reserva o juicio del Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "84",
+   "etiqueta": "Art. 84",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 84.- Los Secretarios presentarán a las Cámaras Legislativas, en los primeros seis días de sus sesiones ordinarias, un informe escrito del estado que tienen los negocios en los diversos ramos correspondientes a la Secretaría de su cargo, proponiendo lo que estimen que debe hacerse acerca de ellos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "85",
+   "etiqueta": "Art. 85",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección III. De los Ministros Secretarios del Despacho",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 85.- También presentarán a las Cámaras los proyectos de ley u otros actos legislativos que crean convenientes, y podrán tomar parte en la discusión de dichos proyectos, o de cualesquiera otros; pero nunca tendrán voto deliberativo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "86",
+   "etiqueta": "Art. 86",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección IV. Del Consejo de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 86.- El Consejo de Gobierno se compondrá de los Secretarios del Despacho, de un Ministro de la Corte Suprema, o Corte de apelaciones, y de un Eclesiástico de luces; será presidido por el Vicepresidente de la República, y en su falta por el Ministro del Interior.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "87",
+   "etiqueta": "Art. 87",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección IV. Del Consejo de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 87.- El Presidente o Encargado del Poder Ejecutivo oirá el dictamen del Consejo de Gobierno en los casos siguientes:\n1. Para dar o rehusar su sanción a los proyectos de ley y demás actos legislativos que le pase el Congreso;\n2. Para convocar éste extraordinariamente;\n3. Para solicitar del mismo Congreso la autorización de declarar la guerra, y para hacer la declaratoria después de autorizado;\n4. Para nombrar agentes diplomáticos;\n5. Para nombrar los Gobernadores de las provincias y los Ministros de los tribunales de justicia;\n6. Para conmutar la pena de muerte, y para los demás casos prescritos por la Constitución o las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "88",
+   "etiqueta": "Art. 88",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección IV. Del Consejo de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 88.- También podrá el Ejecutivo exigir su dictamen al Consejo en los demás negocios en que juzgue conveniente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "89",
+   "etiqueta": "Art. 89",
+   "epigrafe": "",
+   "ubicacion": "Título VII. Del Poder Ejecutivo · Sección IV. Del Consejo de Gobierno",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 89.- El Poder Ejecutivo no podrá emplear en comisión a ninguno de los Consejeros de Gobierno sin la aprobación del mismo Consejo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "90",
+   "etiqueta": "Art. 90",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección I. De la Corte Suprema y Cortes de Justicia",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 90.- La justicia será administrada en la República por una Corte Suprema, y por los demás tribunales y juzgados que la ley establezca. El número de los Ministros jueces de estos tribunales y sus atribuciones serán detallados por las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "91",
+   "etiqueta": "Art. 91",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección I. De la Corte Suprema y Cortes de Justicia",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 91.- Para ser Ministro de la Corte Suprema se necesita: ser ecuatoriano de nacimiento en ejercicio de los derechos de ciudadano; tener cuarenta años de edad, y haber sido Ministro en alguno de los tribunales de justicia, o haber ejercido con buena reputación la profesión de abogado por doce años.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "92",
+   "etiqueta": "Art. 92",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección I. De la Corte Suprema y Cortes de Justicia",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 92.- Para ser Magistrado de los tribunales de justicia se requiere ser ecuatoriano en ejercicio de la ciudadanía; ser abogado en ejercicio con buen crédito por seis años, y tener treinta y cinco años cumplidos de edad.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "93",
+   "etiqueta": "Art. 93",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección I. De la Corte Suprema y Cortes de Justicia",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 93.- Los Magistrados de la Corte Suprema de Justicia, serán nombrados por el Congreso, a pluralidad absoluta de votos. Los Ministros de las Cortes Superiores serán nombrados por el Ejecutivo a propuesta en terna de la Corte Suprema.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "94",
+   "etiqueta": "Art. 94",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección I. De la Corte Suprema y Cortes de Justicia",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 94.- El territorio de la República se divide en tres distritos judiciales, y en cada uno de ellos habrá un Tribunal o Corte de justicia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "95",
+   "etiqueta": "Art. 95",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección II. Disposiciones generales en el Orden Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 95.- Los tribunales y juzgados fundarán siempre sus sentencias, y no podrán ejercer otras funciones que las de juzgar y hacer que se ejecute lo juzgado. Una ley especial determinará las atribuciones, el orden y formalidad de las Cortes de justicia y demás tribunales y juzgados.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "96",
+   "etiqueta": "Art. 96",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección II. Disposiciones generales en el Orden Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 96.- Los Ministros y jueces de cualquier tribunal o juzgado no podrán ser suspensos de sus destinos, sino por acusación admitida, ni depuestos, sino por sentencia judicial con arreglo a las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "97",
+   "etiqueta": "Art. 97",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección II. Disposiciones generales en el Orden Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 97.- Los Ministros de la Corte Suprema de Justicia durarán seis años en sus destinos, y los Ministros de las Cortes de apelaciones cuatro años, pudiendo ser reelegidos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "98",
+   "etiqueta": "Art. 98",
+   "epigrafe": "",
+   "ubicacion": "Título VIII. Del Poder Judicial · Sección II. Disposiciones generales en el Orden Judicial",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 98.- Los Ministros de la Corte Suprema, y Tribunales Superiores, no podrán admitir empleo alguno de libre nombramiento del Poder Ejecutivo, mientras duren en sus destinos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "99",
+   "etiqueta": "Art. 99",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del Régimen y Administración Interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 99.- El territorio de la República se divide en provincias, cantones y parroquias. El gobierno político de cada provincia, cantón y parroquia reside en los Gobernadores y más autoridades que establezca la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "100",
+   "etiqueta": "Art. 100",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del Régimen y Administración Interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 100.- Para ser Gobernador se necesita: ser ecuatoriano de nacimiento en ejercicio de los derechos de ciudadano y tener treinta años cumplidos de edad.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "101",
+   "etiqueta": "Art. 101",
+   "epigrafe": "",
+   "ubicacion": "Título IX. Del Régimen y Administración Interior",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 101.- La autoridad civil y el mando militar jamás serán reunidos en una sola persona. Una ley especial organizará el régimen interior de la República, y designará las atribuciones de los funcionarios.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "102",
+   "etiqueta": "Art. 102",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 102.- Para la defensa exterior del Estado y conservación del orden interior, habrá una fuerza militar nacional de mar y tierra.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "103",
+   "etiqueta": "Art. 103",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 103.- Habrá además cuerpos de guardias nacionales organizados en cada provincia, y compuestos de los habitantes de ellas, que se encuentren en estado de tomar las armas.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "104",
+   "etiqueta": "Art. 104",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 104.- En algunos cantones de las provincias litorales, estas guardias nacionales se organizarán en milicia marinera para el servicio de los arsenales y buques de guerra. Una ley especial arreglará la fuerza armada, su servicio y demás circunstancias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "105",
+   "etiqueta": "Art. 105",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 105.- La fuerza armada es esencialmente obediente, y su destino, defender la independencia y libertad de la República, mantener el orden público y sostener la observancia de la Constitución y las leyes, sometida a las autoridades constituidas; obrando siempre bajo la dependencia y dirección del Poder Ejecutivo y sus agentes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "106",
+   "etiqueta": "Art. 106",
+   "epigrafe": "",
+   "ubicacion": "Título X. De la Fuerza Armada",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 106.- El mando militar sólo se ejerce sobre las personas puramente militares y que se hallen en servicio.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "107",
+   "etiqueta": "Art. 107",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 107.- Nadie podrá ser funcionario público en el Ecuador sin ser ecuatoriano en ejercicio de los derechos de ciudadano.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "108",
+   "etiqueta": "Art. 108",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 108.- Nadie nace esclavo en la República, ni puede ser introducido en ella en tal condición sin quedar libre.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "109",
+   "etiqueta": "Art. 109",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 109.- Todo ecuatoriano puede mudar de domicilio, permanecer o salir del territorio de la República, o volver a él, según le convenga, llevando consigo sus bienes, salvo el derecho de tercero, y guardando las formalidades legales.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "110",
+   "etiqueta": "Art. 110",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 110.- Ningún ecuatoriano puede ser puesto fuera de la protección de las leyes, ni distraído de sus jueces naturales, ni juzgado por comisión especial, ni por ley que no sea anterior al delito.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "111",
+   "etiqueta": "Art. 111",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 111.- Nadie puede ser preso o arrestado sino por autoridad competente, a menos que sea sorprendido cometiendo un delito, en cuyo caso cualquiera puede conducirle a la presencia del juez. Dentro de veinticuatro horas, a lo más, del arresto de alguna persona, expedirá el Juez una orden firmada en que se expresen los motivos de la prisión, y si debe estar o no incomunicado el preso, a quien se le dará copia de esta orden. El juez que faltare a esta disposición y el alcaide que no la reclamare, serán castigados como reos de detención arbitraria.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "112",
+   "etiqueta": "Art. 112",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 112.- En ningún juicio habrá más de tres instancias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "113",
+   "etiqueta": "Art. 113",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 113.- Si el delito que de pesquisa no mereciere pena corporal o aflictiva, se pondrá en libertad al reo, previa la fianza respectiva.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "114",
+   "etiqueta": "Art. 114",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 114.- A ningún ecuatoriano se le obligará a dar testimonio en causa criminal contra su consorte, sus ascendientes, descendientes y ponentes dentro del cuarto grado civil de consanguinidad y segundo de afinidad, ni será obligado con juramento u otro apremio a darlo contra sí mismo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "115",
+   "etiqueta": "Art. 115",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 115.- Queda abolida la confiscación de bienes y ninguna pena afectará a otro que al culpado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "116",
+   "etiqueta": "Art. 116",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 116.- Todo ciudadano se presume inocente y tiene derecho a conservar su buena reputación, mientras no se le declare delincuente conforme a las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "117",
+   "etiqueta": "Art. 117",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 117.- La Constitución garantiza el crédito público del Ecuador.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "118",
+   "etiqueta": "Art. 118",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 118.- Garantiza también la inviolabilidad de las propiedades intelectuales; así los que inventen, mejoren o introduzcan nuevos medios de adelantar la industria, tienen la propiedad exclusiva de sus descubrimientos y producciones con arreglo a la Atribución 12 del Artículo 42; la ley les asegura la patente respectiva, o el resarcimiento por la pérdida que experimenten en el caso de publicarlo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "119",
+   "etiqueta": "Art. 119",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 119.- Garantiza asimismo los establecimientos de piedad y de beneficencia.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "120",
+   "etiqueta": "Art. 120",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 120.- Ningún ecuatoriano podrá ser privado de su propiedad, o del derecho que a ella tuviese, sino en virtud de sentencia judicial; salvo el caso en que la utilidad pública, calificada por una ley, exija su uso o enajenación; lo que tendrá lugar dándose previamente al dueño la indemnización que se ajustare con él, o avaluada a juicio de hombres buenos.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "121",
+   "etiqueta": "Art. 121",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 121.- Es prohibida la fundación de mayorazgos, y toda clase de vinculaciones, y el que haya en el Estado bienes raíces, que no sean de libre enajenación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "122",
+   "etiqueta": "Art. 122",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 122.- No puede exigirse ningún impuesto, derecho, o contribución, sino por autoridad competente, en virtud de decreto deducido de la ley que autorice aquella exacción; en todo impuesto se guardará la proporción posible con los haberes e industria de cada ecuatoriano.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "123",
+   "etiqueta": "Art. 123",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 123.- Todo ecuatoriano puede expresar y publicar libremente sus pensamientos por medio de la prensa, respetando la decencia y moral pública, y sujetándose a la responsabilidad de las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "124",
+   "etiqueta": "Art. 124",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 124.- Todo ciudadano tiene la facultad de reclamar sus derechos ante los depositarios de la autoridad pública con moderación y respeto debidos; y todos tienen el derecho de presentar por escrito al Congreso, o al Poder Ejecutivo, cuanto consideren conveniente al bien público.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "125",
+   "etiqueta": "Art. 125",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 125.- El derecho de petición se ejercerá por uno o más individuos a su nombre, pero jamás a nombre del pueblo.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "126",
+   "etiqueta": "Art. 126",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 126.- Todo ciudadano puede reclamar ante el Congreso, o Poder Ejecutivo, las infracciones de la Constitución y de las leyes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "127",
+   "etiqueta": "Art. 127",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 127.- La morada de toda persona que habite el territorio ecuatoriano, es un asilo inviolable, y sólo puede ser allanada por motivo especial, determinado por la ley, y en virtud de orden de autoridad competente.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "128",
+   "etiqueta": "Art. 128",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 128.- Ningún cuerpo armado o individuo del ejército, puede hacer reclutamiento, ni exigir clase alguna de auxilio, por medio de las autoridades civiles.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "129",
+   "etiqueta": "Art. 129",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 129.- Nadie puede ser obligado en tiempo alguno a dar alojamiento a uno o más militares.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "130",
+   "etiqueta": "Art. 130",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 130.- La Correspondencia epistolar es inviolable; no podrán abrirse, ni interceptarse, ni registrarse los papeles o efectos de propiedad particular sino en los casos especialmente sean alados por la ley.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "131",
+   "etiqueta": "Art. 131",
+   "epigrafe": "",
+   "ubicacion": "Título XI. De las Garantías",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 131.- Todos los extranjeros serán admitidos en el Ecuador, y gozarán de seguridad y libertad, siempre que respeten y obedezcan la Constitución y leyes de la República.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "132",
+   "etiqueta": "Art. 132",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 132.- No se hará del Tesoro Nacional gasto alguno para el cual no haya aplicado el Congreso la cantidad correspondiente, ni en mayor suma que en la señalada.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "133",
+   "etiqueta": "Art. 133",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 133.- Ningún ecuatoriano aceptará Título, empleo, condecoración o gracia alguna de Rey, Gobierno o Potencia extranjera, sin permiso del Congreso.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "134",
+   "etiqueta": "Art. 134",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 134.- En el Ecuador no habrá títulos, denominaciones, ni decoraciones de nobleza, ni distinción alguna hereditaria.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "135",
+   "etiqueta": "Art. 135",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 135.- Todo funcionario, al tomar posesión de su destino, prestará juramente de sostener y defender la Constitución, y de cumplir los deberes de su ministerio. El empleado que no jurase libremente la Constitución, sin modificaciones, no será reputado ciudadano.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "136",
+   "etiqueta": "Art. 136",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 136.- Los lugares que por su aislamiento y distancia de las demás poblaciones, no puedan hacer parte de algún cantón o provincia, ni por su escaso vecindario pueda erigirse en parroquia, cantón o provincia, serán regidos por disposiciones especiales, hasta que pudiendo agregarse a algún cantón o provincia, o erigirse en tales, pueda establecerse en ellos el régimen constitucional.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "137",
+   "etiqueta": "Art. 137",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 137.- El derecho de vecindad se adquiere por dos años de residencia continua en calidad de propietario de algún fundo, o en ejercicio de algún cargo, empleo, ciencia o industria útil.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "138",
+   "etiqueta": "Art. 138",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 138.- Sólo el Congreso podrá resolver o interpretar las dudas que ocurran en la inteligencia de alguno o algunos de los Artículos de esta Constitución, y lo que se resuelva constará por una ley expresa.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "139",
+   "etiqueta": "Art. 139",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 139.- Toda ley que se oponga a esta Constitución, no tendrá efecto.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "140",
+   "etiqueta": "Art. 140",
+   "epigrafe": "",
+   "ubicacion": "Título XII. Disposiciones comunes",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 140.- Habrá Concejos Municipales, y la ley determinará los lugares donde deben establecerse, y sus atribuciones, lo mismo que el número, cualidades y duración de sus miembros.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "141",
+   "etiqueta": "Art. 141",
+   "epigrafe": "",
+   "ubicacion": "Título XIII. De la reforma de la Constitución",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 141.- Pasados cuatro años en cualquier Legislatura y en cualquiera de las dos Cámaras, se puede proponer la reforma de alguno o algunos Artículos constitucionales; y calificada de necesaria la reforma en ambas Cámaras, por el voto de los dos tercios de los Diputados presentes, después de tres diversas discusiones, se publicará por la imprenta, con el informe del Poder Ejecutivo y demás documentos, para que el próximo Congreso se ocupe de la materia en sus primeras sesiones. Si éste, después de tres discusiones, calificase de justa la reforma por el voto de los dos tercios de los individuos presentes en cada una de las dos Cámaras, se tendrá como parte de esta Constitución, y se pasará al Poder Ejecutivo para su promulgación.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "142",
+   "etiqueta": "Art. 142",
+   "epigrafe": "",
+   "ubicacion": "Título XIII. De la reforma de la Constitución",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 142.- El poder que tiene el Congreso para reformar esta Constitución, no se extenderá nunca al Artículo 13 del Título 3.º que habla de la Religión del Estado.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "143",
+   "etiqueta": "Art. 143",
+   "epigrafe": "",
+   "ubicacion": "Título XIV. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 143.- La Convención, aun después de sancionada y promulgada la Constitución, dará las leyes y decretos que considere más necesarios para el establecimiento de esta misma Constitución, y el arreglo de otros objetos importantes.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "144",
+   "etiqueta": "Art. 144",
+   "epigrafe": "",
+   "ubicacion": "Título XIV. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 144.- La presente Convención nombrará al Presidente y Vicepresidente de la República en este primer periodo, y a los Ministros de la Corte Suprema de Justicia, para poner en planta el nuevo orden constitucional.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "145",
+   "etiqueta": "Art. 145",
+   "epigrafe": "",
+   "ubicacion": "Título XIV. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 145.- El Presidente concluirá sus funciones el 15 de octubre de 1849; y el Vicepresidente el 15 de octubre de 1847, días en que estarán concluidas las elecciones de los que deben sucederles.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "146",
+   "etiqueta": "Art. 146",
+   "epigrafe": "",
+   "ubicacion": "Título XIV. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 146.- Por la primera vez se hará la calificación definitiva de las elecciones de los Senadores, Representantes, y de sus cualidades, por las Municipalidades de las capitales de las respectivas provincias.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "147",
+   "etiqueta": "Art. 147",
+   "epigrafe": "",
+   "ubicacion": "Título XIV. Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Artículo 147.- Hasta la reunión del primer Congreso constitucional, las faltas temporales o perpetuas del Presidente y Vicepresidente de la República, en los casos que debe encargarse del Poder Ejecutivo, las suplirá el Presidente de esta Convención, y en falta de éste el Vicepresidente de la misma.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Expedición y promulgación",
+   "epigrafe": "",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "1845-12-08",
+     "texto": "Dada en la Sala de las Sesiones de la Convención, en Cuenca, a tres de diciembre de mil ochocientos cuarenta y cinco. -Primero de la libertad.\nEl Presidente de la Convención Pablo Merino, Diputado por la provincia del Chimborazo.- El Vicepresidente de la Convención, José Miguel Obispo de Botren, Diputado por la provincia de Loja.- Vicente Rocafuerte, Diputado por la provincia de Pichincha.- Antonio Bustamante, Diputado por la provincia de Pichincha.- Ramón Borja, Diputado por la provincia de Pichincha.- Manuel Angulo, Diputado por la provincia de Pichincha.- Roberto de Ascásubi, Diputado por la provincia de Pichincha.- José M. Mancheno Diputado por la provincia de Pichincha. José Rodríguez, Diputado por la provincia de Chimborazo.- Juan Antonio Hidalgo, Diputado por la provincia del Chimborazo.- Pedro Moncayo, Diputado por la provincia de Imbabura. Teodoro Gómez de la Torre, Diputado por la provincia de Imbabura.- Pablo Guevara, Diputado por la provincia de Imbabura.- Pedro Carbo, Diputado por la provincia de Guayaquil.- Guillermo Borrego, Diputado por la provincia de Guayaquil. José García Moreno, Diputado por la provincia de Guayaquil.- José de la Cadena, Diputado por la provincia de Guayaquil.- José María Caamaño, Diputado por la provincia de Guayaquil.- Agustín Tola, Diputado por la provincia de Guayaquil.- José María Vallejo, Diputado por la provincia de Guayaquil.- Ignacio Garbo, Diputado par la provincia de Guayaquil.- Ignacio Galecio, Diputado por la provincia de Manabí.- Agustín Villavicencio y Cedeño, Diputado por la Provincia de Manabí.- José Ignacio Gornichátegui, Diputado por la provincia de Manabí.- Rafael Quevedo, Diputado por la provincia de Manabí.- Modesto Albuja, Diputado por la provincia de Manabí.- Andrés Villamagán, Diputado por la provincia de Cuenca.- Francisco Javier Arévalo, Diputado por la provincia de Cuenca.- Pío Bravo. Diputado por la provincia de Cuenca.- Vicente Salazar, Diputado por la provincia de Cuenca.- Miguel Heredia, Diputado por la provincia de Cuenca.- Rudecindo Toral, Diputado por la provincia de Cuenca.- Antar Carrasco. Diputado por la provincia de Cuenca.- José Joaquín Malo.- Diputado por la provincia de Cuenca.- Cayetano Ramírez y Fita, Diputado por la provincia de Loja.- José María Riofrío, Diputado por la provincia de Loja.- Agustín Riofrío y Valdivieso, Diputado por la provincia de Loja.- Jerónimo Carrión Diputado por la provincia de Loja.- Agustín Costa, Diputado por la provincia de Loja.- Manuel Bustamante, Secretario Diputado por la provincia de Pichincha.- Francisco Montalvo. Secretario Diputado por la Provincia de Pichincha.\nPalacio de Gobierno en Cuenca, a ocho de diciembre de mil ochocientos cuarenta y cinco.- Primero de la Libertad.- Cúmplase, publíquese y circúlese.- Dado, firmado de mi mano, sellado y refrendado por el Ministro General del Despacho:\nEl Ministro General del Despacho, VICENTE RAMÓN ROCA.\nJOSÉ MARÍA URBINA.",
+     "manual": false,
+     "fuente": {
+      "ro": "cre-1845",
+      "nombre": "Constitución de 1845, promulgada en Cuenca el 8 de diciembre de 1845",
+      "url": "https://web.archive.org/web/20170407032130id_/http://www.cervantesvirtual.com/obra-visor/constitucion-de-la-republica-del-ecuador-sancionada-por-la-convencion-nacional-en-el-ano-de-1845/html/7c0829b6-97fb-413f-a169-b32f15e6f75c_2.html",
+      "pagina": 1
+     }
+    }
+   ]
+  }
+ ]
+}

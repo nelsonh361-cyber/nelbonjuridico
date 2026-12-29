@@ -1,0 +1,486 @@
+{
+ "tramos": [
+  {
+   "sigla": "CRE-1830",
+   "desde": "1830-09-23",
+   "hasta": "1835-08-13",
+   "nota": "El Congreso la aprobó el 11 de septiembre y el Presidente la mandó publicar el 23. De septiembre de 1834 a enero de 1835 hubo guerra civil y dos gobiernos a la vez."
+  },
+  {
+   "sigla": "CRE-1835",
+   "desde": "1835-08-13",
+   "hasta": "1843-04-01",
+   "nota": "La Convención la aprobó el 30 de julio y se mandó publicar el 13 de agosto."
+  },
+  {
+   "sigla": "CRE-1843",
+   "desde": "1843-04-01",
+   "hasta": "1845-06-18",
+   "nota": "Algunas listas la cuentan desde el 31 de marzo, cuando se aprobó; se mandó publicar el 1 de abril."
+  },
+  {
+   "sigla": null,
+   "desde": "1845-06-18",
+   "hasta": "1845-12-08",
+   "nota": "Cayó el Presidente Flores tras la revolución de marzo y gobernó una junta provisional hasta la nueva Constitución. La última había sido la de 1843."
+  },
+  {
+   "sigla": "CRE-1845",
+   "desde": "1845-12-08",
+   "hasta": "1850-06-10",
+   "nota": "Se aprobó el 3 de diciembre y se mandó publicar el 8."
+  },
+  {
+   "sigla": null,
+   "desde": "1850-06-10",
+   "hasta": "1851-02-27",
+   "nota": "Gobierno de hecho de Diego Noboa hasta la Constitución de 1851. La última había sido la de 1845."
+  },
+  {
+   "sigla": "CRE-1851",
+   "desde": "1851-02-27",
+   "hasta": "1851-07-17",
+   "nota": "Se aprobó el 25 de febrero y se mandó publicar el 27."
+  },
+  {
+   "sigla": null,
+   "desde": "1851-07-17",
+   "hasta": "1852-09-06",
+   "nota": "Golpe de José María Urbina, que gobernó como jefe supremo hasta la Constitución de 1852. La última había sido la de 1851."
+  },
+  {
+   "sigla": "CRE-1852",
+   "desde": "1852-09-06",
+   "hasta": "1859-08-31",
+   "nota": "Se aprobó el 30 de agosto y se mandó publicar el 6 de septiembre. Es la de 1845 con reformas."
+  },
+  {
+   "sigla": null,
+   "desde": "1859-08-31",
+   "hasta": "1861-04-10",
+   "nota": "Renunció el Presidente Robles y hubo hasta cuatro gobiernos a la vez; desde 1860 mandó un gobierno provisional. La última había sido la de 1852."
+  },
+  {
+   "sigla": "CRE-1861",
+   "desde": "1861-04-10",
+   "hasta": "1869-01-16",
+   "nota": "Se aprobó el 10 de marzo y se mandó publicar el 10 de abril."
+  },
+  {
+   "sigla": null,
+   "desde": "1869-01-16",
+   "hasta": "1869-08-11",
+   "nota": "Golpe de Gabriel García Moreno, que gobernó de hecho hasta la Constitución de 1869. La última había sido la de 1861."
+  },
+  {
+   "sigla": "CRE-1869",
+   "desde": "1869-08-11",
+   "hasta": "1876-12-18",
+   "nota": "Se aprobó el 9 de junio y se mandó publicar el 11 de agosto, después de una votación popular."
+  },
+  {
+   "sigla": "CRE-1861",
+   "desde": "1876-12-18",
+   "hasta": "1878-04-06",
+   "nota": "El 8 de septiembre de 1876 Guayaquil desconoció la Constitución de 1869, nombró jefe supremo a Ignacio de Veintemilla y puso en vigor la de 1861. El Presidente Borrero siguió gobernando desde Quito, con la de 1869, hasta diciembre."
+  },
+  {
+   "sigla": "CRE-1878",
+   "desde": "1878-04-06",
+   "hasta": "1882-03-26",
+   "nota": "Se mandó publicar el 6 de abril."
+  },
+  {
+   "sigla": null,
+   "desde": "1882-03-26",
+   "hasta": "1884-02-13",
+   "nota": "Veintemilla se declaró dictador y siguió una guerra con varios gobiernos hasta la Constitución de 1884. La última había sido la de 1878. El día exacto del golpe no se pudo confirmar en dos fuentes."
+  },
+  {
+   "sigla": "CRE-1884",
+   "desde": "1884-02-13",
+   "hasta": "1895-08-23",
+   "nota": "Se aprobó el 4 de febrero y se mandó publicar el 13."
+  },
+  {
+   "sigla": null,
+   "desde": "1895-08-23",
+   "hasta": "1897-01-14",
+   "nota": "Triunfó la revolución liberal, que había empezado en Guayaquil el 5 de junio y desconoció la Constitución anterior. Eloy Alfaro gobernó como jefe supremo hasta la de 1897. La última había sido la de 1884."
+  },
+  {
+   "sigla": "CRE-1897",
+   "desde": "1897-01-14",
+   "hasta": "1906-01-16",
+   "nota": "Se mandó publicar el 14 de enero."
+  },
+  {
+   "sigla": null,
+   "desde": "1906-01-16",
+   "hasta": "1906-12-23",
+   "nota": "Alfaro derrocó al Presidente García y gobernó como jefe supremo hasta la nueva Constitución. La última había sido la de 1897."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1906-12-23",
+   "hasta": "1925-07-10",
+   "nota": "Se aprobó y se mandó publicar el mismo día."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1925-07-10",
+   "hasta": "1929-03-26",
+   "nota": "Tras la revolución del 9 de julio, la junta de gobierno la declaró vigente en lo que no se opusiera a sus fines. Lo mismo hizo la Asamblea el 9 de octubre de 1928, hasta aprobar la nueva."
+  },
+  {
+   "sigla": "CRE-1929",
+   "desde": "1929-03-26",
+   "hasta": "1935-09-26",
+   "nota": "Se aprobó y se mandó publicar el mismo día."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1935-09-26",
+   "hasta": "1938-12-02",
+   "nota": "Los militares dieron el poder a Federico Páez, que dejó de lado la de 1929 y declaró vigente la de 1906 en lo que no se opusiera a sus reformas. El general Enríquez hizo lo mismo desde octubre de 1937."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1938-12-02",
+   "hasta": "1939-02-02",
+   "nota": "La Asamblea aprobó ese día una Constitución nueva y el gobierno dijo aplicarla durante dos meses, pero nunca se publicó en el Registro Oficial. El Congreso la descartó en febrero de 1939, así que aquí se muestra la de 1906. Los historiadores discuten si la de 1938 llegó a regir."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1939-02-02",
+   "hasta": "1944-05-29",
+   "nota": "El Congreso declaró vigente la de 1906 y no la de 1938. Las fuentes hablan de los primeros días de febrero, sin coincidir en el día."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1944-05-29",
+   "hasta": "1945-03-06",
+   "nota": "Cayó el Presidente Arroyo del Río. José María Velasco Ibarra anunció que seguía vigente la de 1906, en lo que no se opusiera a la revolución, hasta que se reuniera la Asamblea."
+  },
+  {
+   "sigla": "CRE-1945",
+   "desde": "1945-03-06",
+   "hasta": "1946-03-30",
+   "nota": "Se mandó publicar y cumplir el 6 de marzo. Un autor dice que rigió desde enero de 1946, pero el decreto de promulgación no pone plazo."
+  },
+  {
+   "sigla": null,
+   "desde": "1946-03-30",
+   "hasta": "1946-12-31",
+   "nota": "El Presidente Velasco Ibarra desconoció la de 1945 y gobernó de hecho hasta la nueva. No se halló el decreto, por lo que no se puede asegurar qué texto dejó vigente."
+  },
+  {
+   "sigla": "CRE-1946",
+   "desde": "1946-12-31",
+   "hasta": "1947-08-23",
+   "nota": "Se aprobó el mismo día. Dice que rige desde que se publique en el Registro Oficial, y el decreto que ordenó publicarla es de ese día."
+  },
+  {
+   "sigla": "CRE-1906",
+   "desde": "1947-08-23",
+   "hasta": "1947-09-02",
+   "nota": "El coronel Carlos Mancheno derrocó a Velasco Ibarra y declaró vigente la de 1906. Duró diez días."
+  },
+  {
+   "sigla": "CRE-1946",
+   "desde": "1947-09-02",
+   "hasta": "1963-07-11",
+   "nota": "Cayó Mancheno y volvió el orden de la Constitución de 1946."
+  },
+  {
+   "sigla": null,
+   "desde": "1963-07-11",
+   "hasta": "1966-03-30",
+   "nota": "Una junta militar derrocó al Presidente Arosemena y gobernó por decretos. Las fuentes no coinciden en si la de 1946 dejó de regir ese día, y no se halló el decreto. La última había sido la de 1946."
+  },
+  {
+   "sigla": "CRE-1946",
+   "desde": "1966-03-30",
+   "hasta": "1967-05-25",
+   "nota": "Cayó la junta el 29 de marzo. El Presidente provisional Clemente Yerovi, y después Otto Arosemena, gobernaron sujetos a la de 1946 hasta la nueva Constitución. No se halló el decreto."
+  },
+  {
+   "sigla": "CRE-1967",
+   "desde": "1967-05-25",
+   "hasta": "1970-06-22",
+   "nota": "Se publicó ese día en el R.O. 133, y desde entonces rigió."
+  },
+  {
+   "sigla": "CRE-1946",
+   "desde": "1970-06-22",
+   "hasta": "1972-02-15",
+   "nota": "Velasco Ibarra asumió todos los poderes, dejó de lado la de 1967 y puso en vigencia la de 1946 (Decreto Supremo 1, R.O. 1 del 22 de junio de 1970)."
+  },
+  {
+   "sigla": "CRE-1945",
+   "desde": "1972-02-15",
+   "hasta": "1979-08-10",
+   "nota": "Las Fuerzas Armadas tomaron el poder y declararon vigente la de 1945 en lo que no se opusiera a sus fines (R.O. 1 del 16 de febrero de 1972). Dos obras dicen que se suspendió en 1974; el triunvirato militar la volvió a declarar vigente en enero de 1976."
+  },
+  {
+   "sigla": "CRE-1979",
+   "desde": "1979-08-10",
+   "hasta": "1998-08-10",
+   "nota": "El pueblo la aprobó en referéndum el 15 de enero de 1978 y se publicó el 27 de marzo de 1979 (R.O. 800), pero rigió desde que asumió el nuevo Presidente, el 10 de agosto de 1979."
+  },
+  {
+   "sigla": "CRE-1998",
+   "desde": "1998-08-10",
+   "hasta": "2008-10-20",
+   "nota": "Se aprobó el 5 de junio y se publicó el 11 de agosto (R.O. 1), pero ella misma dice que rige desde que asumió el nuevo Presidente, el 10 de agosto."
+  },
+  {
+   "sigla": "CRE",
+   "desde": "2008-10-20",
+   "hasta": null
+  }
+ ],
+ "reformas": {
+  "CRE-1830": [],
+  "CRE-1835": [],
+  "CRE-1843": [],
+  "CRE-1845": [],
+  "CRE-1851": [],
+  "CRE-1852": [],
+  "CRE-1861": [
+   {
+    "fecha": "1865-10-09",
+    "que": "La Cámara de Diputados debatió reformas en octubre de 1865. No hay constancia de que se aprobaran.",
+    "url": null,
+    "aplicada": false
+   }
+  ],
+  "CRE-1869": [
+   {
+    "fecha": "1873-08-29",
+    "que": "La Cámara de Diputados negó una reforma de los artículos 41, 42, 43 y 52.",
+    "url": null,
+    "aplicada": false
+   },
+   {
+    "fecha": "1873-09-26",
+    "que": "Ley que interpreta los artículos 52, 60 y 80. No cambió sus palabras.",
+    "url": "https://lawcat.berkeley.edu/record/367034",
+    "aplicada": false
+   }
+  ],
+  "CRE-1878": [],
+  "CRE-1884": [
+   {
+    "fecha": "1887-08-06",
+    "que": "Ley del Congreso de 1887 que reformó varios artículos. Existe una edición de Quito de 1887 que los marca con asterisco; no se halló su texto en línea en un sitio que se pudiera consultar.",
+    "url": "https://lawcat.berkeley.edu/record/175275",
+    "aplicada": false
+   }
+  ],
+  "CRE-1897": [],
+  "CRE-1906": [
+   {
+    "fecha": "1939-02-28",
+    "que": "El Congreso, que ese mes volvió a poner en vigencia la Constitución de 1906, la ajustó a las instituciones de la época: ocho ministros en vez de cinco, Contraloría en lugar del Tribunal de Cuentas y Procuraduría, entre otros puntos.",
+    "url": "https://revistas.usfq.edu.ec/index.php/iurisdictio/article/download/473/575/756",
+    "aplicada": false
+   },
+   {
+    "fecha": "1944-05-28",
+    "que": "Entre 1939 y el 28 de mayo de 1944 tuvo más cambios e interpretaciones. Lo dice la comisión que preparó el anteproyecto de 1944, sin enumerarlos.",
+    "url": "https://biblioteca.ucuenca.edu.ec/digital/files/original/c3125509a23f177ae56262692ab29c78bb3a311c.pdf",
+    "aplicada": false
+   }
+  ],
+  "CRE-1929": [],
+  "CRE-1945": [],
+  "CRE-1946": [
+   {
+    "fecha": "1960-10-25",
+    "que": "Reformas publicadas en el Registro Oficial del 25 de octubre de 1960. Constan en el catálogo de la Universidad de California en Berkeley; no se halló su texto en línea.",
+    "url": "https://lawcat.berkeley.edu/record/1097032",
+    "aplicada": false
+   }
+  ],
+  "CRE-1967": [],
+  "CRE-1979": [
+   {
+    "fecha": "1979-08-29",
+    "que": "La Cámara aprobó cambiar el primer inciso del artículo 59 (duración de sus sesiones). El Presidente la rechazó por completo el 21 de septiembre y no llegó a regir.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/e/d/e/edef5aef401d3bd5d19ed053e8cbc947bd84a6a60f8cb51857f1e85ad8e4a573/I-79-008.pdf",
+    "aplicada": false
+   },
+   {
+    "fecha": "1980-04-24",
+    "que": "Artículo 1: dice qué comprende el territorio. Es la fecha de la sanción; no se halló el número del Registro Oficial.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/2/8/c/28c8356a0944905f6bc27ad9c9085d5793f3697d9bb40bca2cd8fbbb9ddd0f34/I-79-052.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1983-09-01",
+    "que": "R.O. 569: reforma amplia (94 artículos). Las de la segunda parte rigieron desde el 10 de agosto de 1984, salvo las de la elección de ese año. Se muestra con las palabras de la codificación de 1984.",
+    "url": "https://ecuador.fes.de/fileadmin/user_upload/pdf/530%20CON8486B1984.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1983-09-27",
+    "que": "Ley que interpreta el artículo 57, sobre la reelección de diputados. No cambió sus palabras. El archivo del Congreso enlaza por error otro documento.",
+    "url": null,
+    "aplicada": false
+   },
+   {
+    "fecha": "1984-06-12",
+    "que": "R.O. 763: codificación.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1984.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1984-07-25",
+    "que": "R.O. 793: fe de erratas del artículo 140, sobre el Tribunal de Garantías Constitucionales.",
+    "url": "https://revistarfjpuce.edu.ec/index.php/rfj/en/article/download/573/442/2521",
+    "aplicada": true
+   },
+   {
+    "fecha": "1988-09-13",
+    "que": "Resolución que interpreta los artículos 101, 109, 111, 116 y 140, sobre hasta cuándo duran los magistrados y otras autoridades. No cambió sus palabras. El 22 de septiembre el Congreso dictó otra sobre sus efectos.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/1/c/0/1c04e6599e466431f69380191122c8b93c1c0f16d3963a71ba24a0aa33bbfa21/I-88-007-R.pdf",
+    "aplicada": false
+   },
+   {
+    "fecha": "1991-09-27",
+    "que": "Resolución que interpreta el segundo inciso del artículo 69. No cambió sus palabras.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/c/2/8/c283cefec36a6ea88888b4d3b58ead93545675c12014028009dc95ae1f443d3a/IV-91-011-R.pdf",
+    "aplicada": false
+   },
+   {
+    "fecha": "1992-12-23",
+    "que": "Suplemento del R.O. 93: reforma de la Función Judicial (18 artículos). Regía desde esta fecha, pero aquí su texto aparece desde la codificación del 5 de mayo de 1993, porque no se halló la ley en línea.",
+    "url": null,
+    "aplicada": true
+   },
+   {
+    "fecha": "1993-05-05",
+    "que": "R.O. 183: codificación (Ley 25). Cambia los números desde el artículo 60.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1993.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1995-01-12",
+    "que": "Primer texto de la reforma que salió en el R.O. 863: nacionalidad, derechos, consulta popular y Función Judicial. El Presidente objetó una parte en marzo, así que no rigió como estaba.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/4/0/0/400c196d90e1b5a68f265a2926e2084032a2d76e8ec635e7deaaf4d126e2b3cf/III-95-044.pdf",
+    "aplicada": false
+   },
+   {
+    "fecha": "1995-01-24",
+    "que": "Suplemento del R.O. 618: once artículos, tras la consulta popular de 1994 (doble nacionalidad, candidatos independientes, reelección, presupuesto).",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/3/8/a/38a04bd4f8a715af21ac846b104fedd607ad67972b63e3d8204b9cbce415dfde/III-95-043.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1995-05-17",
+    "que": "Segundo texto de esa misma reforma, después de la objeción. Aprobada ese día; rigió desde el 16 de enero de 1996.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/2/4/b/24b4e8ff705414af7b6f22c18e3ef2a996d0813337cd288a98b5dd76c70ffa42/III-95-108.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1995-11-08",
+    "que": "Otra parte de la reforma del R.O. 863. El Presidente la objetó en parte el 30 de noviembre, así que no rigió como estaba.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/1/e/0/1e01fbf7ec4a5b9b91eca2a39622782e895dae3b2344a160e9f702abf31b4cfc/IV-95-015.pdf",
+    "aplicada": false
+   },
+   {
+    "fecha": "1995-12-21",
+    "que": "Parte final de la reforma del R.O. 863: amparo, régimen seccional y Tribunal Constitucional, entre otras. Aprobada ese día; rigió desde el 16 de enero de 1996.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/d/f/8/df89f0b0ebb4d5993cd3da1f755dd60402c0bb31f6129186164eac4ce0e8869c/IV-95-041.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1996-01-16",
+    "que": "R.O. 863: reforma de 110 artículos, aprobada por partes en 1995 (enero, mayo, noviembre y diciembre). Se muestra con el texto y los números de la codificación que el Congreso aprobó el 29 de mayo de 1996.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/4/0/b/40b3a0a0c65fd6797073b8e477c66a1c7e4c2938988b99e9ab4e07758a23fa03/IV-96-075.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1996-07-17",
+    "que": "El Presidente saliente informa al Congreso entre el 2 y el 10 de agosto. Es la fecha de aprobación; no se halló la de publicación. Aquí aparece desde la codificación de 1997 (artículo 103).",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/8/9/7/897e5cfb2c1fd3437c89c7d25165220dd4b785a3b6ce03b6ae25b243283d2e2d/IV-96-117.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-02-13",
+    "que": "R.O. 2: codificación, con fes de erratas en los R.O. 13 y 19.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/0/9/f/09f5d50af10b8041fbb6438ea71592f613e1fba0dfa04fa873f441a1903b5787/I-97-052.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-05-27",
+    "que": "Ley 10, R.O. 73: requisitos de los candidatos, inmunidad de los diputados y Consejo Nacional de Desarrollo.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1997.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-06-09",
+    "que": "Ley 11, Suplemento del R.O. 82: quién reemplaza al Presidente. Su disposición transitoria solo se conoce como quedó en enero de 1998.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1997.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-07-16",
+    "que": "R.O. 109: el Tribunal Constitucional ordena volver al texto de 1996 en el artículo 144.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1997.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-07-31",
+    "que": "R.O. 120: reformas tras la consulta popular de mayo de 1997.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1997.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-09-01",
+    "que": "Ley 18, Suplemento del R.O. 142: cómo se eligen los magistrados de la Corte Suprema.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/7/d/9/7d9e9dd6c977fa89e6c181be0e80c46fb5e2d736447fd7df095702ec154b0f58/II-97-011.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-09-05",
+    "que": "Ley 19, Suplemento del R.O. 146: Asamblea Nacional.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/6/5/6/65612ab7d9563a7ecbd1f4e1bac04234dd0e10dcece71d439fd25daf7a342ea0/II-97-023.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1997-11-21",
+    "que": "Ley 38, Suplemento del R.O. 199: sectores de la economía, monopolios y huelga en servicios públicos.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/f/a/e/fae81f197f1963d0def5639f29be88352df38e2bce62b14e20b8786aaf906ed8/II-97-066.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1998-01-14",
+    "que": "Suplemento del R.O. 235: resolución sobre las elecciones de 1998.",
+    "url": "https://constitutionnet.org/sites/default/files/1978-codificada-en-1997.pdf",
+    "aplicada": true
+   },
+   {
+    "fecha": "1998-07-28",
+    "que": "Dos años de duración para las autoridades del Congreso (artículo 81-A). Es la fecha de la sanción; no se halló la publicación, y la Constitución de 1998 empezó a regir trece días después.",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/repositorio-digital/5/a/3/5a3e287c4e9434245238fafe23afbf1be3ec503bb1e9945f12b5dcc3764c23b1/II-98-195.pdf",
+    "aplicada": false
+   }
+  ],
+  "CRE-1998": [
+   {
+    "fecha": "2002-05-02",
+    "que": "Ley 2002-68, R.O. 567: todos los consejeros provinciales se eligen por votación popular (artículo 233).",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzVlOGE5ODYtNTI3Yi00YzUzLTg0NDItZTBmZDY0ZGQ5YmNiLnBkZiJ9",
+    "aplicada": true
+   },
+   {
+    "fecha": "2004-05-06",
+    "que": "Ley que interpreta el quinto inciso del artículo 208. Es la fecha que da el catálogo del Congreso; no cambió sus palabras.",
+    "url": null,
+    "aplicada": false
+   }
+  ]
+ }
+}

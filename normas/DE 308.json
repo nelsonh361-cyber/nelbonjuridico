@@ -1,0 +1,1558 @@
+{
+ "sigla": "DE 308",
+ "nombre": "Decreto Ejecutivo 308, Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos",
+ "estado": "borrador",
+ "ultima_reforma": "2026-12-15",
+ "revisado_por": null,
+ "revisado_el": null,
+ "fuentes": [
+  {
+   "ro": "ro2024-589-2S",
+   "fecha": "2024-06-28",
+   "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9"
+  },
+  {
+   "ro": "ro2024-713-4S",
+   "fecha": "2024-12-30",
+   "nombre": "Decreto Ejecutivo 488, Cuarto Suplemento del R.O. 713",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjM3MDU2ZTYtYjVlNS00OTI2LThlOTMtNTJmMWFlNWM5OGYxLnBkZiJ9"
+  },
+  {
+   "ro": "ro2025-51-6S",
+   "fecha": "2025-06-03",
+   "nombre": "Decreto Ejecutivo 20, Sexto Suplemento del R.O. 51",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTNmNTM5OTctNGEzOC00MTI0LWFlMzAtNzIzOGUzOTIwMWFlLnBkZiJ9"
+  },
+  {
+   "ro": "ro2025-100-3S",
+   "fecha": "2025-08-12",
+   "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9"
+  },
+  {
+   "ro": "ro2025-124-4S",
+   "fecha": "2025-09-15",
+   "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9"
+  },
+  {
+   "ro": "ro2025-164-7S",
+   "fecha": "2025-11-14",
+   "nombre": "Decreto Ejecutivo 209, Séptimo Suplemento del R.O. 164",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmFkN2U0YWQtMWEwYi00YjY3LThmMzAtOGIxZDdjMmViN2I4LnBkZiJ9"
+  },
+  {
+   "ro": "ro2025-185-S",
+   "fecha": "2025-12-16",
+   "nombre": "Decreto Ejecutivo 242, Suplemento del R.O. 185",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzRjMzNiMmUtYWVmOS00MDY0LWJjMTAtYzA4ZTkyOGI4ZjA2LnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-202-3S",
+   "fecha": "2026-01-13",
+   "nombre": "Decreto Ejecutivo 278, Tercer Suplemento del R.O. 202",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTFiZTI5NTUtNzgzYi00NmQ5LTgxMjUtYzc2MzQ2MGM1ZTM0LnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-224-6S",
+   "fecha": "2026-02-12",
+   "nombre": "Decreto Ejecutivo 303, Sexto Suplemento del R.O. 224",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYmY2YjJkNzAtZjAxMi00ZmE0LTljYjUtYzA3MDQ2MzRmNzRhLnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-290-7S",
+   "fecha": "2026-05-22",
+   "nombre": "Decreto Ejecutivo 390, Séptimo Suplemento del R.O. 290",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYThjNTQ3NjAtOGMwMi00ZGFiLTlmZmUtZWFkYzAwNzExYzIwLnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-323-4S",
+   "fecha": "2026-07-10",
+   "nombre": "Decreto Ejecutivo 444, Cuarto Suplemento del R.O. 323",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTE3OGQ2MDAtNDU4Ny00Yjg0LWJkZTAtYzEwZWIyMmY5MThkLnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-344-6S",
+   "fecha": "2026-08-11",
+   "nombre": "Decreto Ejecutivo 468, Sexto Suplemento del R.O. 344",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOWY0NTlkODUtNzQzMi00MWIyLWI3NDgtNWRhOWRjNGRhYjIxLnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-408-5S",
+   "fecha": "2026-11-12",
+   "nombre": "Decreto Ejecutivo 531, Quinto Suplemento del R.O. 408",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzI2NzIwYWYtNjUxNS00MmZkLWJmMDYtNjMwZjkzZjlmZDZmLnBkZiJ9"
+  },
+  {
+   "ro": "ro2026-429-4S",
+   "fecha": "2026-12-15",
+   "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+   "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9"
+  }
+ ],
+ "articulos": [
+  {
+   "num": "1",
+   "etiqueta": "Art. 1",
+   "epigrafe": "Segmento Aéreo",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 1.- Segmento Aéreo.- Los precios de venta de derivados de hidrocarburos para el segmento aéreo, de acuerdo al producto, serán los siguientes:\n1.1. Avgas\n1.1.1. Se establece el precio de venta en terminales de almacenamiento, para ambulancias aéreas, taxis aéreos y fumigadores aéreos, excepto los que operen en plantaciones de musácea, conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nAvgas | 2,200000\n1.1.2. Al precio de venta de Avgas establecido en la tabla anterior, se aplicará un subsidio del treinta por ciento (30%) para las ambulancias aéreas, taxis aéreos y fumigadores aéreos, excepto los que operen en plantaciones de musácea. La entrega se realizará en forma directa por parte de EP PETROECUADOR, sin intermediarios, en los aeropuertos del país.\n1.1.3. El precio de venta desde el terminal hasta el consumidor final del Avgas, destinado a aeronaves de matrícula internacional o de matrícula nacional para uso particular u otro no especificado en este artículo, será definido por cada actor de la cadena de comercialización según corresponda, considerando las condiciones del mercado más los impuestos aplicables.\n1.2 Jet Fuel\n1.2.1. El precio de venta del Jet Fuel, para el segmento aéreo nacional e internacional, será definido por cada actor de la cadena de comercialización según corresponda, considerando las condiciones del mercado más los impuestos aplicables.\n1.2.2. Las personas naturales o jurídicas (aerolíneas) que operen dentro y fuera del territorio ecuatoriano, que tengan aeronaves construidas a partir del año 1990, que cuenten con su Certificado de Operador Aéreo vigente y presten servicio de transporte aéreo de pasajeros nacional e internacional y de carga internacional desde el Ecuador, pagarán el precio de venta en terminal determinado bajo la metodología de cálculo establecida en el numeral 1.2.1, menos el 40%, siempre y cuando operen en rutas que incluyan a los aeropuertos que se encuentren bajo la administración integral de la Dirección General de Aviación Civil y a los aeropuertos delegados a la Autoridad Municipal, que no hayan sido concesionados, exceptuando la ruta a las islas Galápagos y el abastecimiento por paradas técnicas.\n1.2.3. De igual manera, las personas naturales o jurídicas nacionales y compañías extranjeras (aerolíneas) que presten el servicio de transporte aéreo internacional de pasajeros, correo y carga en forma combinada, que inicien operaciones hacia o desde el territorio ecuatoriano en rutas internacionales que incluyan cualquiera de los aeropuertos del país, pagarán el precio de venta en terminal menos el 40%, por un plazo de tres (3) años, contados a partir del inicio de sus operaciones, siempre y cuando cumplan con cada una de las siguientes condiciones:\na) Tengan aeronaves construidas a partir del año 1990;\nb) Satisfagan los requisitos técnicos de la etapa 4;\nc) Sean los primeros en prestar el servicio de transporte aéreo internacional de pasajeros, correo o carga en forma combinada en una o varias rutas internacionales, priorizadas por el Consejo Sectorial de la Producción; y,\nd) Deberán operar en la ruta internacional autorizada (directa sin paradas) al menos tres (3) vuelos por semana (ida-vuelta).\nEn ningún caso el precio en terminal sin IVA de Jet Fuel será inferior a USD 1.25 por galón.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 19
+     }
+    },
+    {
+     "desde": "2025-08-12",
+     "texto": "Artículo 1.- Segmento Aéreo.- Los precios de venta de derivados de hidrocarburos para el segmento aéreo, de acuerdo al producto, serán los siguientes:\n1.1. Avgas\n1.1.1. Se establece el precio de venta en terminales de almacenamiento, para ambulancias aéreas, taxis aéreos y fumigadores aéreos, excepto los que operen en plantaciones de musácea, conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nAvgas | 2,200000\n1.1.2. Al precio de venta de Avgas establecido en la tabla anterior, se aplicará un subsidio del treinta por ciento (30%) para las ambulancias aéreas, taxis aéreos y fumigadores aéreos, excepto los que operen en plantaciones de musácea. La entrega se realizará en forma directa por parte de EP PETROECUADOR, sin intermediarios, en los aeropuertos del país.\n1.1.3. El precio de venta desde el terminal hasta el consumidor final del Avgas, destinado a aeronaves de matrícula internacional o de matrícula nacional para uso particular u otro no especificado en este artículo, será definido por cada actor de la cadena de comercialización según corresponda, considerando las condiciones del mercado más los impuestos aplicables.\n1.2 Jet Fuel\n1.2.1. El precio de venta del Jet Fuel, para el segmento aéreo nacional e internacional, será definido por cada actor de la cadena de comercialización según corresponda, considerando las condiciones del mercado más los impuestos aplicables.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "2",
+   "etiqueta": "Art. 2",
+   "epigrafe": "Segmento Automotriz",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel | 1,434171\n2.1.2. Se establece el margen de comercialización conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | MARGEN DE COMERCIALIZACIÓN (USD / GALÓN) SIN IVA\nDiésel | 0,128438\n2.1.3. El precio de venta al público a nivel de surtidor por galón del diésel será el resultado de la suma del precio de venta en terminales, más el margen de comercialización, más los impuestos aplicables por cada galón comercializado al usuario final.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PMAjustado Calidad + Flete + Seguro + COpn-1 + CFn-1 + Ctn-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PMAjustado Calidad + Flete) *0,05%\nCOpn-1 = Costos operativos de inspección, uso de muelle y demorajes del período de cálculo anterior\nCFn-1 = Costo Financiero de importación de gasolinas del período de cálculo anterior\nCtn-1 = Costos de transporte interno, almacenamiento y despacho del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl desglose de los Costos (COpn-1, CFn-1, Ctn-1), serán entregados oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn,\nEs el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDónde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora, se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (rendimiento de los bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF THE TREASURY.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA):\nMgc = 0,1603125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 20
+     }
+    },
+    {
+     "desde": "2025-08-12",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel | 1,434171\n2.1.2. Se establece el margen de comercialización conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | MARGEN DE COMERCIALIZACIÓN (USD / GALÓN) SIN IVA\nDiésel | 0,128438\n2.1.3. El precio de venta al público a nivel de surtidor por galón del diésel será el resultado de la suma del precio de venta en terminales, más el margen de comercialización, más los impuestos aplicables por cada galón comercializado al usuario final.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + CF n-1 + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCOpn-1 = Costos operativos de inspección, uso de muelle y demorajes del período de cálculo anterior\nCK = Costo de capital promedio ponderado de importación\nCt n-1 = Costos de transporte interno, almacenamiento y despacho del período de cálculo anterior.\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA):\nMgc = 0,1603125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 12
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Cálculo del precio de venta en terminales\nPara la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDonde:\nn = periodo de cálculo\nn-1 = periodo de cálculo anterior\n2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM + Flete + Seguro + CuIn + Cf n-1\nDonde:\nPM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.)\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM + Flete) *0,05%\nCuIn = Tarifa de uso de infraestructura hidrocarburífera\nCf n-1 = Costo financiero del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.\nEl desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nDonde:\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.\n2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1+a)\nDonde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,229421 USD/galón sin IVA.\n2.1.4. Precio de Venta al Público\n2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 +IVAn)\n2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Diésel premium (valor sin IVA):\nMgc = 0,128438 USD/galón\n2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCOpn-1 = Costos operativos de inspección, uso de muelle y demorajes del período de cálculo anterior\nCK = Costo de capital promedio ponderado de importación\nCt n-1 = Costos de transporte interno, almacenamiento y despacho del período de cálculo anterior.\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA):\nMgc = 0,1603125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 32
+     }
+    },
+    {
+     "desde": "2025-11-12",
+     "publicado": "2025-11-14",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Cálculo del precio de venta en terminales\nPara la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDonde:\nn = periodo de cálculo\nn-1 = periodo de cálculo anterior\n2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM + Flete + Seguro + CuIn + Cf n-1\nDonde:\nPM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.)\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM + Flete) *0,05%\nCuIn = Tarifa de uso de infraestructura hidrocarburífera\nCf n-1 = Costo financiero del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.\nEl desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nDonde:\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.\n2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1+a)\nDonde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,229421 USD/galón sin IVA.\n2.1.4. Precio de Venta al Público\n2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 +IVAn)\n2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Diésel premium (valor sin IVA):\nMgc = 0,128438 USD/galón\n2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCuIn= Tarifa de uso de infraestructura Hidrocarburífera.\nCK = Costo de capital promedio ponderado de importación\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización (Mgc) se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA)\n- Mgc=0,1903125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-164-7S",
+      "nombre": "Decreto Ejecutivo 209, Séptimo Suplemento del R.O. 164",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmFkN2U0YWQtMWEwYi00YjY3LThmMzAtOGIxZDdjMmViN2I4LnBkZiJ9",
+      "pagina": 4
+     }
+    },
+    {
+     "desde": "2025-12-12",
+     "publicado": "2025-12-16",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Cálculo del precio de venta en terminales\nPara la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDonde:\nn = periodo de cálculo\nn-1 = periodo de cálculo anterior\n2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM + Flete + Seguro + CuIn + Cf n-1\nDonde:\nPM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.), sin considerar RVO: Renewable Volume Obligation\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM + Flete) *0,05%\nCuIn = Tarifa de uso de infraestructura hidrocarburífera\nCf n-1 = Costo financiero del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional, de los cuales se restará el RVO.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.\nEl desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nDonde:\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.\n2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1+a)\nDonde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,229421 USD/galón sin IVA.\n2.1.4. Precio de Venta al Público\n2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 +IVAn)\n2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Diésel premium (valor sin IVA):\nMgc = 0,128438 USD/galón\n2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCuIn= Tarifa de uso de infraestructura Hidrocarburífera.\nCK = Costo de capital promedio ponderado de importación\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización (Mgc) se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA)\n- Mgc=0,1903125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-185-S",
+      "nombre": "Decreto Ejecutivo 242, Suplemento del R.O. 185",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzRjMzNiMmUtYWVmOS00MDY0LWJjMTAtYzA4ZTkyOGI4ZjA2LnBkZiJ9",
+      "pagina": 19
+     }
+    },
+    {
+     "desde": "2026-01-12",
+     "publicado": "2026-01-13",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Cálculo del precio de venta en terminales\nPara la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDonde:\nn = periodo de cálculo\nn-1 = periodo de cálculo anterior\n2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM + Flete + Seguro + CuIn + Cf n-1\nDonde:\nPM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.), sin considerar RVO: Renewable Volume Obligation\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM + Flete) *0,05%\nCuIn = Tarifa de uso de infraestructura hidrocarburífera\nCf n-1 = Costo financiero del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional, de los cuales se restará el RVO.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.\nEl desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nDonde:\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.\n2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1+a)\nDonde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,229421 USD/galón sin IVA.\n2.1.4. Precio de Venta al Público\n2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 +IVAn)\n2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Diésel premium (valor sin IVA):\nMgc = 0,128438 USD/galón\n2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCuIn= Tarifa de uso de infraestructura Hidrocarburífera.\nCK = Costo de capital promedio ponderado de importación\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de la tasa de interés efectiva referencial mensual para el segmento Productivo Empresarial, publicada por el Banco Central del Ecuador, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización (Mgc) se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA)\n- Mgc=0,1903125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-202-3S",
+      "nombre": "Decreto Ejecutivo 278, Tercer Suplemento del R.O. 202",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTFiZTI5NTUtNzgzYi00NmQ5LTgxMjUtYzc2MzQ2MGM1ZTM0LnBkZiJ9",
+      "pagina": 4
+     }
+    },
+    {
+     "desde": "2026-02-12",
+     "texto": "Artículo 2.- Segmento Automotriz.- Los precios de venta de derivados de hidrocarburos para el segmento automotriz, de acuerdo al producto, serán los siguientes:\n2.1. Diésel\n2.1.1. Cálculo del precio de venta en terminales\nPara la comercialización del diésel premium a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDonde:\nn = periodo de cálculo\nn-1 = periodo de cálculo anterior\n2.1.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, así como los costos logísticos y financieros de importación, transporte, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM + Flete + Seguro + CuIn + Cf n-1\nDonde:\nPM = Precio Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (Costa del Golfo de los EE.UU.), sin considerar RVO: Renewable Volume Obligation\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM + Flete) *0,05%\nCuIn = Tarifa de uso de infraestructura hidrocarburífera\nCf n-1 = Costo financiero del período de cálculo anterior\nConsideraciones:\nPara el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU.), se tomará el promedio simple de los 20 últimos registros disponibles del marcador internacional, de los cuales se restará el RVO.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl CuIn será la tarifa por uso de infraestructura hidrocarburífera (USD/galón) establecida por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces.\nEl desglose de Cf n-1 será entregado oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan.\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nDonde:\nRtn = Corresponde al promedio simple de los 20 últimos registros de la publicación Daily Treasury Par Yield Curve Rates (Rendimiento de los Bonos del Tesoro Americano, plazo de 10 años) obtenidos del portal web del U.S. DEPARTMENT OF TREASURY.\n2.1.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1+a)\nDonde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a)= -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base del diésel premium de 2,219388 USD/galón sin IVA.\n2.1.4. Precio de Venta al Público\n2.1.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 +IVAn)\n2.1.4.2. El margen de comercialización Mgc para el segmento automotriz, se establece en los siguientes términos:\n- Diésel premium (valor sin IVA):\nMgc = 0,128438 USD/galón\n2.1.5. El Precio de Venta al Público tendrá tres decimales para lo cual el valor resultante de la sumatoria de PTn + Mgc + Impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología de mecanismo de estabilización de precios.\n2.2. Para las gasolinas extra 85 RON y extra con etanol 85 RON\n2.2.1. Cálculo del precio de venta en terminales\nPara la comercialización de las gasolinas extra 85 RON y extra con etanol 85 RON a nivel de terminales, se establece un mecanismo de estabilización de precios para proteger al consumidor final de las fluctuaciones de los precios internacionales de los derivados de los hidrocarburos.\nPara la determinación del mecanismo de estabilización, se requiere estimar tres componentes:\n- Precio de paridad de importación con margen de abastecedora (PPImgn)\n- Precio de venta en terminal del periodo anterior al del cálculo (PTn-1).\n- Precio de venta en terminal del periodo de cálculo (PTn)\nDónde:\nn = periodo de cálculo\nn - 1 = periodo de cálculo anterior\n2.2.2. Precio Paridad de Importación sin margen de abastecedora (PPIn)\nEs el resultado del precio de un producto con características similares en un mercado de referencia, ajustado por factores de calidad (octanaje y presión de vapor Reid); así como, por los costos logísticos de importación, transporte, costo de capital promedio ponderado importación, almacenamiento y distribución, desde las refinerías o terminales.\nLos componentes del Precio de Paridad de Importación sin margen de abastecedora PPIn, se detallan en la siguiente ecuación:\nPPIn = PM Ajustado Calidad + Flete + Seguro + COpn-1 + CK + Ct n-1\nDónde:\nPM Ajustado Calidad = Precio Marcador USGC (Costa del Golfo de los EE.UU.) con ajuste de Calidad por Octanaje y Presión de Vapor Reid (PVR).\nFlete = Flete (Ruta: Costa del Golfo de Estados Unidos de América USGC-Ecuador)\nSeguro = (PM Ajustado Calidad + Flete) *0,05%\nCuIn= Tarifa de uso de infraestructura Hidrocarburífera.\nCK = Costo de capital promedio ponderado de importación\nConsideraciones:\nPara el cálculo del componente PM ajustado calidad (Precio del Marcador USGC Costa del Golfo de los EE.UU., con Ajuste de Calidad por Octanaje y Presión de Vapor Reid PVR); se tomará el promedio simple de los 20 últimos registros disponibles de los marcadores internacionales.\nEl ajuste de calidad por octanaje y presión de vapor Reid (PVR), seguirá el procedimiento establecido en el ANEXO 1, del presente Decreto.\nPara el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), del periodo de cálculo, la información corresponde al promedio simple de los 20 últimos registros del marcador Tanker clean USGC to Ecuador 38kt USD/t disponibles.\nEl costo de capital promedio ponderado de importación se obtendrá con base en un costo de capital promedio ponderado de 10,78% en términos monetarios, con precios a agosto 2025 del marcador ajustado a la calidad, determinados por la Agencia de Regulación y Control de Hidrocarburos.\nPrecio de Paridad de Importación con margen de abastecedora PPImgn, es el resultado del Precio Paridad de Importación sin margen de abastecedora (PPIn) más un margen de abastecedora Mgan\nLos componentes del Precio de Paridad de Importación con margen de abastecedora PPImgn, se detallan en la siguiente ecuación:\nPPImgn = PPIn + Mgan\nDonde:\nPPIn = Precio de Paridad de Importación sin margen de abastecedora\nMgan = Margen de abastecedora\nEl margen de abastecedora se obtendrá de la siguiente manera:\nMgan = PPIn * Rtn\nRtn = Corresponde al promedio simple de la tasa de interés efectiva referencial mensual para el segmento Productivo Empresarial, publicada por el Banco Central del Ecuador, de los dos últimos ejercicios fiscales.\n2.2.3. Precio de venta en terminal del periodo a ser calculado, (PTn)\nPTn = PTn-1 * (1 + a)\nDónde:\na: Porcentaje de variación resultante de comparar el componente PPImgn y el PTn-1\na = (PPImgn / PTn-1 - 1) * 100\nCondición:\n- Si (a), es superior o igual al 5% se aplicará (a) = 5% en cálculo del PTn. (límite superior)\n- Si (a), es inferior o igual al -10% se aplicará (a) = -10% en cálculo del PTn. (límite inferior)\n- Si (a), está entre el 5% y -10% se aplicará el valor de (a) en cálculo del PTn.\nEl componente (PTn), en ningún caso podrá ser inferior al precio base de las gasolina extra y extra con etanol de 1,983166 USD/galón sin IVA.\n2.2.4. Precio de Venta al Público\n2.2.4.1. El Precio de Venta al Público a nivel de surtidor (PVPsn), se determinará conforme a lo siguiente:\nPVPsn = (PTn + Mgc) * (1 + IVAn)\n2.2.4.2. El margen de comercialización (Mgc) se establece en los siguientes términos:\n- Gasolina Extra y Extra con Etanol (valor sin IVA)\n- Mgc=0,1903125 USD/galón\n2.2.5. El Precio de Venta al Público tendrá tres decimales, para lo cual el valor resultante de la sumatoria de PTn + Mgc más impuestos, en su tercer decimal será aproximado al inmediato superior.\nLa diferencia entre el valor aproximado y el valor de la sumatoria será añadida al Mgc con el objeto de no alterar el PTn obtenido con la metodología del mecanismo de estabilización de precios.\nComo resultado de la aplicación del mecanismo de estabilización de precios de gasolinas extra y extra con etanol, los precios de venta al público en surtidor determinados por la autoridad competente se considerarán precios máximos de referencia.\n2.3. Gasolinas mayores a 85 RON\n2.3.1. Los precios de las gasolinas mayores a 85 RON, destinados al segmento automotriz serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n2.3.2. Los precios de las gasolinas mayores a 85 RON, no podrán ser inferiores o iguales a los precios de la gasolina extra y extra con etanol para el segmento automotriz, de conformidad al numeral 2.2.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-224-6S",
+      "nombre": "Decreto Ejecutivo 303, Sexto Suplemento del R.O. 224",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYmY2YjJkNzAtZjAxMi00ZmE0LTljYjUtYzA3MDQ2MzRmNzRhLnBkZiJ9",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "num": "3",
+   "etiqueta": "Art. 3",
+   "epigrafe": "Pesquero Artesanal",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 3.- Pesquero Artesanal.-\n3.1. Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nGasolina de Pesca Artesanal | 0.713587\n3.2. Se establece el margen de comercialización conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | MARGEN DE COMERCIALIZACIÓN (USD / GALÓN) SIN IVA\nGasolina de Pesca Artesanal | 0,112500\n3.3. El precio de venta al público a nivel de surtidor por galón de gasolina de pesca artesanal será el resultado de la suma del precio de venta en terminales, más el margen de comercialización, más los impuestos aplicables por cada galón comercializado al usuario final.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 24
+     }
+    }
+   ]
+  },
+  {
+   "num": "4",
+   "etiqueta": "Art. 4",
+   "epigrafe": "Segmento Industrial",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 4.- Segmento Industrial.-\n4.1. Los precios de los derivados de hidrocarburos destinados al segmento industrial serán definidos por cada actor de la cadena de comercialización, más los impuestos aplicables.\n4.2. Sector Eléctrico\n4.2.1. EP PETROECUADOR proveerá los derivados de hidrocarburos en sus refinerías, terminales y depósitos de acuerdo a su disponibilidad, a las centrales de generación termoeléctrica y autogeneradores, cuyos excedentes se entreguen al Sistema Nacional Interconectado (SNI), siempre que participen en dicho mercado, según los programas de despacho del Operador Nacional de Electricidad – CENACE, para el Sector Eléctrico, conforme los siguientes precios:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel sector Eléctrico | 0,804200\nFuel Oil 4 Sector Eléctrico (Ref. Libertad) | 0,480000\nFuel Oil 4 Sector Eléctrico (otros puntos de despacho). | 0,620000\n4.2.2. Para la determinación del precio de Fuel Oil 6 constituida por la mezcla de residuo y diluyente según la determinación de los porcentajes efectuados por la EP Petroecuador, se considerará como referencia el precio del residuo de 9.150 cSt (mm²/s) de la Refinería Esmeraldas, el cual se fija en 11,00 US $/barril, es decir 0,261905 US $/galón.\n4.2.3. EP PETROECUADOR, elaborará una tabla anual de viscosidades para la determinación de los porcentajes de diluyente y del residuo que intervienen en la preparación de Fuel Oil 6, considerando los siguientes parámetros:\n1. La viscosidad del diluyente será la correspondiente al promedio simple del año inmediato anterior.\n2. El cálculo se realizará a 50 grados centígrados.\n3. La base del cálculo para la viscosidad de la mezcla será de 460 cSt.\n4. El rango de viscosidades del residuo de destilación oscilará entre 460 y 36.500 cSt.\n5. La frecuencia para el cálculo será de 10 cSt para el rango de 460 a 950 cSt; de 100 cSt para el rango de 950 a 9.150 cSt y de 500 cSt para el rango de 9.150 a 36.500 cSt.\n4.2.4. EP PETROECUADOR aplicará las siguientes fórmulas para el cálculo de una tabla de precios de Fuel Oil 6, constituida por la mezcla de residuo y diluyente, con base a los datos del numeral 4.2.2.\n1. Si la viscosidad del residuo es inferior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) + (Pd * %D)\n2. Si la viscosidad del residuo es superior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) - (Pd *%D)\nDónde:\nPm = Precio de mezcla en refinería (en función de su viscosidad)\n%R = Porcentaje de residuo\nPd = Precio de diésel constante en el numeral 4.2.1. de este reglamento.\n%D = Porcentaje de diluyente\nLos precios obtenidos según las fórmulas citadas, no incluyen el Impuesto al Valor Agregado.\n4.2.5. El precio en terminal tanto del residuo y diluyente, despachado en las refinerías Esmeraldas y Shushufindi, como del crudo reducido de la refinería Shushufindi determinado por EP Petroecuador, se establecerá sobre la base del cálculo definido en la tabla de viscosidad del numeral 4.2.3 y las fórmulas del numeral 4.2.4 de este reglamento.\n4.2.6. La vigencia del cálculo de la tabla de viscosidades correspondiente a Fuel Oil 6, y crudo reducido regirán el primer día de cada año y estarán vigentes durante el año.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 24
+     }
+    },
+    {
+     "desde": "2026-05-22",
+     "texto": "Artículo 4.- Segmento Industrial.-\n4.1. Los precios de los derivados de hidrocarburos destinados al segmento industrial serán definidos por cada actor de la cadena de comercialización, más los impuestos aplicables.\n4.2. Sector Eléctrico\n4.2.1. EP Petroecuador proveerá de derivados de hidrocarburos en sus refinerías, terminales o depósitos, de acuerdo con su disponibilidad, a las centrales de generación térmica públicas, mixtas o de propiedad de sociedades anónimas de capital 100% estatal, cuya producción eléctrica sea entregada para la provisión del servicio público de energía eléctrica, siempre que participen conforme a los programas de despacho emitidos por el Operador competente del sistema eléctrico bajo su control operativo, sea este el Sistema Nacional Interconectado, los sistemas aislados o el Sistema Insular, según corresponda; en cuyo caso, la provisión se realizará conforme a los siguientes precios:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD/GALÓN) SIN IVA\nDiésel sector Eléctrico | 0,804200\nFuel Oil 4 Sector Eléctrico (Ref. Libertad) | 0,480000\nFuel Oil 4 Sector Eléctrico (otros puntos de despacho). | 0,620000\n4.2.2. Para la determinación del precio de Fuel Oil 6 constituida por la mezcla de residuo y diluyente según la determinación de los porcentajes efectuados por la EP Petroecuador, se considerará como referencia el precio del residuo de 9.150 cSt (mm²/s) de la Refinería Esmeraldas, el cual se fija en 11,00 US $/barril, es decir 0,261905 US $/galón.\n4.2.3. EP PETROECUADOR, elaborará una tabla anual de viscosidades para la determinación de los porcentajes de diluyente y del residuo que intervienen en la preparación de Fuel Oil 6, considerando los siguientes parámetros:\n1. La viscosidad del diluyente será la correspondiente al promedio simple del año inmediato anterior.\n2. El cálculo se realizará a 50 grados centígrados.\n3. La base del cálculo para la viscosidad de la mezcla será de 460 cSt.\n4. El rango de viscosidades del residuo de destilación oscilará entre 460 y 36.500 cSt.\n5. La frecuencia para el cálculo será de 10 cSt para el rango de 460 a 950 cSt; de 100 cSt para el rango de 950 a 9.150 cSt y de 500 cSt para el rango de 9.150 a 36.500 cSt.\n4.2.4. EP PETROECUADOR aplicará las siguientes fórmulas para el cálculo de una tabla de precios de Fuel Oil 6, constituida por la mezcla de residuo y diluyente, con base a los datos del numeral 4.2.2.\n1. Si la viscosidad del residuo es inferior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) + (Pd * %D)\n2. Si la viscosidad del residuo es superior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) - (Pd *%D)\nDónde:\nPm = Precio de mezcla en refinería (en función de su viscosidad)\n%R = Porcentaje de residuo\nPd = Precio de diésel constante en el numeral 4.2.1. de este reglamento.\n%D = Porcentaje de diluyente\nLos precios obtenidos según las fórmulas citadas, no incluyen el Impuesto al Valor Agregado.\n4.2.5. El precio en terminal tanto del residuo y diluyente, despachado en las refinerías Esmeraldas y Shushufindi, como del crudo reducido de la refinería Shushufindi determinado por EP Petroecuador, se establecerá sobre la base del cálculo definido en la tabla de viscosidad del numeral 4.2.3 y las fórmulas del numeral 4.2.4 de este reglamento.\n4.2.6. La vigencia del cálculo de la tabla de viscosidades correspondiente a Fuel Oil 6, y crudo reducido regirán el primer día de cada año y estarán vigentes durante el año.\n4.2.7. Los precios de los derivados de hidrocarburos destinados a centrales de generación o autogeneración termoeléctrica de capital privado se sujetarán a lo establecido en el numeral 4.1. del artículo 4 de este reglamento.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-290-7S",
+      "nombre": "Decreto Ejecutivo 390, Séptimo Suplemento del R.O. 290",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYThjNTQ3NjAtOGMwMi00ZGFiLTlmZmUtZWFkYzAwNzExYzIwLnBkZiJ9",
+      "pagina": 17
+     }
+    },
+    {
+     "desde": "2026-12-15",
+     "texto": "Artículo 4.- Segmento Industrial.-\n4.1. Los precios de los derivados de hidrocarburos destinados al segmento industrial serán definidos por cada actor de la cadena de comercialización, más los impuestos aplicables.\n4.2. Sector Eléctrico\n4.2.1. EP PETROECUADOR proveerá de derivados de hidrocarburos en sus refinerías, terminales o depósitos, de acuerdo con su disponibilidad, a las centrales de generación térmica públicas, mixtas o de propiedad de sociedades anónimas de capital cien por ciento (100 %) estatal, cuya producción eléctrica sea entregada para la provisión del servicio público de energía eléctrica, siempre que participen conforme a los programas de despacho emitidos por el Operador competente del sistema eléctrico bajo su control operativo, sea este el Sistema Nacional Interconectado, los sistemas aislados o el Sistema Insular, según corresponda.\nLos precios de los derivados de hidrocarburos destinados a las centrales de generación térmica señaladas en el párrafo anterior se sujetarán a lo establecido en el numeral 4.1 del artículo 4 de este Reglamento.\n4.2.2. Para la determinación del precio de Fuel Oil 6 constituida por la mezcla de residuo y diluyente según la determinación de los porcentajes efectuados por la EP Petroecuador, se considerará como referencia el precio del residuo de 9.150 cSt (mm²/s) de la Refinería Esmeraldas, el cual se fija en 11,00 US $/barril, es decir 0,261905 US $/galón.\n4.2.3. EP PETROECUADOR, elaborará una tabla anual de viscosidades para la determinación de los porcentajes de diluyente y del residuo que intervienen en la preparación de Fuel Oil 6, considerando los siguientes parámetros:\n1. La viscosidad del diluyente será la correspondiente al promedio simple del año inmediato anterior.\n2. El cálculo se realizará a 50 grados centígrados.\n3. La base del cálculo para la viscosidad de la mezcla será de 460 cSt.\n4. El rango de viscosidades del residuo de destilación oscilará entre 460 y 36.500 cSt.\n5. La frecuencia para el cálculo será de 10 cSt para el rango de 460 a 950 cSt; de 100 cSt para el rango de 950 a 9.150 cSt y de 500 cSt para el rango de 9.150 a 36.500 cSt.\n4.2.4. EP PETROECUADOR aplicará las siguientes fórmulas para el cálculo de una tabla de precios de Fuel Oil 6, constituida por la mezcla de residuo y diluyente, con base a los datos del numeral 4.2.2.\n1. Si la viscosidad del residuo es inferior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) + (Pd * %D)\n2. Si la viscosidad del residuo es superior a 9.150 cSt se aplicará la siguiente ecuación:\nPm = (US $ 11/bls * %R) - (Pd *%D)\nDónde:\nPm = Precio de mezcla en refinería (en función de su viscosidad)\n%R = Porcentaje de residuo\nPd = Precio de diésel constante en el numeral 4.2.1. de este reglamento.\n%D = Porcentaje de diluyente\nLos precios obtenidos según las fórmulas citadas, no incluyen el Impuesto al Valor Agregado.\n4.2.5. El precio en terminal tanto del residuo y diluyente, despachado en las refinerías Esmeraldas y Shushufindi, como del crudo reducido de la refinería Shushufindi determinado por EP Petroecuador, se establecerá sobre la base del cálculo definido en la tabla de viscosidad del numeral 4.2.3 y las fórmulas del numeral 4.2.4 de este reglamento.\n4.2.6. La vigencia del cálculo de la tabla de viscosidades correspondiente a Fuel Oil 6, y crudo reducido regirán el primer día de cada año y estarán vigentes durante el año.\n4.2.2. Los precios de los derivados de hidrocarburos destinados a centrales de generación o autogeneración termoeléctrica de capital privado se sujetarán a lo establecido en el numeral 4.1. del artículo 4 de este reglamento.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-429-4S",
+      "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9",
+      "pagina": 5
+     }
+    },
+    {
+     "desde": "2027-01-01",
+     "publicado": "2026-12-15",
+     "texto": "Artículo 4.- Segmento Industrial.-\n4.1. Los precios de los derivados de hidrocarburos destinados al segmento industrial serán definidos por cada actor de la cadena de comercialización, más los impuestos aplicables.\n4.2. Sector Eléctrico\n4.2.1. EP PETROECUADOR proveerá de derivados de hidrocarburos en sus refinerías, terminales o depósitos, de acuerdo con su disponibilidad, a las centrales de generación térmica públicas, mixtas o de propiedad de sociedades anónimas de capital cien por ciento (100 %) estatal, cuya producción eléctrica sea entregada para la provisión del servicio público de energía eléctrica, siempre que participen conforme a los programas de despacho emitidos por el Operador competente del sistema eléctrico bajo su control operativo, sea este el Sistema Nacional Interconectado, los sistemas aislados o el Sistema Insular, según corresponda.\nLos precios de los derivados de hidrocarburos destinados a las centrales de generación térmica señaladas en el párrafo anterior se sujetarán a lo establecido en el numeral 4.1 del artículo 4 de este Reglamento.\n4.2.2. Los precios de los derivados de hidrocarburos destinados a centrales de generación o autogeneración termoeléctrica de capital privado se sujetarán a lo establecido en el numeral 4.1. del artículo 4 de este reglamento.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-429-4S",
+      "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "num": "5",
+   "etiqueta": "Art. 5",
+   "epigrafe": "Segmento Industrial Productos Especiales",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 5.- Segmento Industrial Productos Especiales.-\n5.1. Los precios de los solventes y absorber oíl serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n5.2. Los precios de venta vigentes de los cementos asfálticos y asfaltos industriales, a nivel de terminal y en depósitos industriales, operados por EP PETROECUADOR para las personas naturales y jurídicas que realicen obra pública serán:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / Kg) SIN IVA\nCementos asfálticos y asfaltos industriales | 0.26650\nLas personas naturales o jurídicas que ejecuten obra pública, para la compra de los cementos asfálticos y asfaltos industriales, deberán registrarse en la EP PETROECUADOR, para lo cual acompañarán a su solicitud de registro, la certificación de la entidad pública contratante respecto de los requerimientos de dichos derivados, que consten en los contratos de obra pública celebrados.\n5.3. Los precios de venta vigentes de los cementos asfálticos y asfaltos industriales, que no realicen obras públicas serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 26
+     }
+    }
+   ]
+  },
+  {
+   "num": "6",
+   "etiqueta": "Art. 6",
+   "epigrafe": "Segmento Naviero Nacional",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 6.- Segmento Naviero Nacional.-\n6.1. Los precios de venta de los derivados de hidrocarburos desde la abastecedora a la comercializadora, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables y en función a la disponibilidad por producto de la EP PETROECUADOR.\nLos precios de venta de los derivados de hidrocarburos desde la comercializadora a las embarcaciones de bandera nacional, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n6.2. Atunero.- Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel | 1,567991\n6.3. Otras pesquerías.- Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel | 1,567991",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 26
+     }
+    },
+    {
+     "desde": "2025-06-04",
+     "publicado": "2025-06-03",
+     "texto": "Artículo 6.- Segmento Naviero Nacional. -\n6.1 Los precios de venta de los derivados de hidrocarburos desde la abastecedora a la comercializadora, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables y en función a la disponibilidad por producto de la EP Petroecuador.\nLos precios de venta de los derivados de hidrocarburos desde la comercializadora a las embarcaciones de bandera nacional serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n6.2 Otras pesquerías.- Se establece el precio de venta en terminales de almacenamiento conforme la siguiente tabla:\nPRODUCTO A COMERCIALIZAR | PRECIO EN TERMINAL (USD / GALÓN) SIN IVA\nDiésel | 1,567991",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-51-6S",
+      "nombre": "Decreto Ejecutivo 20, Sexto Suplemento del R.O. 51",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTNmNTM5OTctNGEzOC00MTI0LWFlMzAtNzIzOGUzOTIwMWFlLnBkZiJ9",
+      "pagina": 11
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "Artículo 6.- Segmento Naviero Nacional. -\n6.1 Los precios de venta de los derivados de hidrocarburos desde la abastecedora a la comercializadora, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables y en función a la disponibilidad por producto de la EP Petroecuador.\nLos precios de venta de los derivados de hidrocarburos desde la comercializadora a las embarcaciones de bandera nacional serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     }
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "etiqueta": "Art. 7",
+   "epigrafe": "Segmento Naviero Internacional",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 7.- Segmento Naviero Internacional.-\nLos precios de venta de los derivados de hidrocarburos desde la abastecedora a la comercializadora, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables y en función a la disponibilidad por producto de la EP PETROECUADOR.\nLos precios de venta de los derivados de hidrocarburos desde la comercializadora a las embarcaciones de bandera internacional destinados para su consumo propio, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 27
+     }
+    }
+   ]
+  },
+  {
+   "num": "8",
+   "etiqueta": "Art. 8",
+   "epigrafe": "Gas Licuado de Petróleo (GLP)",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 8.- Gas Licuado de Petróleo (GLP).-\n8.1. GLP para uso Comercial e Industrial.- Los precios del Gas Licuado de Petróleo (GLP) para uso comercial e industrial, serán definidos por cada actor de la cadena de comercialización más los impuestos aplicables.\n8.2. GLP Doméstico.- El precio de venta sin IVA en terminal del gas licuado de petróleo para uso doméstico será de USD 0,095652 por kilogramo.\nPor lo tanto, el precio oficial de venta al público del cilindro de quince (15) kilogramos de gas licuado de petróleo para uso doméstico en depósitos de distribución de GLP en cilindros, será de USD 1,65.\n8.3. GLP Vehicular.- El precio de venta del gas licuado de petróleo para uso vehicular en el servicio de transporte de taxis legalmente registrados por la autoridad competente, será de USD 0,168261 por kilogramo (sin incluir el IVA) con un margen de comercialización de USD 0,130000 sin incluir el Impuesto al Valor Agregado.\nEn consecuencia, el precio de venta al público del GLP para uso vehicular en el servicio de transporte de taxis legalmente registrados, será el resultante de la suma del precio por kilogramo en terminal más el margen de comercialización, más los impuestos aplicables a cada kilo comercializado al usuario final.\n8.4. GLP Agroindustrial.- El precio de venta en terminales o depósitos de almacenamiento del gas licuado de petróleo suministrado a las instalaciones centralizadas destinados al secado de granos (maíz, arroz y soya) será de USD 0,168261 por kilogramo sin incluir el Impuesto al Valor Agregado, con un margen de comercialización de USD 0,130000 por kilogramo, sin incluir el Impuesto al Valor Agregado.\nEn consecuencia, el precio de venta al público del GLP del sector agroindustrial será el resultante de la suma del precio por kilogramo en terminal más el margen de comercialización, más los impuestos aplicables a cada kilo comercializado al usuario final.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 27
+     }
+    }
+   ]
+  },
+  {
+   "num": "9",
+   "etiqueta": "Art. 9",
+   "epigrafe": "Gas Natural",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 9.- Gas Natural.- Los precios de venta al público de gas natural, gas natural licuado y gas natural comprimido, se fijarán de la siguiente manera:\n9.1. El precio de venta al público del gas natural proveniente del Campo Amistad despachado por tubería para uso doméstico se fija en USD 0,50 por millón de BTUs sin incluir los impuestos aplicables.\n9.2. El precio de venta al público del gas natural proveniente del Campo Amistad despachado por tubería para uso comercial, se fija en USD 1,786087 el millón de BTUs sin los impuestos aplicables.\n9.3. Los precios del gas natural, gas natural licuado, y gas natural comprimido destinado al resto de segmentos de consumo, serán definidos por cada actor de la cadena de comercialización, comercializado en millones de BTUs, más los impuestos aplicables.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 28
+     }
+    }
+   ]
+  },
+  {
+   "num": "10",
+   "etiqueta": "Art. 10",
+   "epigrafe": "Bioetanol anhidro",
+   "ubicacion": "",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Artículo 10.- Bioetanol anhidro.-\n10.1. Se establece el precio del litro de bioetanol anhidro, grado carburante, a nivel de planta industrial, en función de la cotización media del etanol en la Costa del Golfo de Estados Unidos (USGO, acorde con la publicación ARGUS, del mes calendario inmediato anterior; más el valor CIF (entre el Golfo de México y Ecuador); más una constante K. Este precio no incluye el Impuesto al Valor Agregado, IVA.\nPara la determinación del precio del litro de bioetanol anhidro, grado carburante, en el mes t se utilizará la siguiente fórmula:\nBioetanol, = Etanol ARGUS USGC CIF Ecu (t) - 1 + k\nDónde:\nBioetanol (t): es el precio del bioetanol anhidro, grado carburante, expresado en dólares de los Estados Unidos de América por litro (USD/L), para el mes t.\nEtanol ARGUS USGC CIF Ecu (t)-1: es el promedio de las cotizaciones medias diarias válidas del etanol anhidro, grado carburante, del mes calendario anterior a la recepción, publicadas en ARGUS, con localización USGC (US Gulf Coast), más los costos correspondientes de la importación del producto al país, expresado en dólares de los Estados Unidos de América, por litro (USD/L).\nK: es el valor definido como incentivo a la cadena productiva, que considera los factores de producción asociados con el desarrollo de la industria de bioetanol, el cual es dieciocho centésimas (0,18), expresado en dólares de los Estados Unidos de América, por litro (USD/L).\nEl precio del litro de bioetanol anhidro, grado carburante, resultante de la fórmula establecida en este artículo, cumplirá las siguientes condiciones:\na) No superará el valor que iguala los costos de producción de la gasolina ECOPAIS con los costos de producción de una gasolina de igual octanaje, sin el componente de bioetanol anhidro, grado carburante (precio \"techo\").\nb) No será inferior a un precio de USD 0,90 / Litro (precio \"piso\").\nc) En el caso de que las condiciones de mercado presenten un escenario en donde el \"precio techo\" sea inferior al \"precio piso\", primará el \"precio piso\".\n10.2. El transporte de bioetanol anhidro grado carburante, desde los centros de producción hasta las terminales de la EP PETROECUADOR, así como la recepción, almacenamiento, mezcla de bioetanol anhidro, grado carburante, con la gasolina base y la comercialización de dicha mezcla, será de responsabilidad de dicha empresa pública.\n10.3. El precio del etanol anhidro a nivel de planta industrial, excluyendo flete, que cumpla la norma INEN respectiva, se fijará de conformidad con el promedio de los primeros cinco (5) días del mes inmediato anterior de los precios Platts Oil Gram Markertscand de la Costa del Golfo del UNL 87, con la menor presión de vapor que conste en la publicación Gulf Coast Waterborne que corresponde a la nafta de alto octano y que tendrá vigencia para la venta del mes siguiente.\n10.4. El precio a nivel de planta industrial, excluyendo flete, del biodiésel y aceite vegetal obtenidos a partir de diversos tipos de residuos miscibles con el diesel oil No. 2, que cumplan con las normas INEN, respectivas, se fijará de conformidad con el promedio de los primeros 5 días del mes inmediato anterior de los precios Platts Oil Gram Markertscand de la Costa del Golfo del Diesel No. 2 y que conste en la publicación Gulf Coast Waterborne que corresponde al diésel 2 y que tendrá vigencia para la venta del mes siguiente.\n10.5. La EP PETROECUADOR comprará la producción nacional de etanol anhidro, aceite vegetal y biodiésel a 60 grados F en los volúmenes requeridos para efectuar las mezclas respectivas para la preparación de las gasolinas, diésel, a los precios establecidos de conformidad al procedimiento descrito en los dos artículos anteriores, y en la calidad establecida en las normas INEN respectivas. La compra se realizará en cada una de las plantas industriales que ofrezcan el producto.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 28
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "PRIMERA.- Los derivados de los hidrocarburos que sean comercializados en el territorio nacional deberán cumplir con los requisitos de calidad establecidos por el Servicio Ecuatoriano de Normalización INEN.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 30
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "SEGUNDA.- La Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, calculará y publicará los precios en terminal y de venta al público a nivel de surtidor de la gasolina de extra y extra con etanol del segmento automotriz, hasta el día 11 de cada mes, precios que estarán vigentes a partir de las 00h00 de día 12 de cada mes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 30
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "SEGUNDA.- La Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, calculará y publicará los precios en terminal y de venta al público a nivel de surtidor del diésel y las gasolinas extra y extra con etanol del segmento automotriz, hasta el día 11 de cada mes, precios que estarán vigentes a partir de las 00h00 del día 12 de cada mes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "TERCERA.- El Ministerio de Economía y Finanzas proveerá los recursos necesarios a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, a fin de contar con las plataformas especializadas para el cálculo de precios.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 30
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Cuarta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "CUARTA.- Cada actor de la cadena de comercialización de conformidad al presente Decreto, elaborará su propia metodología de cálculo para la determinación de los precios de venta en terminal hasta el consumidor final (incluye metodología de márgenes de comercialización y margen de abastecedora) de los derivados de petróleo y gas natural según corresponda, más los impuestos aplicables.\nLos productos que no tengan fijado un margen de comercialización serán determinados como lo indica el párrafo anterior.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 30
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Quinta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "QUINTA.- Para el cálculo de los costos de la abastecedora púbica, EP PETROECUADOR, considerará lo siguiente:\nCuando se refieran a costo total, se entenderá por éste al obtenido a partir de las siguientes fórmulas:\nEl Costo Total por producto es el resultado de la sumatoria de Costo Promedio Ponderado más los costos de Transporte, Almacenamiento y Comercialización Interna de Derivados.\nEl Costo Promedio Ponderado es el resultado de la ponderación entre el costo del producto importado y el costo del producto de producción nacional.\nPara calcular el costo de producción nacional, en la materia prima se considerará el precio promedio ponderado del crudo de exportación del mes N-1 (N menos uno), siendo N el mes en el que se fijarán los precios.\nEn caso de no contar con el costo de importación de los productos descritos en los incisos precedentes, será calculado en base al marcador internacional utilizado para cada producto, más el flete, el seguro y los demás costos que hubiera ocasionado la importación.\nEl costo de la materia prima para los productos residuales será determinado mensualmente por la EP PETROECUADOR sobre la base de la metodología interna definida por la misma.\nEntendiéndose como productos residuales al gas licuado de petróleo, fuel oíl 4, fuel oíl 6, crudo reducido, asfalto y azufre.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 30
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Sexta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "SEXTA.- La facturación y despacho de los derivados de hidrocarburos en los terminales, depósitos y refinerías, deberá realizarse con el ajuste por temperatura a 60 grados Fahrenheit, de conformidad con las normas ecuatorianas vigentes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Séptima",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "SÉPTIMA.- El precio de venta al público del diésel premium para los vehículos de transporte de carga pesada con placa internacional, será el mismo que rige para el segmento automotriz a nivel nacional.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Octava",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "OCTAVA.- El día 12 de cada mes, cada actor de la cadena de comercialización público o privado autorizado por el Ministerio de Energía y Minas publicará en una sección de su página oficial, los precios de venta en terminal calculados por producto, segmento y sector de acuerdo al presente Decreto y tendrán la responsabilidad de llevar un registro histórico en la misma página oficial.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Novena",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "NOVENA.- La Dirección Nacional de Espacios Acuáticos, deberá establecer los volúmenes de los derivados de los hidrocarburos, para el abastecimiento de las embarcaciones de bandera nacional e internacional a través del sistema informático correspondiente.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA .- Las tarifas por prestación del servicio público de la comercialización de Gas Licuado del Petróleo (GLP) por tonelada métrica despachada por la EP PETROECUADOR, serán canceladas por la Empresa Pública únicamente para los segmentos subsidiados.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA PRIMERA.- Los derivados de petróleo que sean abastecidos bajo la modalidad de cuantías domésticas autorizadas, registradas y controladas por la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, se despacharán a los clientes finales al precio de venta al público establecido para el segmento automotriz.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA SEGUNDA.- En todos los casos en los que se mencione “precio de terminal” se entenderá que incluye terminales y depósitos de almacenamiento.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 31
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA TERCERA.- CENACE notificará a la EP PETROECUADOR las nuevas empresas de generación térmica firme que entreguen energía eléctrica al Sistema Nacional Interconectado (SNI), y que formarán parte de los programas de requerimiento de combustibles oficializados por el Operador Nacional de Electricidad.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    },
+    {
+     "desde": "2026-05-22",
+     "texto": "DÉCIMA TERCERA.- El Operador competente del sistema eléctrico bajo su control operativo, sea este el Sistema Nacional Interconectado, los sistemas aislados o el Sistema Insular, en el ámbito de su control operativo, notificará mensualmente a EP PETROECUADOR, y a la Agencia de Regulación y Control de Hidrocarburos, la lista actualizada de centrales de generación termoeléctrica públicas, mixtas o de propiedad de sociedades anónimas de capital 100% estatal, habilitadas por el Ministerio de Ambiente y Energía, para la provisión del servicio público de energía eléctrica y que formen parte de los programas de requerimiento de combustibles oficializados.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-290-7S",
+      "nombre": "Decreto Ejecutivo 390, Séptimo Suplemento del R.O. 290",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYThjNTQ3NjAtOGMwMi00ZGFiLTlmZmUtZWFkYzAwNzExYzIwLnBkZiJ9",
+      "pagina": 17
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Cuarta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA CUARTA.- En el caso del despacho del GLP vehicular para uso en taxis, no se podrá implementar y/o autorizar nueva infraestructura de comercialización.\nAdicionalmente, el volumen entregado para el segmento vehicular que atiende a taxis debidamente registrados, no podrá exceder el promedio de despacho mensual del año 2024.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    },
+    {
+     "desde": "2024-12-20",
+     "texto": "DÉCIMA CUARTA. - La venta de GLP como combustible al parque automotor de taxis legalmente registrados en la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial, se lo realizará en los centros de distribución autorizados por la Agencia de Regulación y Control de Hidrocarburos a la fecha, sin perjuicio de la ampliación o creación de nueva infraestructura de comercialización, conforme a las normas INEN correspondientes y previa autorización y/o dictamen de las autoridades competentes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-713-4S",
+      "nombre": "Decreto Ejecutivo 488, Cuarto Suplemento del R.O. 713",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjM3MDU2ZTYtYjVlNS00OTI2LThlOTMtNTJmMWFlNWM5OGYxLnBkZiJ9",
+      "pagina": 5
+     },
+     "publicado": "2024-12-30"
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Quinta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA QUINTA.- Se dispone al Ministerio de Transporte y Obras Públicas, remitir de forma mensual a EP PETROECUADOR, el listado de beneficiarios de ambulancias aéreas, taxis aéreos y fumigadoras aéreas excepto las que operan en plantaciones de musácea, a fin de que adquieran Avgas al precio determinado en este decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Sexta",
+   "epigrafe": "Sin vigencia",
+   "ubicacion": "Disposiciones generales",
+   "derogado": true,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA SEXTA.- Se dispone al Ministerio de Transporte y Obras Públicas, remitir de forma mensual a EP PETROECUADOR, el listado de beneficiarios de personas naturales o jurídicas (aerolíneas) que cumplan las condiciones determinadas en el artículo 1 numeral 1.2. de este Decreto, a fin de que adquieran el jet fuel al precio fijado.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "Disposición general Décima Sexta.- Eliminada por el Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     },
+     "sin": true
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Séptima",
+   "epigrafe": "Sin vigencia",
+   "ubicacion": "Disposiciones generales",
+   "derogado": true,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA SÉPTIMA.- Encárguese al Ministerio de Producción, Comercio Exterior, Inversiones y Pesca remitir de forma mensual a EP PETROECUADOR, el listado de las embarcaciones que sean beneficiarias de acuerdo a los numerales 6.2. y 6.3. del artículo 6 de este reglamento.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    },
+    {
+     "desde": "2025-06-04",
+     "publicado": "2025-06-03",
+     "texto": "DÉCIMA SÉPTIMA: Encárguese al Ministerio de Producción, Comercio Exterior, Inversiones y Pesca remitir de forma mensual a EP PETROECUADOR y al Ministerio de Economía y Finanzas, el listado de las embarcaciones que sean beneficiarios de acuerdo con el numeral 6.2 del artículo 6 de este reglamento.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-51-6S",
+      "nombre": "Decreto Ejecutivo 20, Sexto Suplemento del R.O. 51",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTNmNTM5OTctNGEzOC00MTI0LWFlMzAtNzIzOGUzOTIwMWFlLnBkZiJ9",
+      "pagina": 12
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "Disposición general Décima Séptima.- Eliminada por el Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     },
+     "sin": true
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Octava",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA OCTAVA.- Encárguese al Ministerio de Transporte y Obras Públicas la implementación de proyectos que promuevan la disminución del consumo de combustibles fósiles y emisión de gases de efecto invernadero (GEI).",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Décima Novena",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "DÉCIMA NOVENA.- El Ministerio de Producción, Comercio Exterior, Inversiones y Pesca establecerán un catastro de proveedores de alcohol de calidad artesanal y del volumen disponible de este producto a fin de que sea incorporado por los productores de etanol anhidro grado carburante en la producción de etanol anhidro.\nAquellos productores de alcohol artesanal que dentro de sus procesos incorporen cualquier otro tipo de alcohol, sustancia, molécula, etc. serán excluidos del catastro, para efecto de esto los productores de alcohol anhidro grado carburante verificarán la calidad y cantidad del alcohol artesanal recibido y notificarán al ente rector.\nLos productores de alcohol artesanal establecerán de mutuo acuerdo las condiciones de compra y venta en cada contrato que se suscriba con los productores de alcohol anhidro grado carburante.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 32
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Vigésima",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-12-20",
+     "texto": "VIGÉSIMA. - Los centros de distribución a través de la comercializadora con la cual mantengan relación contractual, estarán obligados a remitir a la Agencia de Regulación y Control de Hidrocarburos, el detalle de ventas por cliente, producto, cantidad, placa (de ser el caso), hasta el 10 de cada mes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-713-4S",
+      "nombre": "Decreto Ejecutivo 488, Cuarto Suplemento del R.O. 713",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjM3MDU2ZTYtYjVlNS00OTI2LThlOTMtNTJmMWFlNWM5OGYxLnBkZiJ9",
+      "pagina": 5
+     },
+     "publicado": "2024-12-30"
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Vigésima Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-12-20",
+     "texto": "VIGÉSIMA PRIMERA. - Los Talleres de Conversión de vehículos que usan gasolina a sistemas dual GLP/gasolina o GNV/gasolina, evaluados por los Organismos de Evaluación de la Conformidad acreditados por el Servicio de Acreditación Ecuatoriano, deberán cumplir las condiciones técnicas y de seguridad definidas en las regulaciones y normas NTE INEN o normas internacionales establecidas para su funcionamiento.\nLa Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial establecerá las condiciones y requisitos que regule el funcionamiento y autorización de los Talleres de Conversión de los vehículos originalmente diseñados para combustión de gasolina, con la finalidad de instalar, mantener y reponer partes del equipamiento que permita su combustión a sistemas dual GLP/gasolina o GNV/gasolina, e instruirá a los centros de revisión técnica vehicular sobre el cumplimiento de esta norma.\nLa Agencia de Regulación y Control de Hidrocarburos, regulará la distribución y ejecutará el control y seguridad del uso del gas licuado de petróleo GLP en el segmento automotriz.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-713-4S",
+      "nombre": "Decreto Ejecutivo 488, Cuarto Suplemento del R.O. 713",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjM3MDU2ZTYtYjVlNS00OTI2LThlOTMtNTJmMWFlNWM5OGYxLnBkZiJ9",
+      "pagina": 5
+     },
+     "publicado": "2024-12-30"
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Vigésima Segunda",
+   "epigrafe": "Sin vigencia",
+   "ubicacion": "Disposiciones generales",
+   "derogado": true,
+   "versiones": [
+    {
+     "desde": "2025-06-04",
+     "publicado": "2025-06-03",
+     "texto": "VIGÉSIMA SEGUNDA. - La distribución de diésel subsidiado para buques pesqueros se realizará únicamente en Centros de Distribución y Comercializadoras autorizadas. Cada transacción deberá registrarse electrónicamente, incluyendo el identificador del buque, la cantidad despachada y la fecha.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-51-6S",
+      "nombre": "Decreto Ejecutivo 20, Sexto Suplemento del R.O. 51",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTNmNTM5OTctNGEzOC00MTI0LWFlMzAtNzIzOGUzOTIwMWFlLnBkZiJ9",
+      "pagina": 12
+     }
+    },
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "Disposición general Vigésima Segunda.- Eliminada por el Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     },
+     "sin": true
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Vigésima Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-06-04",
+     "publicado": "2025-06-03",
+     "texto": "VIGÉSIMA TERCERA. - La Agencia de Regulación y Control de Hidrocarburos, la Armada del Ecuador y el Ministerio de Producción, Comercio Exterior, Inversiones y Pesca coordinarán las acciones necesarias para la fiscalización y control del diésel subsidiado. Se establecerán acuerdos con países vecinos (Perú y Colombia) para compartir información y prevenir el desvío transfronterizo de combustible, alineándose con normativas internacionales.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-51-6S",
+      "nombre": "Decreto Ejecutivo 20, Sexto Suplemento del R.O. 51",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTNmNTM5OTctNGEzOC00MTI0LWFlMzAtNzIzOGUzOTIwMWFlLnBkZiJ9",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición general Vigésima Cuarta",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones generales",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-01-12",
+     "publicado": "2026-01-13",
+     "texto": "VIGÉSIMA CUARTA.- En el mes de enero de cada año, la Agencia de Regulación y Control de Hidrocarburos actualizará el componente “Rtn” del numeral 2.2.2., y estará vigente para todo el ejercicio fiscal.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-202-3S",
+      "nombre": "Decreto Ejecutivo 278, Tercer Suplemento del R.O. 202",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTFiZTI5NTUtNzgzYi00NmQ5LTgxMjUtYzc2MzQ2MGM1ZTM0LnBkZiJ9",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "PRIMERA.- Se fija por esta única vez, el precio de venta al público a nivel surtidores de la gasolina extra y extra con etanol del segmento automotriz, en USD 2,722/galón, mismo que entrará en vigencia a partir de las 00h00 del 28 de junio de 2024 hasta el 11 de julio de 2024.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 33
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones transitorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "SEGUNDA.- En el término de noventa (90) días, las entidades públicas relacionadas con la ejecución del presente Reglamento, adecuarán su normativa, para cumplir el presente Decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 33
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición derogatoria Única",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones derogatorias",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "ÚNICA.- Deróguese el Reglamento Sustitutivo para la Regulación de los Precios de los Derivados de los Hidrocarburos, expedido mediante Decreto Ejecutivo Nro. 338, publicado en el Registro Oficial Nro. 73 de 2 de agosto 2005, sus reformas y toda norma de igual o menor jerarquía que se oponga al presente Decreto Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 33
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Disposición final",
+   "epigrafe": "",
+   "ubicacion": "Disposición final",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "Encárguese al Ministerio de Economía y Finanzas; al Ministerio de Energía y Minas; al Ministerio de Producción, Comercio Exterior, Inversiones y Pesca; al Ministerio de Agricultura y Ganadería; al Ministerio de Transporte y Obras Públicas; a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces; a la EP Petroecuador; y, al Servicio de Rentas Internas.\nEl presente Decreto Ejecutivo entrará en vigencia desde las 00h00 del 28 de junio de 2024, sin perjuicio de su publicación en el Registro Oficial.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 33
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Anexo 1",
+   "epigrafe": "",
+   "ubicacion": "Anexo",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2024-06-28",
+     "texto": "ANEXO 1\nAjuste de calidad por octanaje (RON) y presión de vapor (RVP)\nLa metodología del PPI de las gasolinas extra y extra con etanol deberá considerar ajustes por las especificaciones de calidad, las cuales son comercializadas en el mercado local, respecto a los productos del mercado de referencia con la finalidad de cumplir con las normas técnicas del Ecuador. Para el caso de las gasolinas se realizará ajustes por octanaje (RON) y por Presión de Vapor (RVP).\nEn Ecuador, la calidad de las gasolinas está regida por el Servicio Ecuatoriano de Normalización INEN, conforme la Norma Técnica Ecuatoriana NTE-INEN 935 (Décima primera revisión) de septiembre de 2021, la cual establece un octanaje mínimo de 85 RON para las gasolinas extra y extra con etanol.\nEl ajuste de calidad en la fórmula del PPI se utiliza en aquellos casos en los cuales la calidad de los combustibles que se comercialicen en el país, en este caso las gasolinas extra y extra con etanol, sea inferior a los estándares internacionales. Con lo cual, el ajuste de calidad por octanaje y presión de vapor permite aterrizar el marcador internacional a la calidad real del hidrocarburo despachado.\nAjuste de calidad por octanaje\nEn el caso ecuatoriano, para el ajuste de octanaje de la gasolina regular (extra y extra con etanol) se realizará aplicando las siguientes fórmulas:\nPrecio Gasolina 85 ajuste octanaje = Precio 87 USGC + DE - RVO - [(Precio 93 USGC - Precio 87 USGC) / (98 - 92)] * (92 - 85)\nDónde:\nPrecio 87 USGC = Precio del marcador internacional Gasoline 87 pipeline de la Costa del Golfo de Estados Unidos (USGC).\nPrecio 93 USGC = Precio del marcador internacional Gasoline 93 pipeline de la Costa del Golfo de Estados Unidos (USGC).\nDE = Diferencial de Exportación (Costo logístico Refinería-Puerto de carga)\nRVO = Obligación de Volumen Renovable (RVO), que es un valor calculado que representa el costo por cumplir con el Estándar de Combustibles Renovables en el mercado de la Costa del Golfo de Estados Unidos.\n85 = Número de octanos gasolina regular en Ecuador\n92 = Número de octanos Gasoline 87 pipeline USGC\n98 = Número de octanos Gasoline 93 pipeline USGC\nAjuste de calidad por presión de vapor\nEl ajuste de calidad no solo incluye el octanaje sino la presión de vapor en razón de las diferencias de esta variable en el mercado ecuatoriano respecto a la Costa del Golfo de Estados Unidos.\nEl ajuste de calidad por presión de vapor para el caso de las gasolinas se realizará aplicando la siguiente ecuación:\nPrecio Gasolina 85 ajuste PV = [(Precio 87 USGC - Precio Butano + 4.5 * F. Oct) / (65 - RVPusgc)] * (RVPusgc - 8,7)\nDónde:\nPrecio 87 USGC = Precio del marcador internacional Gasoline 87 pipeline de la Costa del Golfo de Estados Unidos (USGC).\nPrecio Butano = Precio del marcador internacional del Butano\nRVPusgc = Presión de Vapor Reid de la Gasolina 87 de la Costa del Golfo de Estados Unidos (USGC)\nFactor 4.5 = Diferencia entre octanaje Butano 96,5 y octanaje 92\n8,7 (60 kPa) = Presión de vapor máxima del requisito de la gasolina de 85 octanos para Ecuador, según Norma Técnica Ecuatoriana, NTE INEN 935, Décima primera revisión de septiembre de 2021.\n65= Presión de vapor Butano de la Costa del Golfo de Estados Unidos (USGC)\nF. oct = (Precio 93 USGC - Precio 87 USGC) / (98 - 92)",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2024-589-2S",
+      "nombre": "Decreto Ejecutivo 308, Segundo Suplemento del R.O. 589",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWRiZTA3OGItYjQ5ZC00N2ExLThiMGEtOWNjZDkxZTE5ZDAzLnBkZiJ9",
+      "pagina": 34
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición general Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-08-12",
+     "texto": "Primera.- El rubro Rtn para el cálculo del margen de abastecedora, será actualizado por la Agencia de Regulación y Control de Hidrocarburos cada dos años.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición general Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-08-12",
+     "texto": "Segunda.- Los costos COpn-1 y Ct n-1 para el cálculo del Precio de Paridad de Importación sin margen de abastecedora PPIn, se determinarán con base en el sistema de tarifas y usos de la infraestructura de los sistemas de poliductos y terminales.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición general Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-07-12",
+     "publicado": "2026-07-10",
+     "texto": "Tercera. - Con la finalidad de reducir las asimetrías que puedan generarse entre los precios internacionales y los precios nacionales del diésel, gasolina extra y gasolina extra con etanol, del segmento automotriz, cuando concurran las condiciones previstas en la presente disposición, la Agencia de Regulación y Control de Hidrocarburos aplicará, de manera excepcional y temporal, un mecanismo de ajuste, el cual comprenderá las etapas de activación, implementación y salida:\nI. Activación\nEl mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn) se activará únicamente cuando concurran, de manera simultánea, las siguientes condiciones:\n1. Que la variación acumulada del Precio de Paridad de Importación (PPI), correspondiente a los dos periodos inmediatamente anteriores (bimestral), registren una disminución igual o superior al quince por ciento (15 %).\n(PPIn / PPIn-2 - 1) * 100 ≤ -15%\nDonde:\nPPI: Precio de Paridad de Importación\nn = Período de cálculo actual\nn - 2 = Segundo período de cálculo inmediatamente anterior.\n2. Que, en hasta tres períodos de cálculo consecutivos inmediatamente anteriores a los períodos de reducción señalados en el numeral precedente, la variación acumulada positiva del Precio de Paridad de Importación (trimestral) sea igual o superior al cincuenta por ciento (50 %).\n(PPIn-2 / PPIn-5 - 1) * 100 ≥ 50%\nDonde:\nPPI: Precio de Paridad de Importación\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nn - 5 = Quinto período de cálculo inmediatamente anterior.\n3. Que el cálculo del Precio de Venta en Terminal (PTn-1) correspondiente al período inmediatamente anterior y del Precio de Venta en Terminal (PTn) a determinar para el período actual conforme a la metodología del mecanismo de estabilización de precios, dé como resultado en cada período el límite superior de variación, equivalente al 5 %.\n(PTn / PTn-1 - 1) * 100 = 5%\n(PTn-1 / PTn-2 - 1) * 100 = 5%\nDonde:\nPT = Precio de Venta en Terminal.\nn = Período de cálculo actual\nn - 1 = Período de cálculo inmediatamente anterior.\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nLa verificación del cumplimiento de estas condiciones se realizará por una sola vez y activará de inmediato la regla de excepción.\nII. Implementación:\nVerificado el cumplimiento de las condiciones de activación, la reducción mensual del Precio de Venta en Terminal del periodo actual (PTn) a determinarse corresponderá al diez por ciento (10 %) de la variación acumulada del Precio de Paridad de Importación (PPI) registrada en los dos últimos períodos de cálculo, conforme a la metodología prevista en la presente disposición.\nEl porcentaje de reducción así obtenido se aplicará al Precio de Venta en Terminal del periodo inmediato anterior (PTn-1). El límite máximo de reducción mensual será el uno coma cinco puntos porcentuales (1,5 %):\n(PPIn / PPIn-2 - 1) * 10% ≤ -1,5%\nDonde:\nPPI: Precio de Paridad de Importación\nn = Período de cálculo actual\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nIII.Salida:\nEl mecanismo excepcional dejará de aplicarse cuando ocurra cualquiera de las siguientes circunstancias:\n1. El Precio de Paridad de Importación (PPI) correspondiente al período de cálculo sea igual o inferior al Precio de Venta en Terminal (PT) vigente.\n2. La variación mensual del Precio de Paridad de Importación del período actual (PPIn) respecto del PPI del período de cálculo inmediatamente anterior, sea positiva.\n3. El Precio de Venta en Terminal calculado para el período actual (PTn) sea inferior al Precio Base en terminal previstos en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.\nVerificadas cualquiera de estas circunstancias, el Precio de Venta en Terminal del periodo actual (PTn) volverá a determinarse conforme al mecanismo de estabilización previsto en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-323-4S",
+      "nombre": "Decreto Ejecutivo 444, Cuarto Suplemento del R.O. 323",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTE3OGQ2MDAtNDU4Ny00Yjg0LWJkZTAtYzEwZWIyMmY5MThkLnBkZiJ9",
+      "pagina": 10
+     }
+    },
+    {
+     "desde": "2026-08-12",
+     "publicado": "2026-08-11",
+     "texto": "Tercera. - Con la finalidad de reducir las asimetrías que puedan generarse entre los precios internacionales y los precios nacionales del diésel, gasolina extra y gasolina extra con etanol, del segmento automotriz, cuando concurran las condiciones previstas en la presente disposición, la Agencia de Regulación y Control de Hidrocarburos aplicará, de manera excepcional y temporal, un mecanismo de ajuste, el cual comprenderá las etapas de activación, implementación y salida:\nI. Activación\nEl mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn) se activará únicamente cuando concurran, de manera simultánea, las siguientes condiciones:\n1. Que la variación acumulada del Precio de Paridad de Importación (PPI), correspondiente a los dos periodos inmediatamente anteriores (bimestral), registren una disminución igual o superior al quince por ciento (15 %).\n(PPIn / PPIn-2 - 1) * 100 ≤ -15%\nDonde:\nPPI: Precio de Paridad de Importación\nn = Período de cálculo actual\nn - 2 = Segundo período de cálculo inmediatamente anterior.\n2. Que, en hasta tres períodos de cálculo consecutivos inmediatamente anteriores a los períodos de reducción señalados en el numeral precedente, la variación acumulada positiva del Precio de Paridad de Importación (trimestral) sea igual o superior al cincuenta por ciento (50 %).\n(PPIn-2 / PPIn-5 - 1) * 100 ≥ 50%\nDonde:\nPPI: Precio de Paridad de Importación\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nn - 5 = Quinto período de cálculo inmediatamente anterior.\n3. Que el cálculo del Precio de Venta en Terminal (PTn-1) correspondiente al período inmediatamente anterior y del Precio de Venta en Terminal (PTn) a determinar para el período actual conforme a la metodología del mecanismo de estabilización de precios, dé como resultado en cada período el límite superior de variación, equivalente al 5 %.\n(PTn / PTn-1 - 1) * 100 = 5%\n(PTn-1 / PTn-2 - 1) * 100 = 5%\nDonde:\nPT = Precio de Venta en Terminal.\nn = Período de cálculo actual\nn - 1 = Período de cálculo inmediatamente anterior.\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nLa verificación del cumplimiento de estas condiciones se realizará por una sola vez y activará de inmediato la regla de excepción.\nII. Implementación\nVerificado el cumplimiento de las condiciones de activación, la reducción mensual del Precio de Venta en Terminal del periodo de cálculo (PTn) corresponderá al Precio de Venta en Terminal del periodo anterior (PTn-1) multiplicado por (1- α):\nPTn = PTn-1 * (1-α); donde α ∈ [0,0075; 0,0150]\nDonde:\nPTn = Precio de Venta en terminal del periodo actual\nPTn-1 = Precio de Venta en terminal del periodo inmediatamente anterior\nn = Período de cálculo actual\nn-1 = Periodo de cálculo inmediatamente anterior\nEl factor α tomará valores que partirán desde el valor mínimo del rango comprendido entre 0,75% hasta llegar al 1,5%, donde la variación de dicho factor, a partir del segundo mes de entrada en vigencia del presente mecanismo, será equivalente a un tercio del rango mínimo de α.\nIII.Salida:\nEl mecanismo excepcional dejará de aplicarse cuando ocurra cualquiera de las siguientes circunstancias:\n1. El Precio de Paridad de Importación (PPI) correspondiente al período de cálculo sea igual o inferior al Precio de Venta en Terminal (PT) vigente.\n2. La variación del Precio Paridad de Importación del periodo actual (PPIn) respecto al Precio Paridad de Importación de cuatro periodos anteriores (PPIn-4) sea igual o superior al cuarenta por ciento (≥40%).\n(PPIn / PPIn-4 - 1) * 100 ≥ 40%\n3. El Precio de Venta en Terminal calculado para el período actual (PTn) sea inferior al Precio Base en terminal previstos en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.\nVerificadas cualquiera de estas circunstancias, el Precio de Venta en Terminal del periodo actual (PTn) volverá a determinarse conforme al mecanismo de estabilización previsto en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.\nMientras no se configure alguna de las circunstancias previstas en el presente acápite, el mecanismo excepcional continuará aplicándose automáticamente en cada período de cálculo, manteniendo la reducción mensual conforme las condiciones establecidas en la sección de implementación del mecanismo.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-344-6S",
+      "nombre": "Decreto Ejecutivo 468, Sexto Suplemento del R.O. 344",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOWY0NTlkODUtNzQzMi00MWIyLWI3NDgtNWRhOWRjNGRhYjIxLnBkZiJ9",
+      "pagina": 5
+     }
+    },
+    {
+     "desde": "2026-11-12",
+     "texto": "Tercera. - Con la finalidad de reducir las asimetrías que puedan generarse entre los precios internacionales y los precios nacionales del diésel, gasolina extra y gasolina extra con etanol, del segmento automotriz, cuando concurran las condiciones previstas en la presente disposición, la Agencia de Regulación y Control de Hidrocarburos aplicará, de manera excepcional y temporal, un mecanismo de ajuste, el cual comprenderá las etapas de activación, implementación y salida:\nI. Activación\nEl mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn) se activará únicamente cuando concurran, de manera simultánea, las siguientes condiciones:\n1. Que la variación acumulada del Precio de Paridad de Importación (PPI), correspondiente a los dos periodos inmediatamente anteriores (bimestral), registren una disminución igual o superior al quince por ciento (15 %).\n(PPIn / PPIn-2 - 1) * 100 ≤ -15%\nDonde:\nPPI: Precio de Paridad de Importación\nn = Período de cálculo actual\nn - 2 = Segundo período de cálculo inmediatamente anterior.\n2. Que, en hasta tres períodos de cálculo consecutivos inmediatamente anteriores a los períodos de reducción señalados en el numeral precedente, la variación acumulada positiva del Precio de Paridad de Importación (trimestral) sea igual o superior al cincuenta por ciento (50 %).\n(PPIn-2 / PPIn-5 - 1) * 100 ≥ 50%\nDonde:\nPPI: Precio de Paridad de Importación\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nn - 5 = Quinto período de cálculo inmediatamente anterior.\n3. Que el cálculo del Precio de Venta en Terminal (PTn-1) correspondiente al período inmediatamente anterior y del Precio de Venta en Terminal (PTn) a determinar para el período actual conforme a la metodología del mecanismo de estabilización de precios, dé como resultado en cada período el límite superior de variación, equivalente al 5 %.\n(PTn / PTn-1 - 1) * 100 = 5%\n(PTn-1 / PTn-2 - 1) * 100 = 5%\nDonde:\nPT = Precio de Venta en Terminal.\nn = Período de cálculo actual\nn - 1 = Período de cálculo inmediatamente anterior.\nn - 2 = Segundo período de cálculo inmediatamente anterior.\nLa verificación del cumplimiento de estas condiciones se realizará por una sola vez y activará de inmediato la regla de excepción.\nII. Implementación\nVerificado el cumplimiento de las condiciones de activación, la reducción mensual del Precio de Venta en Terminal del periodo de cálculo (PTn) corresponderá al Precio de Venta en Terminal del periodo anterior (PTn-1) multiplicado por (1- α):\nPTn = PTn-1 * (1-α); donde α ∈ [0,0075; 0,0150]\nDonde:\nPTn = Precio de Venta en terminal del periodo actual\nPTn-1 = Precio de Venta en terminal del periodo inmediatamente anterior\nn = Período de cálculo actual\nn-1 = Periodo de cálculo inmediatamente anterior\nEl factor α tomará valores que partirán desde el valor mínimo del rango comprendido entre 0,75% hasta llegar al 1,5%, donde la variación de dicho factor, a partir del segundo mes de entrada en vigencia del presente mecanismo, será equivalente a un tercio del rango mínimo de α.\nIII.Salida:\nEl mecanismo excepcional dejará de aplicarse cuando ocurra cualquiera de las siguientes circunstancias:\n1. El Precio de Paridad de Importación (PPI) correspondiente al período de cálculo sea igual o inferior al Precio de Venta en Terminal (PT) vigente.\n2. La variación del Precio Paridad de Importación del periodo de cálculo actual (PPIn) respecto al Precio Paridad de Importación de cinco periodos anteriores (PPIn-5) sea igual o superior al cuarenta por ciento (≥40%).\n(PPIn / PPIn-5 - 1) * 100 ≥ 40%\n3. El Precio de Venta en Terminal calculado para el período actual (PTn) sea inferior al Precio Base en terminal previstos en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.\nVerificadas cualquiera de estas circunstancias, el Precio de Venta en Terminal del periodo actual (PTn) volverá a determinarse conforme al mecanismo de estabilización previsto en el Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos.\nMientras no se configure alguna de las circunstancias previstas en el presente acápite, el mecanismo excepcional continuará aplicándose automáticamente en cada período de cálculo, manteniendo la reducción mensual conforme las condiciones establecidas en la sección de implementación del mecanismo.",
+     "manual": true,
+     "fuente": {
+      "ro": "ro2026-408-5S",
+      "nombre": "Decreto Ejecutivo 531, Quinto Suplemento del R.O. 408",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzI2NzIwYWYtNjUxNS00MmZkLWJmMDYtNjMwZjkzZjlmZDZmLnBkZiJ9",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-08-12",
+     "texto": "Primera.- La Agencia de Regulación y Control de Hidrocarburos, en el plazo máximo de 60 días, actualizará el esquema de tarifas y las condiciones de uso de la infraestructura de los sistemas de poliductos y terminales de la EP PETROECUADOR, considerando costos de mercado y acceso a la infraestructura en igualdad de condiciones.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-08-12",
+     "texto": "Segunda.- Hasta que se cuente con la actualización del sistema de tarifas y uso de la infraestructura de los sistemas de poliductos y terminales, el desglose de los costos (COpn-1,Ctn-1), seguirán siendo entregados oficialmente por EP Petroecuador a la Agencia de Regulación y Control de Hidrocarburos o quien haga sus veces, hasta el día 9 de cada mes.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 83 de 2025, disposición transitoria Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-08-12",
+     "texto": "Tercera.- Para lo que resta del año 2025 y para los años 2026 y 2027, el rubro Rtn es el promedio simple de los rendimientos de las obligaciones de deuda interna de mediano y largo plazo, de los ejercicios fiscales 2023 y 2024.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-100-3S",
+      "nombre": "Decreto Ejecutivo 83, Tercer Suplemento del R.O. 100",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTY4YmZhN2MtODE0Ni00ZjZlLWIyNjYtMGVhODFlZjRhM2FiLnBkZiJ9",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 126 de 2025, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "PRIMERA.- Se establece por esta única vez, el precio de venta al público a nivel de surtidores y/o dispensadores de diésel premium del segmento automotriz en USD 2.80/galón, mismo que se aplicará a partir de la vigencia del presente Decreto Ejecutivo hasta el 11 de diciembre de 2025. Posterior a este período se aplicará el mecanismo de estabilización de precios establecido en este Decreto Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 35
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 126 de 2025, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-09-13",
+     "publicado": "2025-09-15",
+     "texto": "SEGUNDA.- EP Petroecuador deberá reducir progresivamente el contenido de azufre en el diésel premium hasta alcanzar, en un plazo máximo de 12 meses, las cincuenta partes por millón (equivalente a la calidad EURO IV).",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-124-4S",
+      "nombre": "Decreto Ejecutivo 126, Cuarto Suplemento del R.O. 124",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2I4MGY1MTktOWNiZC00ZGFkLTkwYWEtOTljMDk0Yzk3MjA4LnBkZiJ9",
+      "pagina": 36
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 209 de 2025, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-11-12",
+     "publicado": "2025-11-14",
+     "texto": "PRIMERA. - La Agencia de Regulación y Control de Hidrocarburos - ARCH actualizará la resolución que fija la “Tarifa de uso de infraestructura Hidrocarburífera” para el componente CuIn, conforme al esquema de tarifas, en un término de sesenta (60) días, contado a partir de la vigencia del presente Decreto.\nPara la construcción de la “Tarifa de uso de infraestructura Hidrocarburífera”, la EP Petroecuador remitirá a la Agencia de Regulación y Control de Hidrocarburos – ARCH la información financiera, operativa y de despachos actualizados, garantizando la claridad, completitud, veracidad, correspondencia y uniformidad de los datos, conforme a lo requerido por la Agencia de Regulación y Control de Hidrocarburos.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-164-7S",
+      "nombre": "Decreto Ejecutivo 209, Séptimo Suplemento del R.O. 164",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmFkN2U0YWQtMWEwYi00YjY3LThmMzAtOGIxZDdjMmViN2I4LnBkZiJ9",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 209 de 2025, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-11-12",
+     "publicado": "2025-11-14",
+     "texto": "SEGUNDA.- Hasta que se cuente con la actualización de la resolución que fija la “Tarifa de uso de infraestructura Hidrocarburífera” para el componente “CuIn”, EP Petroecuador seguirá remitiendo oficialmente a la Agencia de Regulación y Control de Hidrocarburos – ARCH, hasta el día 09 de cada mes: los Costos operativos de inspección, uso de muelle y demorajes del periodo de cálculo anterior (n- y, volúmenes despachados en el segmento automotriz de extra y extra con etanol del periodo de cálculo anterior (n-1).\nCon esta información, la Agencia de Regulación y Control de Hidrocarburos – ARCH calculará el promedio ponderado de los costos de transporte interno, almacenamiento y despacho del periodo de cálculo anterior, considerando los volúmenes despachados en el segmento automotriz de extra y extra con etanol del periodo de cálculo anterior; a lo que se adicionará los costos operativos de inspección, uso de muelle y demorajes del periodo de cálculo anterior. El valor obtenido se utilizará para el componente “CuIn” hasta que se fije la “Tarifa de uso de infraestructura Hidrocarburífera.”",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-164-7S",
+      "nombre": "Decreto Ejecutivo 209, Séptimo Suplemento del R.O. 164",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmFkN2U0YWQtMWEwYi00YjY3LThmMzAtOGIxZDdjMmViN2I4LnBkZiJ9",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 242 de 2025, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-12-12",
+     "publicado": "2025-12-16",
+     "texto": "PRIMERA.- Por el periodo comprendido del 12 de diciembre 2025 al 11 de enero de 2026, para el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU), descrito en el numeral 2.1.2, se tomará el promedio simple de los 15 últimos registros disponibles del marcador internacional, sin RVO; y, para el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponderá al promedio simple de los 15 últimos registros disponibles del marcador Tanker clean USGC to Ecuador 38kt USD/t.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-185-S",
+      "nombre": "Decreto Ejecutivo 242, Suplemento del R.O. 185",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzRjMzNiMmUtYWVmOS00MDY0LWJjMTAtYzA4ZTkyOGI4ZjA2LnBkZiJ9",
+      "pagina": 19
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 242 de 2025, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-12-12",
+     "publicado": "2025-12-16",
+     "texto": "SEGUNDA.- El Precio de Paridad de Importación con margen de abastecedora PPImgn no será considerado por el periodo comprendido del 12 de diciembre 2025 al 11 de enero de 2026; durante este periodo, para la aplicación de las fórmulas del numeral 2.1.3. referente al Precio de venta en terminal del periodo a ser calculado (PTn), se utilizará el Precio Paridad de Importación sin margen de abastecedora (PPIn).",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-185-S",
+      "nombre": "Decreto Ejecutivo 242, Suplemento del R.O. 185",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzRjMzNiMmUtYWVmOS00MDY0LWJjMTAtYzA4ZTkyOGI4ZjA2LnBkZiJ9",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 242 de 2025, disposición transitoria Tercera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2025-12-12",
+     "publicado": "2025-12-16",
+     "texto": "TERCERA.- Hasta que se cuente con la actualización de la resolución que determina la “Tarifa de uso de infraestructura Hidrocarburífera”, emitida por la Agencia de Control Hidrocarburífero; para el componente “CuIn”, se utilizará la tarifa vigente.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2025-185-S",
+      "nombre": "Decreto Ejecutivo 242, Suplemento del R.O. 185",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzRjMzNiMmUtYWVmOS00MDY0LWJjMTAtYzA4ZTkyOGI4ZjA2LnBkZiJ9",
+      "pagina": 20
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 303 de 2026, disposición transitoria única",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-02-12",
+     "texto": "ÚNICA.- Se establece de manera excepcional por las circunstancias del mercado internacional para el periodo del 12 de febrero de 2026 al 11 de marzo de 2026, dentro del cálculo del precio para el diésel Premium automotriz considerar los 20 registros anteriores disponibles del Marcador Diesel Ultra Low Sulfur Colonial 62 Pipe USGC (PM), desde la fecha del último conocimiento de embarque (Bill of Lading) correspondiente al mes de enero de 2026, reportado por la EP PETROECUADOR. La misma referencia y periodicidad se aplicará para el cálculo del componente Flete.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-224-6S",
+      "nombre": "Decreto Ejecutivo 303, Sexto Suplemento del R.O. 224",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYmY2YjJkNzAtZjAxMi00ZmE0LTljYjUtYzA3MDQ2MzRmNzRhLnBkZiJ9",
+      "pagina": 12
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 390 de 2026, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-05-22",
+     "texto": "PRIMERA: De manera excepcional, la Agencia de Regulación y Control de Hidrocarburos - ARCH deberá emitir un permiso de abastecimiento de combustible emergente a las centrales de generación o autogeneración termoeléctrica de capital privado, que actualmente se abastecen de combustible, el mismo que tendrá una validez de treinta (30) días. Durante este período, deberán obtener el catastro industrial con la Agencia de Regulación y Control de Hidrocarburos - ARCH.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-290-7S",
+      "nombre": "Decreto Ejecutivo 390, Séptimo Suplemento del R.O. 290",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYThjNTQ3NjAtOGMwMi00ZGFiLTlmZmUtZWFkYzAwNzExYzIwLnBkZiJ9",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 390 de 2026, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-05-22",
+     "texto": "SEGUNDA: Una vez cumplido el término establecido en la Disposición Transitoria Primera del Decreto Ejecutivo 209 de 11 de noviembre de 2025, se dispone la conformación de mesas de trabajo conformadas por el Ministerio de Economía y Finanzas, el Ministerio de Ambiente y Energía, la Agencia de Regulación y Control de Hidrocarburos - ARCH y la EP Petroecuador, a fin de proceder con la actualización de la resolución que fija la Tarifa de Uso de Infraestructura Hidrocarburífera para el componente CuIn, la que deberá contar con el dictamen correspondiente, emitido por el ente rector de las finanzas públicas, en el término de sesenta (60) días, contados desde la suscripción del presente decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-290-7S",
+      "nombre": "Decreto Ejecutivo 390, Séptimo Suplemento del R.O. 290",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYThjNTQ3NjAtOGMwMi00ZGFiLTlmZmUtZWFkYzAwNzExYzIwLnBkZiJ9",
+      "pagina": 18
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 468 de 2026, disposición transitoria única",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-08-12",
+     "publicado": "2026-08-11",
+     "texto": "Única.- La Agencia de Regulación y Control de Hidrocarburos - ARCH actualizará la resolución que fija la “Tarifa de uso de Infraestructura Hidrocarburífera” para el componente CuIn, conforme al esquema de tarifas, en un término de sesenta (60) días, contado a partir de la salida del mecanismo excepcional de ajuste del Precio de Venta en Terminal (PTn).",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-344-6S",
+      "nombre": "Decreto Ejecutivo 468, Sexto Suplemento del R.O. 344",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOWY0NTlkODUtNzQzMi00MWIyLWI3NDgtNWRhOWRjNGRhYjIxLnBkZiJ9",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 531 de 2026, disposición transitoria única",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-11-12",
+     "texto": "Única.- A fin de captar la reducción promedio de los precios de diésel premium y gasolinas en el mercado internacional, por esta única vez, para el cálculo del PTn del diésel premium y gasolinas extra y extra con etanol, segmento automotriz, se aplicará 0,017 para el valor de α; conforme la fórmula del primer inciso del acápite II, denominado “Implementación”: PTn = PTn-1 * (1-α).",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-408-5S",
+      "nombre": "Decreto Ejecutivo 531, Quinto Suplemento del R.O. 408",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzI2NzIwYWYtNjUxNS00MmZkLWJmMDYtNjMwZjkzZjlmZDZmLnBkZiJ9",
+      "pagina": 4
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 557 de 2026, disposición general única",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-12-15",
+     "texto": "Única.- La Empresa Pública de Hidrocarburos del Ecuador EP PETROECUADOR remitirá hasta el último día laborable del mes de marzo de cada año, al Operador Nacional de Electricidad, CENACE, y a la Agencia de Regulación y Control de Electricidad, ARCONEL, las proyecciones mensualizadas de enero a diciembre del año siguiente, de los precios de los combustibles aplicables al sector eléctrico, con sus supuestos de cálculo y las actualizaciones que le sean requeridas posteriormente, para la elaboración del Plan de Operación del Sistema Nacional Interconectado, de los estudios específicos que ejecute dicho Operador y del estudio de costos del servicio público de energía eléctrica. Para ello, deberá considerar los horizontes de planificación establecidos en el Reglamento General de la Ley Orgánica del Servicio Público de Energía Eléctrica y en la regulación aplicable.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-429-4S",
+      "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 557 de 2026, disposición transitoria Primera",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-12-15",
+     "texto": "Primera.- Por una única ocasión, la Empresa Pública de Hidrocarburos del Ecuador EP PETROECUADOR remitirá al Operador Nacional de Electricidad, CENACE, y a la Agencia de Regulación y Control de Electricidad, ARCONEL, las proyecciones mensualizadas de enero a diciembre del año 2027, con sus supuestos de cálculo, hasta en un plazo máximo de tres (3) días, contado a partir de la fecha de la suscripción de este decreto.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-429-4S",
+      "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9",
+      "pagina": 5
+     }
+    }
+   ]
+  },
+  {
+   "num": "",
+   "etiqueta": "Decreto 557 de 2026, disposición transitoria Segunda",
+   "epigrafe": "",
+   "ubicacion": "Disposiciones de los decretos que reforman este Reglamento",
+   "derogado": false,
+   "versiones": [
+    {
+     "desde": "2026-12-15",
+     "texto": "Segunda.- Hasta el 31 de diciembre de 2026 se mantendrán los precios vigentes para el año 2026, determinados conforme a los numerales 4.2.1 a 4.2.6 del artículo 4 del Reglamento Codificado de Regulación de Precios de Derivados de Hidrocarburos en su texto anterior a la presente reforma. A las entregas efectuadas a partir del 1 de enero de 2027 se aplicará el régimen de precios previsto en el artículo 1 del presente Decreto Ejecutivo.",
+     "manual": false,
+     "fuente": {
+      "ro": "ro2026-429-4S",
+      "nombre": "Decreto Ejecutivo 557, Cuarto Suplemento del R.O. 429",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZjBmY2RhMDktMmVjYy00MzNlLWI4MzctMDhkOWQwMWY1Y2QxLnBkZiJ9",
+      "pagina": 5
+     }
+    }
+   ]
+  }
+ ]
+}

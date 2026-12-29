@@ -1,0 +1,13 @@
+[[p4]]
+Artículo 1.- Sustitúyase en el numeral 2.2.2. del artículo 2, los siguientes componentes de la ecuación que determina el Precio de Paridad de Importación sin margen de abastecedora: COpn-1 y Ct n-1. Por el siguiente componente:
+CuIn= Tarifa de uso de infraestructura Hidrocarburífera.
+Artículo 2.- Sustitúyase el numeral 2.2.4.2. del artículo 2, por el siguiente:
+2.2.4.2. El margen de comercialización (Mgc) se establece en los siguientes términos:
+- Gasolina Extra y Extra con Etanol (valor sin IVA)
+- Mgc=0,1903125 USD/galón
+DISPOSICIONES TRANSITORIAS
+PRIMERA. - La Agencia de Regulación y Control de Hidrocarburos - ARCH actualizará la resolución que fija la “Tarifa de uso de infraestructura Hidrocarburífera” para el componente CuIn, conforme al esquema de tarifas, en un término de sesenta (60) días, contado a partir de la vigencia del presente Decreto.
+Para la construcción de la “Tarifa de uso de infraestructura Hidrocarburífera”, la EP Petroecuador remitirá a la Agencia de Regulación y Control de Hidrocarburos – ARCH la información financiera, operativa y de despachos actualizados, garantizando la claridad, completitud, veracidad, correspondencia y uniformidad de los datos, conforme a lo requerido por la Agencia de Regulación y Control de Hidrocarburos.
+SEGUNDA.- Hasta que se cuente con la actualización de la resolución que fija la “Tarifa de uso de infraestructura Hidrocarburífera” para el componente “CuIn”, EP Petroecuador seguirá remitiendo oficialmente a la Agencia de Regulación y Control de Hidrocarburos – ARCH, hasta el día 09 de cada mes: los Costos operativos de inspección, uso de muelle y demorajes del periodo de cálculo anterior (n- y, volúmenes despachados en el segmento automotriz de extra y extra con etanol del periodo de cálculo anterior (n-1).
+[[p5]]
+Con esta información, la Agencia de Regulación y Control de Hidrocarburos – ARCH calculará el promedio ponderado de los costos de transporte interno, almacenamiento y despacho del periodo de cálculo anterior, considerando los volúmenes despachados en el segmento automotriz de extra y extra con etanol del periodo de cálculo anterior; a lo que se adicionará los costos operativos de inspección, uso de muelle y demorajes del periodo de cálculo anterior. El valor obtenido se utilizará para el componente “CuIn” hasta que se fije la “Tarifa de uso de infraestructura Hidrocarburífera.”

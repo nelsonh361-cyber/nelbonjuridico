@@ -1,0 +1,98 @@
+[[p50]]
+En virtud de las competencias constitucionales, el monto total a transferir se distribuirá entre los gobiernos autónomos descentralizados en la siguiente proporción: veintisiete por ciento (27%) para los consejos provinciales; sesenta y siete por ciento (67%) para los municipios y distritos metropolitanos; y, seis por ciento (6%) para las juntas parroquiales.
+El total de estos recursos se distribuirá conforme a tamaño y densidad de la población; necesidades básicas insatisfechas jerarquizadas y consideradas en relación con la población residente en el territorio de cada uno de los gobiernos autónomos descentralizados; logros en el mejoramiento de los niveles de vida; esfuerzo fiscal y administrativo; y, cumplimiento de metas del Plan Nacional de Desarrollo y del plan de desarrollo del gobierno autónomo descentralizado.
+Para la aplicación de cada uno de estos criterios se establece en la presente Ley una fórmula de cálculo y una ponderación del peso que tiene cada uno de los mismos en el monto general a distribuirse, diferenciada por nivel de gobierno.
+Cuando un gobierno autónomo descentralizado reciba una competencia por delegación, recibirá también los recursos correspondientes que deberán ser por lo menos equivalentes, a lo que se venía utilizando para el ejercicio de dicha competencia por parte del respectivo nivel de gobierno.
+Artículo 193.- Modelo de equidad territorial en la provisión de bienes y servicios públicos.- Para la asignación y distribución de recursos a cada gobierno autónomo descentralizado se deberá aplicar un modelo de equidad territorial en la provisión de bienes y servicios públicos, que reparte el monto global de las transferencias en dos tramos, de la siguiente manera:
+a) La distribución de las transferencias a los gobiernos autónomos descentralizados tomará el 2010 como año base y repartirá el monto que por ley les haya correspondido a los gobiernos autónomos en ese año.
+b) El monto excedente del total del veintiuno por ciento (21%) de ingresos permanentes y diez por ciento (10%) de ingresos no permanentes, restados los valores correspondientes a las transferencias entregadas el año 2010, se distribuirá entre los gobiernos autónomos a través de la aplicación de los criterios constitucionales conforme a la fórmula y la ponderación de cada criterio señalada en este Código.
+Artículo 194.- Esquema general de la fórmula.- Para el cálculo de la asignación presupuestaria para cada gobierno autónomo descentralizado se aplicará la siguiente fórmula:
+Rᵢ = (∑ⱼ₌₁⁷ Zᵢʲ × Mⱼ / Kⱼ) × Pᵢ   (1)
+Las variables de la fórmula (1) representan:
+i: Índices que representan al gobierno autónomo al que se le aplica la fórmula
+j: Índice que representa cada uno de los criterios establecidos en la Constitución
+Rᵢ: Monto que recibe el gobierno autónomo descentralizado i.
+Zᵢʲ: Dato correspondiente al gobierno autónomo i, para el criterio j.
+Pᵢ: Población ponderada del territorio del gobierno autónomo descentralizado i.
+Mⱼ: Monto total a repartir en el criterio j.
+Kⱼ: Valor que permite que el total de asignaciones a los gobiernos autónomos descentralizados sea igual al monto total a repartirse M. El valor de K es:
+Kⱼ = ∑ᵢ₌₁ⁿ Zᵢ × Pᵢ
+n: Número de gobiernos autónomos en el respectivo nivel de gobierno.
+Artículo 195.- El valor de Zᵢʲ se especifica, en cada uno de los criterios j de la siguiente manera:
+a) Tamaño de la población: Se define como la población del territorio del gobierno autónomo descentralizado y se calculará como: Zᵢ = 1
+Para la aplicación del criterio poblacional en los gobiernos autónomos descentralizados provinciales y cantonales se dará mayor ponderación a la población rural, como medida de acción afirmativa que promueva la igualdad real a favor de los titulares de derechos que se encuentran en situación de desigualdad.
+b) Densidad de la población: Se define como razón entre el número de habitantes del gobierno autónomo descentralizado y la superficie de su territorio.
+La densidad poblacional del gobierno autónomo descentralizado i es igual a:
+Denᵢ = Pᵢ / Extᵢ
+Las variables representan:
+Pᵢ: Población en el territorio del gobierno autónomo descentralizado i.
+Extᵢ: Extensión territorial bajo el gobierno autónomo descentralizado i.
+Para este criterio se aplicará la siguiente fórmula de cálculo:
+Zᵢ = 1 + C × Ln (Max(Den) / Denᵢ)
+[[p51]]
+Las variables representan:
+Max(Den): Máximo de la densidad poblacional territorial de los gobiernos autónomos descentralizados
+Denᵢ: Densidad poblacional del gobierno autónomo descentralizado i
+Ln: Función logaritmo natural
+C: Constante
+Valor constante que depende del nivel de gobierno, C = 2 para la distribución de los recursos provinciales, C = 1 para la distribución de los recursos municipales y parroquiales.
+c) Necesidades básicas insatisfechas jerarquizadas: Es el índice de necesidades básicas insatisfechas establecido por el organismo nacional de estadísticas y censos, que será responsable de su elaboración.
+Para el cálculo de la fórmula la tasa de necesidades básicas insatisfechas (NBI) se define por:
+NBIᵢ = P_NBIᵢ / Pᵢ
+Las variables representan:
+NBIᵢ: Tasa de necesidades básicas insatisfechas
+P_NBIᵢ: Población con necesidades básicas insatisfechas en el territorio del gobierno autónomo descentralizado i
+Pᵢ: Población total en el territorio del gobierno autónomo descentralizado i.
+Para este criterio se aplicará la siguiente fórmula de cálculo:
+Zᵢ = Max (0.1², NBI²)
+d) Logros en el mejoramiento de los niveles de vida:
+Se entiende como mejora en los niveles de vida en el gobierno autónomo descentralizado a la disminución del porcentaje de población con necesidades básicas insatisfechas en el año inmediatamente anterior al año en el que se está realizando el cálculo para la asignación.
+Δ NBIᵢ = 1 – (NBIᵢₜ / NBIᵢₜ₋₁)
+Las variables representan:
+Δ NBIᵢ: Tasa de disminución anual de las necesidades básicas insatisfechas en el gobierno autónomo descentralizado i.
+NBIᵢₜ, NBIᵢₜ₋₁: Porcentajes de población con necesidades básicas insatisfechas del gobierno autónomo descentralizado, de los dos años inmediatamente anteriores al año al que se realiza el cálculo de la asignación respectivamente.
+Para este criterio se establece una función de Δ NBIᵢ:
+Zᵢ = f (Δ NBIᵢ)
+La variable representa:
+Δ NBIᵢ: del gobierno autónomo descentralizado i.
+La función de Zᵢ = f(Δ NBIᵢ) deberá asegurar el reparto equitativo de los recursos y será definida por el Consejo Nacional de Competencias, en coordinación con el organismo encargado de la Planificación Nacional y la entidad rectora de las finanzas públicas.
+e) Capacidad fiscal: Consiste en comparar la generación efectiva de ingresos propios de cada gobierno autónomo descentralizado con su capacidad potencial incentivando el esfuerzo fiscal, con excepción de los gobiernos autónomos descentralizados parroquiales rurales en los que este criterio no aplica.
+Se conceptualiza al esfuerzo fiscal como:
+EF = Recaudación Efectiva del GAD / Potencial de Recaudación del GAD
+Para el criterio “esfuerzo fiscal”, en el caso de los municipios, se establece:
+Zᵢ = EF
+f) Esfuerzo administrativo: La distribución de recursos por este criterio se realizará asignando el cincuenta por ciento (50%) en partes iguales a todos los gobiernos autónomos descentralizados y el otro cincuenta por ciento (50%) en relación entre los ingresos totales y gasto corriente.
+Para el cincuenta por ciento (50%) restante se establece:
+Zᵢ = Ingresos Totales (1) / Gasto Corriente
+(1) Ingresos totales: Son los ingresos totales excluidos los de financiamiento del gobierno autónomo descentralizado.
+g) Cumplimiento de metas del Plan Nacional de Desarrollo y del plan de desarrollo de cada gobierno autónomo descentralizado:
+Para el criterio “cumplimiento de metas del Plan Nacional de Desarrollo y del Plan de Desarrollo del gobierno autónomo descentralizado”, de estos dos planes, se identificará las metas prioritarias vinculadas a las competencias exclusivas de cada nivel de gobierno, las cuales deben ser cuantificables anualmente y a nivel territorial. El valor de Zᵢ se establecerá a partir del porcentaje de cumplimiento de las metas.
+Zi = Índice de Cumplimiento de Metas del Plan Nacional de Desarrollo
+[[p108]]
+Nivel de gobierno | Población | Densidad Poblacional | Necesidades Básicas Insatisfechas | Logros en mejoramiento de los niveles de vida | Esfuerzo Fiscal | Esfuerzo Administrativo | Cumplimiento de metas
+Provincia | 10% | 14% | 53% | 5% | 2% | 6% | 10%
+Cantón | 10% | 13% | 50% | 5% | 6% | 6% | 10%
+Parroquia | 15% | 15% | 50% | 5% | 0% | 5% | 10%
+Esta tabla se aplicará durante los siguientes dos años a partir de la promulgación del presente Código, mientras se actualiza la información con los resultados del censo de población y vivienda 2010 y se obtiene la información que deberán proporcionar las instituciones pertinentes relacionadas con los logros en el mejoramiento de los niveles de vida, esfuerzo fiscal y cumplimiento de metas del Plan Nacional de Desarrollo y del plan de desarrollo de cada gobierno autónomo descentralizado.
+El Consejo Nacional de Competencias en coordinación con el organismo nacional de planificación y el ente rector de las finanzas públicas, determinará las nuevas ponderaciones de los criterios constitucionales.
+NOVENA.- Metodología para las cuentas nacionales territoriales.- Para el cálculo de las transferencias de recursos financieros correspondientes a los gobiernos autónomos descentralizados, el organismo rector de las cuentas nacionales en coordinación con el Consejo Nacional de Competencias, y en un plazo máximo de 2 años, deberá establecer una metodología y el cálculo de un sistema de cuentas nacionales territoriales del producto interno bruto (PIB) en cada uno de los territorios.
+DÉCIMA.- Incremento de la ponderación a favor de la población rural.- Para la aplicación del criterio poblacional en los gobiernos autónomos descentralizados provinciales, cantonales y parroquiales se dará mayor ponderación a la población rural, como medida de acción afirmativa que promueva la igualdad real a favor de los titulares de derechos que se encuentran en situación de desigualdad. Lo rural equivaldrá al ciento veinte por ciento (120%) de la población urbana.
+Para la aplicación del criterio poblacional en los cantones fronterizos se dará mayor ponderación a la población como medida de acción afirmativa que promueva la igualdad real a favor de los titulares de derechos que se encuentran en situación de desigualdad. Lo fronterizo equivaldrá al ciento cincuenta por ciento (150%).
+Para este cálculo y la determinación de las ponderaciones, la comisión de costeo de competencias se conformará por un representante del Presidente de la República, uno de la entidad rectora de las finanzas públicas, uno del órgano rector de la planificación y tres de los gobiernos autónomos descentralizados.
+DÉCIMO PRIMERA.- Durante los dos siguiente años a partir de la publicación de esta Ley, para la variable esfuerzo fiscal el ingreso propio estimado para el Gobierno Autónomo Descentralizado i es i se calcula por la fórmula:
+IPPEᵢ = β₀ – β₁ NBIᵢ
+Las variables representan:
+IPPEᵢ: Ingreso propio estimado para el Gobierno Autónomo Descentralizado i.
+NBIᵢ: Tasa de NBI del Gobierno Autónomo Descentralizado i.
+β₀ y β₁: Coeficientes de la regresión lineal del logaritmo del ingreso propio per cápita para la tasa de NBI.
+El residuo de la regresión es:
+Resᵢ = Ingᵢ − IPPEᵢ
+Para el criterio “esfuerzo fiscal” se establece:
+Zᵢ = Ingᵢ − IPPEᵢ − Min(Res)
+Las variables representan:
+Ingᵢ: Logaritmo del ingreso propio real per cápita del Gobierno Autónomo Descentralizado (GAD) i.
+Min(Res): Mínimo de los residuos de la regresión.
+El Consejo Nacional de Competencias en coordinación con la entidad rectora de las finanzas públicas deberá establecer en el plazo máximo de dos años la metodología para el cálculo del potencial de recaudación para los gobiernos autónomos descentralizados.
+El organismo rector de las cuentas nacionales en el plazo de dos años elaborará la metodología y calculará las cuentas del PIB a nivel territorial a fin de determinar la capacidad fiscal de los gobiernos autónomos descentralizados.
+DÉCIMO SEGUNDA.- Índice para el cumplimiento de metas.- Hasta que se cuente con la información oficial sobre el índice de Planificación para el criterio “cumplimiento de metas del Plan Nacional de Desarrollo y del Plan de Desarrollo del Gobierno Autónomo Descentralizado” se establece:
+Zᵢ = Gasto de inversión ejecutado del año t / Gasto de inversión presupuestado del año t

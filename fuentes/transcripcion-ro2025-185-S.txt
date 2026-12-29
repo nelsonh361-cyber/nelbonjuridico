@@ -1,0 +1,10 @@
+[[p19]]
+Incorpórese a la descripción del componente “PM”, que consta en el numeral 2.1.2. artículo 2, el siguiente texto:
+, sin considerar RVO: Renewable Volume Obligation
+Incorpórese en el primer considerando del mismo numeral 2.1.2, referente al cálculo del componente PM, lo siguiente:
+, de los cuales se restará el RVO.
+DISPOSICIÓN TRANSITORIA
+PRIMERA.- Por el periodo comprendido del 12 de diciembre 2025 al 11 de enero de 2026, para el cálculo del componente PM (Precio del Marcador USGC Costa del Golfo de los EE.UU), descrito en el numeral 2.1.2, se tomará el promedio simple de los 15 últimos registros disponibles del marcador internacional, sin RVO; y, para el cálculo del valor de Flete (Ruta: USGC Costa del Golfo de los EE.UU.- Ecuador), la información corresponderá al promedio simple de los 15 últimos registros disponibles del marcador Tanker clean USGC to Ecuador 38kt USD/t.
+[[p20]]
+SEGUNDA.- El Precio de Paridad de Importación con margen de abastecedora PPImgn no será considerado por el periodo comprendido del 12 de diciembre 2025 al 11 de enero de 2026; durante este periodo, para la aplicación de las fórmulas del numeral 2.1.3. referente al Precio de venta en terminal del periodo a ser calculado (PTn), se utilizará el Precio Paridad de Importación sin margen de abastecedora (PPIn).
+TERCERA.- Hasta que se cuente con la actualización de la resolución que determina la “Tarifa de uso de infraestructura Hidrocarburífera”, emitida por la Agencia de Control Hidrocarburífero; para el componente “CuIn”, se utilizará la tarifa vigente.
