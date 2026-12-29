@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0E1B30">
+<meta name="description" content="Leyes del Ecuador armadas desde el Registro Oficial, con el texto que regía en cada fecha.">
+<title>NelbonJuridico</title>
+<link rel="icon" href="icono.svg">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="preload" href="letras/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="consulta.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Ir al contenido</a>
+<header id="barra">
+  <a class="marca" href="#/"><svg aria-hidden="true"><use href="iconos.svg#nelbon"/></svg>NelbonJuridico</a>
+  <form id="f-buscar" role="search">
+    <label class="oculto" for="q">Buscar una ley, artículo o tema</label>
+    <input id="q" type="search" autocomplete="off" maxlength="200" placeholder="Ley, artículo o tema">
+    <button class="fuerte"><svg class="icono" aria-hidden="true"><use href="iconos.svg#buscar"/></svg><span>Buscar</span></button>
+  </form>
+  <nav aria-label="Secciones">
+    <a href="#/"><svg class="icono" aria-hidden="true"><use href="iconos.svg#balanza"/></svg>Inicio</a>
+    <a href="https://github.com/nelsonh361-cyber/nelbonjuridico" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="iconos.svg#ley"/></svg>El proyecto</a>
+  </nav>
+</header>
+<p id="borrador"><b>Textos en borrador.</b> Todavía no los revisa una persona. No los cite sin compararlos con el Registro Oficial.</p>
+<main id="principal" tabindex="-1"></main>
+<noscript><p class="caja">Esta página necesita JavaScript.</p></noscript>
+<script src="texto.js"></script>
+<script src="pdf.js"></script>
+<script type="module" src="consulta.js"></script>
+</body>
+</html>

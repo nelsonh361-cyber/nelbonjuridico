@@ -22,6 +22,19 @@ CORTE = 'https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjY
 SERCOP = 'https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/'
 
 
+_FIRMAS = [(re.compile(r'(Comun[ií]quese y publ[ií]quese\.)-? .*Firmado electrónicamente por:.*', re.S), r'\1'),
+           (re.compile(r'(COMUNÍQUESE), .*Firmado electrónicamente por:.*?(?=NORMAS DE CONTROL INTERNO PARA)', re.S), r'\1.\n'),
+           (re.compile(r'\n7\. FIRMAS DE ELABORACIÓN Y APROBACIÓN\..*Firmado electrónicamente por:.*', re.S), '')]
+
+
+def sin_firmas(texto):
+    """Quita el bloque de firmas electrónicas: no es parte de la norma."""
+    if 'Firmado electrónicamente por:' in texto:
+        for patron, queda in _FIRMAS:
+            texto = patron.sub(queda, texto)
+    return texto
+
+
 class _Docs(dict):
     """El Registro Oficial repite números con cada gobierno: una clave ya usada no puede pasar a otra publicación."""
 
@@ -284,6 +297,9 @@ class Norma:
 
     def guardar(self):
         self._desde_la_firma()
+        for p in self.partes:
+            for v in p['versiones']:
+                v['texto'] = sin_firmas(v['texto'])
         cortas = [p['num'] or p['etiqueta'] for p in self.partes for v in p['versiones'] if len(re.sub(r'^(?:Art[íi]culo|Art\.) ?[\d.]+[A-Z]?\s*[.–-]*\s*', '', v['texto']).strip()) < 5]
         if cortas:
             raise ValueError(f'{self.sigla}: partes sin texto: {cortas}')

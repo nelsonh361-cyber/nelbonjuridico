@@ -37,6 +37,11 @@ python novedades.py
 python novedades.py crear-admin correo@ejemplo.com
 ```
 
+## Consulta pública, sin cuentas
+Está en <https://nelsonh361-cyber.github.io/nelbonjuridico/>. GitHub la arma y la publica con cada cambio en `main`.
+
+`python consulta.py` arma en `publica/` una página que solo lee archivos: muestra las normas, busca y enseña cómo regía un artículo en una fecha. No necesita servidor ni guarda lo que se busca. `python consulta.py ver` la abre en su equipo.
+
 ## Los PDF oficiales
 Pesan más de 1 GB y no están en el repositorio, salvo uno que usan las pruebas. Para volver a armar una norma con `consolidar.py`, baje a `fuentes/` los documentos que necesite: sus direcciones están en `DOCS` (`consolidar.py` y `cambios_*.py`). Las transcripciones de páginas escaneadas sí están incluidas.
 
@@ -56,6 +61,7 @@ Ponga el PDF oficial en `fuentes/`, regístrelo en `DOCS`, escriba el cambio en 
 | `normas/` | Normas armadas, en JSON |
 | `nube/` | Servidor en Cloudflare Workers |
 | `web/` | Pantallas |
+| `consulta.py`, `consulta/` | Consulta pública sin cuentas |
 
 ## Colaborar
 Sirve mucho avisar de una reforma que falte o de un artículo mal armado. Indique la norma, el artículo y el número del Registro Oficial.

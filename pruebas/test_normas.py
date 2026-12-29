@@ -89,6 +89,13 @@ class Otras(unittest.TestCase):
                 self.assertNotIn(f'{h[0]} {h[1]}'[:60], t, n)
         self.assertGreater(vistos, 80)
 
+    def test_sin_bloques_de_firmas(self):
+        for f in sorted((RAIZ / 'normas').glob('*.json')):
+            self.assertNotRegex(f.read_text('utf8'), 'FirmaEC|Firmado electr', f.name)
+        self.assertTrue(norma('SERCOP-2026-0006')['articulos'][-1]['versiones'][0]['texto'].endswith('Comuníquese y publíquese.'))
+        final = next(x for x in norma('NCI')['articulos'] if x['etiqueta'] == 'Disposición final')['versiones'][0]['texto']
+        self.assertIn('COMUNÍQUESE.\nNORMAS DE CONTROL INTERNO', final)
+
     def test_sercop(self):
         n = norma('SERCOP-2026-0006')
         self.assertEqual([x['num'] for x in n['articulos'] if x['num']], [str(i) for i in range(1, 11)])

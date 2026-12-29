@@ -1,0 +1,8 @@
+#borrador { margin: 0; padding: .7rem var(--lado); background: var(--ambar-claro); color: var(--ambar); border-bottom: 1px solid #e2c273; }
+.apertura { padding-bottom: clamp(2rem, 5vw, 3.2rem); }
+.epoca { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: .8rem; align-items: end; margin-top: 2rem; }
+.epoca h2 { grid-column: 1 / -1; margin: 0; }
+.epoca label { font-weight: 600; } .epoca label :is(input, select) { margin-top: .25rem; font-weight: 400; }
+#cargando { color: var(--gris); }
+@media (max-width: 620px) { .epoca { grid-template-columns: minmax(0, 1fr); } nav { justify-content: flex-start; gap: 1rem; } }
+@media print { #borrador { display: block !important; } }

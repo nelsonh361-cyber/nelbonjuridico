@@ -9,3 +9,6 @@ nube/EN_PAUSA
 # PDF oficiales: pesan más de 1 GB; se bajan de las direcciones de DOCS
 fuentes/*.pdf
 !fuentes/cge-004-CG-2023.pdf
+
+# La arma consulta.py
+publica/

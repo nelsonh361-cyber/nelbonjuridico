@@ -1,0 +1,31 @@
+# Arma la consulta pública y la publica en GitHub Pages con cada cambio en main.
+name: Consulta pública
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install -r requirements.txt
+      - run: python -X utf8 -m unittest pruebas/test_consulta.py
+      - run: python -X utf8 consulta.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: publica
+      - id: pagina
+        uses: actions/deploy-pages@v5

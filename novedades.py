@@ -16,7 +16,6 @@ import hashlib
 import json
 import logging
 import logging.handlers
-import msvcrt
 import re
 import shutil
 import sqlite3
@@ -264,6 +263,7 @@ def enviar(app):
 @contextlib.contextmanager
 def turno(nombre='novedades'):
     """Una sola revisión a la vez en esta PC. Si el programa se corta, Windows suelta el candado solo."""
+    import msvcrt  # solo existe en Windows, y solo hace falta para revisar
     base.DATOS.mkdir(parents=True, exist_ok=True)
     with open(base.DATOS / f'{nombre}.lock', 'a+') as f:
         f.seek(0)
